@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IEMS Cover — Design C</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  html, body { margin: 0; padding: 0; background: #d9dde3; }
+  body { display: flex; justify-content: center; padding: 24px 0; }
+  svg.cover { width: min(210mm, 94vw); height: auto; display: block; box-shadow: 0 6px 30px rgba(0,0,0,.25); }
+  @media print {
+    body { padding: 0; background: none; display: block; }
+    svg.cover { width: 210mm; height: 297mm; box-shadow: none; }
+  }
+  /* cover.html#raw : edge-to-edge render used for PNG export */
+  body.raw { padding: 0; display: block; }
+  body.raw svg.cover { width: 100vw; box-shadow: none; }
+  text { font-family: "Montserrat", "Segoe UI", Arial, sans-serif; }
+</style>
+</head>
+<body>
+<!-- A4 portrait: 1 unit = 1 mm -->
+<svg class="cover" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13244d"/>
+      <stop offset="1" stop-color="#0f1f44"/>
+    </linearGradient>
+    <linearGradient id="t1" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f6b6e" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#2aa3a3" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="t2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#1b8c8c" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#5fd0cf" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1a3a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0d1a3a" stop-opacity="0.85"/>
+    </linearGradient>
+    <clipPath id="page"><rect width="210" height="297"/></clipPath>
+  </defs>
+
+  <rect width="210" height="297" fill="url(#bg)"/>
+
+  <!-- Geometric artwork: rising facets and network nodes -->
+  <g clip-path="url(#page)">
+    <polygon points="0,262 210,150 210,205 0,297" fill="url(#t1)"/>
+    <polygon points="0,225 210,118 210,150 0,262" fill="url(#t2)"/>
+    <polygon points="60,250 150,200 165,228 75,280" fill="#5fd0cf" fill-opacity="0.22"/>
+    <polygon points="120,214 210,166 210,196 132,240" fill="#7fdcdc" fill-opacity="0.35"/>
+    <polygon points="0,238 70,200 82,222 0,268" fill="#2aa3a3" fill-opacity="0.3"/>
+    <polygon points="140,170 210,132 210,150 150,183" fill="#4fc3c3" fill-opacity="0.3"/>
+    <polygon points="20,297 110,247 140,297" fill="#0f6b6e" fill-opacity="0.45"/>
+
+    <g stroke="#8fe3e3" stroke-opacity="0.5" stroke-width="0.3" fill="none">
+      <polyline points="0,252 52,226 100,236 150,200 210,170"/>
+      <polyline points="52,226 92,190 150,200 186,152 210,140"/>
+      <polyline points="100,236 128,262 176,246 210,236"/>
+      <polyline points="22,270 52,226"/>
+      <polyline points="150,200 176,246"/>
+      <polyline points="92,190 128,170 186,152"/>
+      <line x1="92" y1="150" x2="92" y2="297"/>
+      <line x1="150" y1="130" x2="150" y2="297"/>
+      <line x1="186" y1="120" x2="186" y2="297"/>
+    </g>
+    <g fill="#bff3f2">
+      <circle cx="52" cy="226" r="1.3"/>
+      <circle cx="100" cy="236" r="1.4"/>
+      <circle cx="150" cy="200" r="1.6"/>
+      <circle cx="92" cy="190" r="1.2"/>
+      <circle cx="186" cy="152" r="1.3"/>
+      <circle cx="128" cy="262" r="1.1"/>
+      <circle cx="176" cy="246" r="1.4"/>
+      <circle cx="128" cy="170" r="1"/>
+      <circle cx="22" cy="270" r="1"/>
+      <circle cx="210" cy="170" r="1.2"/>
+    </g>
+    <rect x="0" y="262" width="210" height="35" fill="url(#fade)"/>
+  </g>
+
+  <!-- Issue line -->
+  <text x="20" y="22" font-size="3.6" font-weight="600" letter-spacing="0.9" fill="#b8c6dd">VOLUME 25 · NUMBER 4 · DECEMBER 2026</text>
+  <line x1="20" y1="27" x2="190" y2="27" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.3"/>
+
+  <!-- Title -->
+  <g fill="#ffffff" font-weight="700" font-size="16.5">
+    <text x="19" y="54">Industrial</text>
+    <text x="19" y="72">Engineering &amp;</text>
+    <text x="19" y="90">Management</text>
+    <text x="19" y="108">Systems</text>
+  </g>
+
+  <rect x="20" y="119" width="22" height="2.2" fill="#8db33a"/>
+
+  <text x="18.5" y="150" font-size="32" font-weight="700" fill="#ffffff" letter-spacing="-0.5">IEMS</text>
+  <text x="20" y="161" font-size="6.2" font-weight="500" fill="#ffffff">An International Journal</text>
+
+  <!-- Footer -->
+  <rect x="20" y="268" width="0.9" height="15" fill="#8db33a"/>
+  <text x="25" y="274" font-size="5.2" font-weight="700" fill="#ffffff" letter-spacing="0.3">APIEMS • KIIE</text>
+  <text x="25" y="281.5" font-size="3.5" font-weight="500" fill="#c4cee0">ISSN 1598-7248  |  eISSN 2234-6473</text>
+  <text x="190" y="281.5" font-size="3.2" font-weight="500" fill="#c4cee0" text-anchor="end">Indexed in SCOPUS · ESCI</text>
+</svg>
+<script>if (location.hash === "#raw") document.body.classList.add("raw");</script>
+</body>
+</html>
