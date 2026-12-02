@@ -1,0 +1,743 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+    <date_published>2016-03-30</date_published>
+    <last_modified>2016-03-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.001</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="660">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.001</id>
+          <title locale="en">Sequencing the Mixed Model Assembly Line with Multiple Stations to Minimize the Total Utility Work and Idle Time</title>
+          <abstract locale="en">&lt;p&gt;This paper presents a fast sequencing algorithm for a mixed model assembly line with multiple workstations which minimize the total utility work and idle time. We compare the proposed algorithms with another heuristic, the Tsai-based heuristic, for a sequencing problem that minimizes the total utility works. Numerical experiments are used to evaluate the performance and effectiveness of the proposed algorithm. The Tsai-based heuristic performs best in terms of utility work, but the fast sequencing algorithm performs well for both utility work and idle time. However, the computational complexity of the fast sequencing algorithm is O (KN) while the Tsai-based algorithm is O (KNlogN). Actual computational time of the fast sequencing heuristic is 2-6 times faster than that of the Tsai-based heuristic.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="660" primary_contact="true"><givenname locale="en">Yearnmin</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="661"><givenname locale="en">Won-Joon</givenname><familyname locale="en">Choi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.001"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>1-10</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.011</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="662">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.011</id>
+          <title locale="en">Priority Scheduling for a Flexible Job Shop with a Reconfigurable Manufacturing Cell</title>
+          <abstract locale="en">&lt;p&gt;This paper considers a scheduling problem in a flexible job shop with a reconfigurable manufacturing cell. The flexible job shop has both operation and routing flexibilities, which can be represented in the form of a multiple process plan, i.e. each part can be processed through alternative operations, each of which can be processed on alternative machines. The scheduling problem has three decision variables: (a) selecting operation/machine pairs for each part; (b) sequencing of parts to be fed into the reconfigurable manufacturing cell; and (c) sequencing of the parts assigned to each machine. Due to the reconfigurable manufacturing cell's ability of adjusting the capacity, functionality and flexibility to the desired levels, the priority scheduling approach is proposed in which the three decisions are made at the same time by combining operation/machine selection rules, input sequencing rules and part sequencing rules. To show the performances of various rule combinations, simulation experiments were done on various instances generated randomly using the experiences of the manufacturing experts, and the results are reported for the objectives of minimizing makespan, mean flow time and mean tardiness, respectively.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="662" primary_contact="true"><givenname locale="en">Hyoung-Ho</givenname><familyname locale="en">Doh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="663"><givenname locale="en">Jae-Min</givenname><familyname locale="en">Yu</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="664"><givenname locale="en">Yong-Ju</givenname><familyname locale="en">Kwon</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="665"><givenname locale="en">Dong-Ho</givenname><familyname locale="en">Lee</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="4" id="666"><givenname locale="en">Min-Suk</givenname><familyname locale="en">Suh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.011"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>11-18</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.019</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="667">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.019</id>
+          <title locale="en">Flow Path Design for Automated Transport Systems in Container Terminals Considering Traffic Congestion</title>
+          <abstract locale="en">&lt;p&gt;A design method of the network for automated transporters mounted on rails is addressed for automated container terminals. In the network design, the flow directions of some path segments as well as routes of transporters for each flow requirement must be determined, while the total transportation and waiting times are minimized. This study considers, for the design of the network, the waiting times of the transporters during the travel on path segments, intersections, transfer points below the quay crane (QC), and transfer points at the storage yard. An algorithm, which is the combination of a modified Dijkstra's algorithm for finding the shortest time path and a queuing theory for calculating the waiting times during the travel, is proposed. The proposed algorithm can solve the problem in a short time, which can be used in practice. Numerical experiments showed that the proposed algorithm gives solutions better than several simple rules. It was also shown that the proposed algorithm provides satisfactory solutions in a reasonable time with only average 7.22% gap in its travel time from those by a genetic algorithm which needs too long computational time. The performance of the algorithm is tested and analyzed for various parameters.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="667" primary_contact="true"><givenname locale="en">Ivan Kristianto</givenname><familyname locale="en">Singgih</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="668"><givenname locale="en">Soondo</givenname><familyname locale="en">Hong</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="669"><givenname locale="en">Kap Hwan</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.019"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>19-31</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.032</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="670">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.032</id>
+          <title locale="en">A Special Case of Three Machine Flow Shop Scheduling</title>
+          <abstract locale="en">&lt;p&gt;This paper considers a special case of a three machine flow shop scheduling problem in which operation processing time of each job is ordered such that machine 1 has the longest processing time, whereas machine 3, the shortest processing time. The objective of the problem is the minimization of the total completion time. Although the problem is simple, its complexity is yet to be established to our best knowledge. This paper first introduces the problem and presents some optimal properties of the problem. Then, it establishes several special cases in which a polynomial-time optimal solution procedure can be found. In addition, the paper proves that the recognition version of the problem is at least binary NP-complete. The complexity of the problem has been open despite its simple structure and this paper finally establishes its complexity. Finally, a simple and intuitive heuristic is developed and the tight worst case bound on relative error of 6/5 is established.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="670" primary_contact="true"><givenname locale="en">Jaehwan</givenname><familyname locale="en">Yang</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.032"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>32-40</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.041</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="671">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.041</id>
+          <title locale="en">A Modified Single Sampling Plan for the Inspection of Attribute Quality Characteristics</title>
+          <abstract locale="en">&lt;p&gt;In this manuscript, a modified single sampling plan is proposed for the inspection of products in which the nonconforming items can be classified in to two categories namely critical and non-critical; and explained with the help of industrial example. The operating procedure of this plan is also proposed and the performance measures such as the probability of acceptance, average sample number, average total inspection and average out going quality are also derived. The optimal parameters are determined which will have minimum sample size. The efficiency of the proposed plan is also discussed over the conventional single sampling plan. The extensive tables for selecting a modified single sampling plan based on AQL and LQL are provided for both Binomial and Poisson distributions and explained with the help of industrial data.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="671" primary_contact="true"><givenname locale="en">J.</givenname><familyname locale="en">Subramani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="672"><givenname locale="en">S.</givenname><familyname locale="en">Balamurali</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.041"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>41-48</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.049</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="673">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.049</id>
+          <title locale="en">Using DEA and AHP for Hierarchical Structures of Data</title>
+          <abstract locale="en">&lt;p&gt;In this paper, we propose an integrated data envelopment analysis (DEA) and analytic hierarchy process (AHP) methodology in which the information about the hierarchical structures of input-output data can be reflected in the performance assessment of decision making units (DMUs). Firstly, this can be implemented by extending a traditional DEA model to a three-level DEA model. Secondly, weight bounds, using AHP, can be incorporated in the three-level DEA model. Finally, the effects of incorporating weight bounds can be analyzed by developing a parametric distance model. Increasing the value of a parameter in a domain of efficiency loss, we explore the various systems of weights. This may lead to various ranking positions for each DMU in comparison to the other DMUs. An illustrative example of road safety performance for a set of 19 European countries highlights the usefulness of the proposed approach.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="673" primary_contact="true"><givenname locale="en">Mohammad Sadegh</givenname><familyname locale="en">Pakkar</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.049"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>49-62</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.063</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="674">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.063</id>
+          <title locale="en">Multiperiod Mean Absolute Deviation Uncertain Portfolio Selection</title>
+          <abstract locale="en">&lt;p&gt;Multiperiod portfolio selection problem attracts more and more attentions because it is in accordance with the practical investment decision-making problem. However, the existing literature on this field is almost undertaken by regarding security returns as random variables in the framework of probability theory. Different from these works, we assume that security returns are uncertain variables which may be given by the experts, and take absolute deviation as a risk measure in the framework of uncertainty theory. In this paper, a new multiperiod mean absolute deviation uncertain portfolio selection models is presented by taking transaction costs, borrowing constraints and threshold constraints into account, which an optimal investment policy can be generated to help investors not only achieve an optimal return, but also have a good risk control. Threshold constraints limit the amount of capital to be invested in each stock and prevent very small investments in any stock. Based on uncertain theories, the model is converted to a dynamic optimization problem. Because of the transaction costs, the model is a dynamic optimization problem with path dependence. To solve the new model in general cases, the forward dynamic programming method is presented. In addition, a numerical example is also presented to illustrate the modeling idea and the effectiveness of the designed algorithm.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="674" primary_contact="true"><givenname locale="en">Peng</givenname><familyname locale="en">Zhang</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.063"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>63-76</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.077</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="7" access_status="0" primary_contact_id="675">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.077</id>
+          <title locale="en">Evaluating Service Quality of Korean Restaurants: A Fuzzy Analytic Hierarchy Approach</title>
+          <abstract locale="en">&lt;p&gt;Every service firm must find ways to attract new customers, retain existing customers, and remain competitive and profitable. As competition increases, delivering better service becomes more important. Service quality is considered as a vital aspect for the success of the firms. Restaurant cannot be separated from the service quality they have to deliver. The development of restaurant is supported with the reputation of the country where the food comes from. Recently, one of the most trending topic is Korean wave which affects the Korean cuisine. A fuzzy AHP was employed to evaluate the service quality. It is more preferable than traditional AHP which is criticized for its inability to handle the uncertainty of the decision maker's perception. Six attributes are used to evaluate five Korean restaurants in Semarang, Indonesia. The result shows that innovation is the most important attribute. It seems that decision makers viewed the food variation and new method service as main factors that the restaurants have to manage. This finding can provide the managers with valuable insights into the attribute that reflects customers' perceptions; also to position their service based on their competitors. Validating the scale in other culture-based restaurants is an interesting area to be pursued.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="675" primary_contact="true"><givenname locale="en">M. Mujiya</givenname><familyname locale="en">Ulkhaq</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="676"><givenname locale="en">Rizal L.</givenname><familyname locale="en">Nartadhi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="677"><givenname locale="en">Pradita Y.</givenname><familyname locale="en">Akshinta</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.077"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>77-91</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.092</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="8" access_status="0" primary_contact_id="678">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.092</id>
+          <title locale="en">Bibliometric Analysis of Collaboration Network and the Role of Research Station in Antarctic Science</title>
+          <abstract locale="en">&lt;p&gt;Due to the large scale of Antarctic science, scientific collaboration is required for conducting scientific research. In this study, we attempted to investigate collaboration network and the role of research station in Antarctic science based on bibliometric data from 1995 to 2014. We confirmed that geographical proximity tends to be important for scientific collaboration by employing community detection in the network. This result raises the question about what the role of research station in Antarctica is. We tried to reveal its role by focusing on five countries, Belgium, China, Czech Republic, India, and Korea that constructed new research stations during the last decade. Relative growth rate, a value to measure the growth of publications, didn't differ much around the construction period compared to those in other periods for these countries except Belgium. However, we found geographical keywords emerged around the construction for all five countries. These keywords were utilized to observe national research activities in Antarctica. They show where countries started to be concerned about after the construction.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="678" primary_contact="true"><givenname locale="en">Hyunuk</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="679"><givenname locale="en">Woo-Sung</givenname><familyname locale="en">Jung</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.092"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>92-98</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.099</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="9" access_status="0" primary_contact_id="680">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.099</id>
+          <title locale="en">A Novel Journal Evaluation Metric that Adjusts the Impact Factors across Different Subject Categories</title>
+          <abstract locale="en">&lt;p&gt;During the last two decades, impact factor has been widely used as a journal evaluation metric that differentiates the influence of a specific journal compared with other journals. However, impact factor does not provide a reliable metric between journals in different subject categories. For example, higher impact factors are given to biology and general sciences than those assigned to other traditional engineering and social sciences. This study initially analyzes the trend of the time series of the impact factors of the journals listed in Journal Citation Reports during the last decade. This study then proposes new journal evaluation metrics that adjust the impact factors across different subject categories. The proposed metrics possibly provides a consistent measure to mitigate the differences in impact factors among subject categories. On the basis of experimental results, we recommend the most reliable and appropriate metric to evaluate journals that are less dependent on the characteristics of subject categories.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="680" primary_contact="true"><givenname locale="en">Sujin</givenname><familyname locale="en">Pyo</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="681"><givenname locale="en">Woojin</givenname><familyname locale="en">Lee</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="682"><givenname locale="en">Jaewook</givenname><familyname locale="en">Lee</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.099"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>99-109</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-03-30" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.1.110</id>
+        <publication version="1" status="3" date_published="2016-03-30" section_ref="ART" seq="10" access_status="0" primary_contact_id="683">
+          <id type="doi" advice="update">10.7232/iems.2016.15.1.110</id>
+          <title locale="en">Discovering Relationships between Skin Type and Life Style Using Data Mining Techniques: A Case Study of Korea</title>
+          <abstract locale="en">&lt;p&gt;With the growing interest in skincare and maintenance, there are increasing numbers of studies on the classification of skin type and the factors influencing each type. This study presents a novel methodology by using data mining, for the determination of the relationships between skin type, lifestyle, and patterns of cosmetic utilization. Eight skin-specific factors, which are moisture, sebum in U-zone (both cheeks), sebum in T-zone (forehead, nose, and chin), pore, melanin, wrinkle, acne, hemoglobin, were measured in 1,246 subjects living in South Korea, in conjunction with a questionnaire survey analyzing their lifestyles and pattern of cosmetic utilization. Using various multivariate statistical methods and data mining techniques, we classified the skin types based on the skin-specific values, determined the relationship between skin type and lifestyle, and accordingly sorted the subjects into clusters. Logistic regression analysis revealed gender-related differences in the skin; therefore, separate analyses were performed for males and females. Using the Gaussian Mixture Modeling (GMM) technique, we classified the subjects based on skin type (two male and four female). Using the ANOVA and decision tree techniques, we attempted to characterize the relationship between each skin type and the lifestyles of the subjects. Menstruation, eating habits, stress, and smoking were identified as the major factors affecting the skin.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="683" primary_contact="true"><givenname locale="en">Taeheung</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="684"><givenname locale="en">Jihyun</givenname><familyname locale="en">Ha</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="685"><givenname locale="en">Jong-Seok</givenname><familyname locale="en">Lee</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="686"><givenname locale="en">Younhak</givenname><familyname locale="en">Oh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="4" id="687"><givenname locale="en">Yong Ju</givenname><familyname locale="en">Cho</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.1.110"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>1</number><year>2016</year></issue_identification>
+          <pages>110-121</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>15</volume><number>2</number><year>2016</year></issue_identification>
+    <date_published>2016-06-30</date_published>
+    <last_modified>2016-06-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2016-06-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.2.123</id>
+        <publication version="1" status="3" date_published="2016-06-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="688">
+          <id type="doi" advice="update">10.7232/iems.2016.15.2.123</id>
+          <title locale="en">Control of G/M&lt;sup&gt;X&lt;/sup&gt;/1 Queueing System with N-Policy and Customer Impatience</title>
+          <abstract locale="en">&lt;p&gt;We introduce a queueing system with general arrival stream and exponential service time under the N-policy, where customers may renege during idle period and arrival rates may vary according to the server's status. Probability distributions of the lengths of idle period and busy period are derived using absorbing Markov chain approach and a method to obtain the optimal control policy that minimizes long-run expected operating cost per unit time is provided. Numerical analysis is done to illustrate and characterize the method.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="688" primary_contact="true"><givenname locale="en">Si-Yeong</givenname><familyname locale="en">Lim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="689"><givenname locale="en">Sun</givenname><familyname locale="en">Hur</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.2.123"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>2</number><year>2016</year></issue_identification>
+          <pages>123-130</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-06-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.2.131</id>
+        <publication version="1" status="3" date_published="2016-06-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="690">
+          <id type="doi" advice="update">10.7232/iems.2016.15.2.131</id>
+          <title locale="en">Queueing System Operating in Random Environment as a Model of a Cell Operation</title>
+          <abstract locale="en">&lt;p&gt;We consider a multi-server queueing system without buffer and with two types of customers as a model of operation of a mobile network cell. Customers arrive at the system in the marked Markovian arrival flow. The service times of customers are exponentially distributed with parameters depending on the type of customer. A part of the available servers is reserved exclusively for service of first type customers. Customers who do not receive service upon arrival, can make repeated attempts. The system operation is influenced by random factors, leading to a change of the system parameters, including the total number of servers and the number of reserved servers. The behavior of the system is described by the multi-dimensional Markov chain. The generator of this Markov chain is constructed and the ergodicity condition is derived. Formulas for computation of the main performance measures of the system based on the stationary distribution of the Markov chain are derived. Numerical examples are presented.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="690" primary_contact="true"><givenname locale="en">Chesoong</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="691"><givenname locale="en">Alexander</givenname><familyname locale="en">Dudin</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="692"><givenname locale="en">Olga</givenname><familyname locale="en">Dudina</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="693"><givenname locale="en">Jiseung</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.2.131"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>2</number><year>2016</year></issue_identification>
+          <pages>131-142</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-06-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.2.143</id>
+        <publication version="1" status="3" date_published="2016-06-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="694">
+          <id type="doi" advice="update">10.7232/iems.2016.15.2.143</id>
+          <title locale="en">Some Properties of Complex Uncertain Process</title>
+          <abstract locale="en">&lt;p&gt;Uncertainty appears not only in real quantities but also in complex quantities. Complex uncertain process is essentially a sequence of complex uncertain variables indexed by time. In order to describe complex uncertain process, a formal definition of complex uncertain distribution is given in this paper, as well as the concepts of independence and variance. In addition, some properties of complex uncertain integral are presented.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="694" primary_contact="true"><givenname locale="en">Cuilian</givenname><familyname locale="en">You</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="695"><givenname locale="en">Na</givenname><familyname locale="en">Xiang</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.2.143"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>2</number><year>2016</year></issue_identification>
+          <pages>143-147</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-06-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.2.148</id>
+        <publication version="1" status="3" date_published="2016-06-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="696">
+          <id type="doi" advice="update">10.7232/iems.2016.15.2.148</id>
+          <title locale="en">Continuous Conditional Random Field Model for Predicting the Electrical Load of a Combined Cycle Power Plant</title>
+          <abstract locale="en">&lt;p&gt;Existing power plants may consume significant amounts of fuel and require high operating costs, partly because of poor electrical power output estimates. This paper suggests a continuous conditional random field (C-CRF) model to predict more precisely the full-load electrical power output of a base load operated combined cycle power plant. We introduce three feature functions to model association potential and one feature function to model interaction potential. Together, these functions compose the C-CRF model, and the model is transformed into a multivariate Gaussian distribution with which the operation parameters can be modeled more efficiently. The performance of our model in estimating power output was evaluated by means of a real dataset and our model outperformed existing methods. Moreover, our model can be used to estimate confidence intervals of the predicted output and calculate several probabilities.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="696" primary_contact="true"><givenname locale="en">Gilseung</givenname><familyname locale="en">Ahn</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="697"><givenname locale="en">Sun</givenname><familyname locale="en">Hur</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.2.148"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>2</number><year>2016</year></issue_identification>
+          <pages>148-155</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-06-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.2.156</id>
+        <publication version="1" status="3" date_published="2016-06-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="698">
+          <id type="doi" advice="update">10.7232/iems.2016.15.2.156</id>
+          <title locale="en">Uncertain Centralized/Decentralized Production-Distribution Planning Problem in Multi-Product Supply Chains: Fuzzy Mathematical Optimization Approaches</title>
+          <abstract locale="en">&lt;p&gt;Complex and uncertain issues in supply chain result in integrated decision making processes in supply chains. So decentralized (distributed) decision making (DDM) approach is considered as a crucial stage in supply chain planning. In this paper, an uncertain DDM through coordination mechanism is addressed for a multi-product supply chain planning problem. The main concern of this study is comparison of DDM approach with centralized decision making (CDM) approach while some parameters of decision making are assumed to be uncertain. The uncertain DDM problem is modeled through fuzzy mathematical programming in which products’ demands are assumed to be uncertain and modeled using fuzzy sets. Moreover, a CDM approach is customized and developed in presence of fuzzy parameters. Both approaches are solved using three fuzzy mathematical optimization methods. Hence, the contribution of this paper can be summarized as follows: 1) proposing a DDM approach for a multi-product supply chain planning problem; 2) Introducing a coordination mechanism in the proposed DDM approach in order to utilize the benefits of a CDM approach while using DDM approach; 3) Modeling the aforementioned problem through fuzzy mathematical programming; 4) Comparing the performance of proposed DDM and a customized uncertain CDM approach on multiproduct supply chain planning; 5) Applying three fuzzy mathematical optimization methods in order to address and compare the performance of both DDM and CDM approaches. The results of these fuzzy optimization methods are compared. Computational results illustrate that the proposed DDM approach closely approximates the optimal solutions generated by the CDM approach while the manufacturer’s and retailers’ decisions are optimized through a coordination mechanism making lasting relationship.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="698" primary_contact="true"><givenname locale="en">Kaveh</givenname><familyname locale="en">Khalili-Damghani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="699"><givenname locale="en">Peiman</givenname><familyname locale="en">Ghasemi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.2.156"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>2</number><year>2016</year></issue_identification>
+          <pages>156-172</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-06-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.2.173</id>
+        <publication version="1" status="3" date_published="2016-06-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="700">
+          <id type="doi" advice="update">10.7232/iems.2016.15.2.173</id>
+          <title locale="en">Consumers' Perception towards Corporate Social Responsibility and Repurchase Intention: A Study of Consumer Industry in Vietnam</title>
+          <abstract locale="en">&lt;p&gt;Nowadays Corporate social responsibility (CSR) has become a critical factor influencing customers' buying intention. The study conducted aims to explore the relationship between customers' perception towards CSR and their repurchase intention. The data was collected by using survey questionnaires from 320 individual customers living in Ho Chi Minh City and processed in SPSS software. The research results showed that among CSR components, economic and charitable responsibilities have a positive impact on Vietnamese customers' repurchase intention at the significance level of 1% and the two other factors at 10%. The findings assume that CSR components have become factors explaining customers' repurchase intention, especially for consumer goods, and firms should enforce their corporate social responsibility to capture customers' repurchase intention and in turn increase their customers' loyalty.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="700" primary_contact="true"><givenname locale="en">QuyVo</givenname><familyname locale="en">Thi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="701"><givenname locale="en">Phung Le</givenname><familyname locale="en">Van</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.2.173"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>2</number><year>2016</year></issue_identification>
+          <pages>173-180</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-06-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.2.181</id>
+        <publication version="1" status="3" date_published="2016-06-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="702">
+          <id type="doi" advice="update">10.7232/iems.2016.15.2.181</id>
+          <title locale="en">Generating New Product-Service System Concepts Using General Needs and Business System Evolution Patterns: A Furniture PSS Case</title>
+          <abstract locale="en">&lt;p&gt;In a product environment where various product-service systems (PSSs) are already being provided, the provision of a different type of PSS is difficult for second movers but necessary for their sustainability and differentiation. Despite the importance of providing distinguishing PSSs to market, prior PSS studies have not effectively considered the influence of existing PSSs in their methods. In response, we suggest an approach to generate new PSS concepts by employing general needs (GNs) and business system evolution patterns (BSEPs). Our approach 1) identifies customer GNs fulfilled by existing PSSs, 2) generates advanced PSS ideas from an evolutionary perspective by mapping the existing PSSs onto BSEPs, and 3) selects PSS ideas that can meet the unfulfilled or insufficiently considered GNs using a GN-PSS linking matrix, thereby generating new PSS concepts based on the selected ideas. The workings and practicability of this approach are illustrated using a PSS case study of furniture industry. This approach would provide PSS planners with an ability to generate the differentiated PSS concepts that handle the customer needs that have been untapped throughout a product's lifecycle. In addition, this approach as a module will have a synergetic effect when incorporated with other PSS methodologies.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="702" primary_contact="true"><givenname locale="en">Youngjin</givenname><familyname locale="en">Park</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="703"><givenname locale="en">Mujin</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="704"><givenname locale="en">Janghyeok</givenname><familyname locale="en">Yoon</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.2.181"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>2</number><year>2016</year></issue_identification>
+          <pages>181-195</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+    <date_published>2016-09-30</date_published>
+    <last_modified>2016-09-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.197</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="705">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.197</id>
+          <title locale="en">Method of Determining Future Facility Location with Maintaining Present Accessibility</title>
+          <abstract locale="en">&lt;p&gt;The public services closely related to the daily lives of the Japanese people, such as firefighting, police or primary school education, are largely financed by the local governments. As the population as a whole in Japan declines, the population in local regions are forecasted to experience particularly rapid decline in the future, and it is inevitable to reduce the cost of public services provided by the local governments to keep their financial basis sustainable. In order to provide public services to the people properly and fairly, the local governments own and utilize their public facilities, such as fire stations, police stations or primary schools. On the other hand, we have to secure the accessibility, which is the condition of accessing a facility easily in a whole local city including the high population density area and low population density area. In this paper, we propose a method of determining the number of future facilities and its facility locations in which we maintain the present accessibility. In our proposed method, we determine them comparing the accessibility measurement calculated by facility location model using the present and future population. We adopted k-centdian model as the facility location model, which can secure the accessibility in a whole local city determining the weights of both areas. We applied our proposed method to fire station in Iwaki city, Japan. The results suggested that 7 facilities would be reduced in 2064, after 50 years from 2014. Additionally, we confirmed that the future facility location had secured accessibility in both high and low population density area.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="705" primary_contact="true"><givenname locale="en">Wataru</givenname><familyname locale="en">Takahagi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="706"><givenname locale="en">Yasushi</givenname><familyname locale="en">Sumitani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="707"><givenname locale="en">Hirotaka</givenname><familyname locale="en">Takahashi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="708"><givenname locale="en">Yuto</givenname><familyname locale="en">Omae</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="4" id="709"><givenname locale="en">Kazuki</givenname><familyname locale="en">Sakai</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.197"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>197-205</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.206</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="710">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.206</id>
+          <title locale="en">A High Quality Solution Constructive Heuristic for No-Wait Flow Shop Scheduling Problem</title>
+          <abstract locale="en">&lt;p&gt;This paper deals with the no-wait flow shop scheduling problem in order to minimize the total time to complete the schedule or makespan. It is introduced a constructive heuristic which builds the production schedule from job partial sequences by using an appropriate mechanism of insertion. An extensive computational experiment has been performed to evaluate the performance of proposed heuristic. Experimental results have clearly shown that the presented heuristic provides better solutions than those from the best heuristics existing.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="710" primary_contact="true"><givenname locale="en">Marcelo Seido</givenname><familyname locale="en">Nagano</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="711"><givenname locale="en">Hugo Hissashi</givenname><familyname locale="en">Miyata</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.206"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>206-214</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.215</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="712">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.215</id>
+          <title locale="en">Decision Making Method to Select Team Members Applying Personnel Behavior Based Lean Model</title>
+          <abstract locale="en">&lt;p&gt;Design of personnel teams has been studied from diverse perspectives; the most common are the people and systems requirements perspectives. All these point of view are linked, which is the reason why it is necessary to study them simultaneously. Considering this gap, a decision making model is developed based on factors, models, and requirements mentioned in the literature. The model is applied to a real case. The findings indicate that the Personnel Behavior Based Lean model (PBBL) can be converted into a decision making model for the selection of team members. The study is focused not only on the individual candidates' knowledge, skills, and aptitudes, but also on how the model considers the company requirements, conflicts, and the importance of each person to the project.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="712" primary_contact="true"><givenname locale="en">Jonnatan</givenname><familyname locale="en">Aviles-Gonzalez</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="713"><givenname locale="en">Neale R.</givenname><familyname locale="en">Smith</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="714"><givenname locale="en">Rupy</givenname><familyname locale="en">Sawhney</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.215"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>215-223</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.224</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="715">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.224</id>
+          <title locale="en">Language-Independent Word Acquisition Method Using a State-Transition Model</title>
+          <abstract locale="en">&lt;p&gt;The use of new words, numerous spoken languages, and abbreviations on the Internet is extensive. As such, automatically acquiring words for the purpose of analyzing Internet content is very difficult. In a previous study, we proposed a method for Japanese word segmentation using character N-grams. The previously proposed method is based on a simple state-transition model that is established under the assumption that the input document is described based on four states (denoted as A, B, C, and D) specified beforehand: state A represents words (nouns, verbs, etc.); state B represents statement separators (punctuation marks, conjunctions, etc.); state C represents postpositions (namely, words that follow nouns); and state D represents prepositions (namely, words that precede nouns). According to this state-transition model, based on the states applied to each pseudo-word, we search the document from beginning to end for an accessible pattern. In other words, the process of this transition detects some words during the search. In the present paper, we perform experiments based on the proposed word acquisition algorithm using Japanese and Chinese newspaper articles. These articles were obtained from Japan's Kyoto University and the Chinese People's Daily. The proposed method does not depend on the language structure. If text documents are expressed in Unicode the proposed method can, using the same algorithm, obtain words in Japanese and Chinese, which do not contain spaces between words. Hence, we demonstrate that the proposed method is language independent.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="715" primary_contact="true"><givenname locale="en">Bin</givenname><familyname locale="en">Xu</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="716"><givenname locale="en">Naohide</givenname><familyname locale="en">Yamagishi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="717"><givenname locale="en">Makoto</givenname><familyname locale="en">Suzuki</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="718"><givenname locale="en">Masayuki</givenname><familyname locale="en">Goto</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.224"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>224-230</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.231</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="719">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.231</id>
+          <title locale="en">Comparison of Rigorous Design Procedure with Approximate Design Procedure for Variable Sampling Plans Indexed by Quality Loss</title>
+          <abstract locale="en">&lt;p&gt;Traditional acceptance sampling plans have focused on the proportion of nonconforming items as an attribute criterion for quality. In today's modern quality management under high quality production environments, the reduction of the deviation from a target value in a quality characteristic has become the most important purpose. In consequence, various inspection plans for the purpose of reducing the deviation from the target value in the quality characteristic have been investigated. In this case, a concept of the quality loss evaluated by the deviation from the target value has been accepted as the variable evaluation criterion of quality. Further, some quality measures based on the quality loss have been devised; e.g. the process loss and the process capability index. Then, as one of inspection plans based on the quality loss, the rigorous design procedure for the variable sampling plan having desired operating characteristics (VS-OC plan) indexed by the quality loss has been proposed by Yen and Chang in 2009. By the way, since the estimator of the quality loss obeys the non-central chi-square distribution, the rigorous design procedure for the VS-OC plan indexed by the quality loss is complicated. In particular, the rigorous design procedure for the VS-OC plan requires a large number of the repetitive and complicated numerical calculation about the non-central chi-square distribution. On the other hand, an approximate design procedure for the VS-OC plan has been proposed before the proposal of the above rigorous design procedure. The approximate design procedure for the VS-OC plan has been constructed by combining Patnaik approximation relating the non-central chi-square distribution to the central chi-square distribution and Wilson-Hilferty approximation relating the central chi-square distribution to the standard normal distribution. Then, the approximate design procedure has been devised as a convenient procedure without complicated and repetitive numerical calculations. In this study, through some comparisons between the rigorous and approximate design procedures, the applicability of the approximate design procedure has been confirmed.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="719" primary_contact="true"><givenname locale="en">Yoma</givenname><familyname locale="en">Ishii</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="720"><givenname locale="en">Ikuo</givenname><familyname locale="en">Arizono</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="721"><givenname locale="en">Ryosuke</givenname><familyname locale="en">Tomohiro</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="722"><givenname locale="en">Yasuhiko</givenname><familyname locale="en">Takemoto</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.231"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>231-238</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.239</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="723">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.239</id>
+          <title locale="en">A Comparative Analysis of Undergraduate and Postgraduate Training in Health Care Management</title>
+          <abstract locale="en">&lt;p&gt;This study is to prepare curriculum in South Korea to train outstanding individual in the fields of Health Care Management for the global age, hospitals' administration managers, professors and students were targeted to carry out the survey and the collected questionnaires were processed with SPSS Ver. 21.0 statistic package, based on this the suitability of the current Health Care Management curriculum and postgraduate curriculum was inspected and improvement plan was deducted, and also through comparative analysis of the Health Care Management curriculum for undergraduate and postgraduate in the United Kingdom and United States, optimum improvement suggestions were made. Based on the research result, the priority to improve and consolidate from undergraduate curriculum was the strengthening of the working-level education, the most needed ability in the future is global negotiation and dispute/conflict adjustment which needs supplementation. Also, after analyzing the undergraduate curriculum of the United States and United Kingdom, it is needed that the development of the capacity to lead organizations for healthcare and subjects for the establishment of health policy should be reflected.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="723" primary_contact="true"><givenname locale="en">Myung-Dalm</givenname><familyname locale="en">Kong</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.239"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>239-250</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.251</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="724">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.251</id>
+          <title locale="en">Analysis of the Relationship between CSR Activity and Purchase Motivation</title>
+          <abstract locale="en">&lt;p&gt;Companies have developed a keen interest in bolstering their CSR activities. Especially in Japan, CSR is strongly associated with social contribution and $m{\acute{e}}c{\acute{e}}nat$ activities. On the other hand, the primary purpose of companies is to provide their products and services to consumers and thereby return value to their shareholders through sales and profits. It is, however, difficult to estimate directly the relationship between CSR and sales/profits. This study focuses particularly on CSR activities related to environmental and consumer issues and community involvement and development. It is also analyzed the relationship between the degree of CSR empathy and product purchase motivation. For accomplishment the purpose, a questionnaire is designed that elicits the respondent's degree of purchase intention and empathy toward CSR activities supported through sales. The object industry for questionnaires is TV maker. For results of the questionnaire, a covariance structure analysis is conducted to understand potential relationships among CSR activities, sales, and disposable budget. Through this study, it is able to clear the relationship between CSR activities and sales/profits. It is one of the advice to future prospect, strategy and CSR concept for the companies.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="724" primary_contact="true"><givenname locale="en">Yoshiki</givenname><familyname locale="en">Nakamura</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.251"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>251-258</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.259</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="7" access_status="0" primary_contact_id="725">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.259</id>
+          <title locale="en">Enhanced OLSR Routing Protocol Using Link-Break Prediction Mechanism for WSN</title>
+          <abstract locale="en">&lt;p&gt;In Wireless Sensor Network, various routing protocols were employed by our Research and Development community to improve the energy efficiency of a network as well as to control the traffic by considering the terms, i.e. Packet delivery rate, the average end-to-end delay, network routing load, average throughput, and total energy consumption. While maintaining network connectivity for a long-term duration, it's necessary that routing protocol must perform in an efficient way. As we discussed Optimized Link State Routing protocol between all of them, we find out that this protocol performs well in the large and dense networks, but with the decrease in network size then scalability of the network decreases. Whenever a link breakage is encountered, OLSR is not able to periodically update its routing table which may create a redundancy problem. To resolve this issue in the OLSR problem of redundancy and predict link breakage, an enhanced protocol, i.e. S-OLSR (More Scalable OLSR) protocol has been proposed. At the end, a comparison among different existing protocols, i.e. DSR, AODV, OLSR with the proposed protocol, i.e. S-OLSR is drawn by using the NS-2 simulator.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="725" primary_contact="true"><givenname locale="en">Sukhleen</givenname><familyname locale="en">Jaggi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="726"><givenname locale="en">Er. Vikas</givenname><familyname locale="en">Wasson</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.259"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>259-267</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.268</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="8" access_status="0" primary_contact_id="727">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.268</id>
+          <title locale="en">Enhanced Hybrid Routing Protocol for Load Balancing in WSN Using Mobile Sink Node</title>
+          <abstract locale="en">&lt;p&gt;Load balancing is a significant technique to prolong a network's lifetime in sensor network. This paper introduces a hybrid approach named as Load Distributing Hybrid Routing Protocol (LDHRP) composed with a border node routing protocol (BDRP) and greedy forwarding (GF) strategy which will make the routing effective, especially in mobility scenarios. In an existing solution, because of the high network complexity, the data delivery latency increases. To overcome this limitation, a new approach is proposed in which the source node transmits the data to its respective destination via border nodes or greedily until the complete data is transmitted. In this way, the whole load of a network is evenly distributed among the participating nodes. However, border node is mainly responsible in aggregating data from the source and further forwards it to mobile sink; so there will be fewer chances of energy expenditure in the network. In addition to this, number of hop counts while transmitting the data will be reduced as compared to the existing solutions HRLBP and ZRP. From the simulation results, we conclude that proposed approach outperforms well than existing solutions in terms including end-to-end delay, packet loss rate and so on and thus guarantees enhancement in lifetime.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="727" primary_contact="true"><givenname locale="en">Rajwinder</givenname><familyname locale="en">Kaur</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="728"><givenname locale="en">Gurleen Kaur</givenname><familyname locale="en">Shergi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.268"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>268-277</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-09-30" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.3.278</id>
+        <publication version="1" status="3" date_published="2016-09-30" section_ref="ART" seq="9" access_status="0" primary_contact_id="729">
+          <id type="doi" advice="update">10.7232/iems.2016.15.3.278</id>
+          <title locale="en">Architectural Design of Terminal Operating System for a Container Terminal Based on a New Concept</title>
+          <abstract locale="en">&lt;p&gt;Automation ensures accurate and well-organized container transportation in container terminals. This paper addresses operational issues such as equipment scheduling and the coordination between various pieces of equipment in a rail-based automated container terminal. Containers are relayed using multiple types of equipment from road trucks to a vessel and vice versa. Therefore, handshaking is required during a container transfer between different pieces of equipment. Synchronization between the schedules of all the equipment is important to reduce equipment waiting times and the time required for transporting containers, which results in a short turnaround time for a vessel. This paper proposes an integrated control system with the objective of synchronizing the operations of different types of equipment, provides a list of decisions to be made by the control module of each type of equipment, and shows all the required information transfers between control modules. A scheme for the integrated scheduling of multiple types of equipment is proposed. The decisions made by each control module in a real-time fashion are listed with detailed explanations, and the information transfer between managers in a real-time situation at the proposed terminal is described.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="729" primary_contact="true"><givenname locale="en">Ivan Kristianto</givenname><familyname locale="en">Singgih</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="730"><givenname locale="en">Xuefeng</givenname><familyname locale="en">Jin</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="731"><givenname locale="en">Soondo</givenname><familyname locale="en">Hong</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="732"><givenname locale="en">Kap Hwan</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.3.278"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>3</number><year>2016</year></issue_identification>
+          <pages>278-288</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+    <date_published>2016-12-30</date_published>
+    <last_modified>2016-12-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.289</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="733">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.289</id>
+          <title locale="en">Foreword: Special Issue on Engineering Design and Industrial Development</title>
+          
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="733" primary_contact="true"><givenname locale="en">Nader</givenname><familyname locale="en">Nourdanseh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.289"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>289-289</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.290</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="734">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.290</id>
+          <title locale="en">Using S Technology, in the Automotive Industry, with the Approach of Its Implementation in Commercial Vehicles</title>
+          <abstract locale="en">&lt;p&gt;The successful transfer of technology, needs to recognize the industrial purposes, resources, technology, innovation and the mode of transmission, methods of transmission, influential factors, it's how to recruit and how to develop, and each of these cognitive relies on special expertise. One of the important technologies is automotive technology, and s technology is important for the transition and its development in recent years. Hence, in this paper, after studying Iran and the world's automotive and emerging technologies situation, the status of commercial vehicles and s technology model are studied based on external models, technical specifications, and cost. In this way, we examine the incidence and the applicability of the technology used in the production of heavy-duty vehicles, in recent years, with the passage of time, and we examine the technology lifecycle, from the perspective of physical characteristics and technical features. The results show that the technology of the studied heavy-duty vehicles (Titan) is close to the time of his fall, because spending puberty, so, according to the investigation of new technologies, we should strive to create changes in vehicle technology.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="734" primary_contact="true"><givenname locale="en">Gholamhossein</givenname><familyname locale="en">Soleimani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="735"><givenname locale="en">Magsod</givenname><familyname locale="en">Amiri</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="736"><givenname locale="en">Seyed Mohammadali</givenname><familyname locale="en">Khatami</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="737"><givenname locale="en">MohammadJavad</givenname><familyname locale="en">Isfahani</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.290"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>290-297</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.298</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="738">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.298</id>
+          <title locale="en">Developing a Model to Explain the Process of Technology Transfer at Entrepreneurial University</title>
+          <abstract locale="en">&lt;p&gt;The gap between universities, scientific centers and industrial-production units is one of higher education concerns. In academic entrepreneurship, the university work simultaneously in education, research and entrepreneurship. The universities play a key and important role in providing educational opportunities in economic development. This research aims to develop and expand science as well as help managers to explain the process of technology transfer in entrepreneurial university. This research is applied-developmental type and on the other hand, data driven theories have been used in this study. Current model is generally tried to meanwhile compensate previous shortcomings, include some strengths such as considering domestic factors of Iran as well as update effective factors on the process of technology transfer. Finally the suggested model has been compared with existing well-known models that each one of those models have some drawbacks which have been tried to be minimized in suggested model as much as possible.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="738" primary_contact="true"><givenname locale="en">Mohsen</givenname><familyname locale="en">Soleimani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="739"><givenname locale="en">Akbar Alem</givenname><familyname locale="en">Tabriz</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="740"><givenname locale="en">Sohrab Khalili</givenname><familyname locale="en">Shavarini</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.298"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>298-306</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.307</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="741">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.307</id>
+          <title locale="en">Application of Advanced Impact Analysis in Developing Iran's Gas Industry Scenarios</title>
+          <abstract locale="en">&lt;p&gt;According to most of energy sector experts, at least in the next two decades, fossil energy plays important role in fulfilling required energy in the world. Based on these conditions, the investigation of the conditions of major countries providing natural gas in the world can be useful in analysis of future development of this clean fuel. According to the latest estimations of British Petroleum Company, Iran with 18.2% natural gas reservoirs has the first natural gas reservoirs in the world. The main purpose of this paper is developing scenarios of gas industry in Iran. To achieve the mentioned goals, besides investigation of existing methods of scenario design and existing production scenarios, natural gas export and consumption in Iran and the world in 2035, the most important scenarios of gas industry in Iran are formulated by critical uncertainty analysis approach using quantitative advanced time based impact analysis in 2035 horizon.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="741" primary_contact="true"><givenname locale="en">Yasser</givenname><familyname locale="en">Servati</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="742"><givenname locale="en">Seyed Hassan</givenname><familyname locale="en">Ghodsypour</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="743"><givenname locale="en">Mansooreh</givenname><familyname locale="en">Soleimani</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.307"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>307-317</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.318</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="744">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.318</id>
+          <title locale="en">Determining the Optimum Brands Diversity of Cheese Using PSO (Case Study: Mashhad)</title>
+          <abstract locale="en">&lt;p&gt;In the current study, factors affecting cheese brands products in grocery stores were evaluated with an emphasis on diversity. The sample data were collected from Noushad and Pegah Milk Industry in 2015 and data were extracted, reviewed, and analyzed from 435 grocery stores in Mashhad using seemingly unrelated regression model and particle swarm optimization algorithm. Results showed that optimum amount of Kalleh product diversity is higher than other competitors in the market, and Kalleh UF diversity is 100 to 250 grams, and Kalleh UF diversity with weight of 300 to 500 grams is more than other modes of diversity, and Kalleh brand must remove tin cheese from the market. Sabah Brand also should eliminate its glass and creamy diversity from market, UF diversity is mostly welcomed in market.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="744" primary_contact="true"><givenname locale="en">Amir</givenname><familyname locale="en">Dadrasmoghadam</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="745"><givenname locale="en">Mohammad</givenname><familyname locale="en">Ghorbani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="746"><givenname locale="en">Alireza</givenname><familyname locale="en">Karbasi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="747"><givenname locale="en">Mohammad Reza</givenname><familyname locale="en">Kohansal</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.318"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>318-323</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.324</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="748">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.324</id>
+          <title locale="en">Application of a Hybrid System of Probabilistic Neural Networks and Artificial Bee Colony Algorithm for Prediction of Brand Share in the Market</title>
+          <abstract locale="en">&lt;p&gt;Manufacturers and retailers are interested in how prices, promotions, discounts and other marketing variables can influence the sales and shares of the products that they produce or sell. Therefore, many models have been developed to predict the brand share. Since the customer choice models are usually used to predict the market share, here we use hybrid model of Probabilistic Neural Network and Artificial Bee colony Algorithm (PNN-ABC) that we have introduced to model consumer choice to predict brand share. The evaluation process is carried out using the same data set that we have used for modeling individual consumer choices in a retail coffee market. Then, to show good performance of this model we compare it with Artificial Neural Network with one hidden layer, Artificial Neural Network with two hidden layer, Artificial Neural Network trained with genetic algorithms (ANN-GA), and Probabilistic Neural Network. The evaluated results show that the offered model is outperforms better than other previous models, so it can be use as an effective tool for modeling consumer choice and predicting market share.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="748" primary_contact="true"><givenname locale="en">Jamal</givenname><familyname locale="en">Shahrabi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="749"><givenname locale="en">Sara Mottaghi</givenname><familyname locale="en">Khameneh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.324"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>324-334</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.335</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="750">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.335</id>
+          <title locale="en">Causes of Delay in Khuzestan Steel Company Construction Projects</title>
+          <abstract locale="en">&lt;p&gt;Construction project is a competitive business with high risk especially in developing countries like Iran which faces with many problems such as delay and time and costs increases. Thus, the first priority here is to determine the causes of prolongation of construction projects and to evaluate their importance. Khuzestan Steel Company (KSC) has made important contribution to the projects in Iran and in turn is required to finish them on time. In this study, an attempt was made to investigate the causes of delay in implementation of construction projects held by this company. Data was collected through questionnaire distributed among the sample including 10 owners, 10 consultants and 15 con-tractors. Accordingly, participants rated the causes in the questionnaire so the most important priorities of each area were specified using TOPSIS method. The results showed that according to the employers, consultants and contractors' viewpoints, the most important reason for delays in construction projects of KSC is related to the financial matters. Hence, according to the results obtained, causes for delays in the company's projects are largely related to the drilling permits and long administrative cycle to renew them. Besides, continuous production of steel in this company is another reason to delays of construction projects.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="750" primary_contact="true"><givenname locale="en">Sajjad</givenname><familyname locale="en">Saeb</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="751"><givenname locale="en">Navid</givenname><familyname locale="en">Khayat</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="752"><givenname locale="en">Abdulrasoul</givenname><familyname locale="en">Telvari</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.335"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>335-344</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.345</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="7" access_status="0" primary_contact_id="753">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.345</id>
+          <title locale="en">Investigating the Relationship of Sustainability Factors with Project Management Success</title>
+          <abstract locale="en">&lt;p&gt;One of the main concerns of the present age, is attending to the issue of sustainability that in recent decades, the concept of it has grown in terms of recognition and importance. Sustainability have defined further the development of the welfare and living standards of the present generation, without the lives of future generations is at stake. One of these tasks of the business is project management and today, "green or sustainable project management" as one of the most important global trends of project management have been identified. The issue of present study was to investigate the relationship of sustainability factors with success of a project. The population of the research consists of directors of oil and gas in the South Pars region including 150 people that according to Cochran formula, the number of samples were obtained 108 people. In this study, data collection was conducted based on a structured questionnaire that from a sample set of questions was used for sustainability impact on 6 scale of project management success. For this purpose, the whole five-item Likert has been used. Also for statistical analysis, PLS software was used. The results of path analysis at confidence level of 95%, showed a significant relationship exists between "sustainability factor" and "project success criteria." Since the correlation coefficient is positive, so this type of relationship is positive. Thus all the hypotheses at confidence level of 95 percent was confirmed and it became clear that there is a significant positive relationship between "sustainability factors" and "project success criteria."&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="753" primary_contact="true"><givenname locale="en">Mohammad</givenname><familyname locale="en">Khalilzadeh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="754"><givenname locale="en">Hassan</givenname><familyname locale="en">Akbari</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="755"><givenname locale="en">Amin</givenname><familyname locale="en">Foroughi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.345"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>345-353</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.354</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="8" access_status="0" primary_contact_id="756">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.354</id>
+          <title locale="en">Multi-Objective Soft Computing-Based Approaches to Optimize Inventory-Queuing-Pricing Problem under Fuzzy Considerations</title>
+          <abstract locale="en">&lt;p&gt;Due to uncertain environment, various parameters such as price, queuing length, warranty, and so on influence on inventory models. In this paper, an inventory-queuing-pricing problem with continuous review inventory control policy and batch arrival queuing approach, is presented. To best of our knowledge, (I) demand function is stochastic and price dependent; (II) due to the uncertainty in real-world situations, a fuzzy programming approach is applied. Therefore, the presented model with goal of maximizing total profit of system analyzes the price and order quantity decision variables. Since the proposed model belongs to NP-hard problems, Pareto-based approaches based on non-dominated ranking and sorting genetic algorithm are proposed and justified to solve the model. Several numerical illustrations are generated to demonstrate the model validity and algorithms performance. The results showed the applicability and robustness of the proposed soft-computing-based approaches to analyze the problem.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="756" primary_contact="true"><givenname locale="en">Alireza</givenname><familyname locale="en">Alinezhad</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="757"><givenname locale="en">Amin</givenname><familyname locale="en">Mahmoudi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="758"><givenname locale="en">Vahid</givenname><familyname locale="en">Hajipour</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.354"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>354-363</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.364</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="9" access_status="0" primary_contact_id="759">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.364</id>
+          <title locale="en">The Balancing of Disassembly Line of Automobile Engine Using Genetic Algorithm (GA) in Fuzzy Environment</title>
+          <abstract locale="en">&lt;p&gt;Disassembly is one of the important activities in treating with the product at the End of Life time (EOL). Disassembly is defined as a systematic technique in dividing the products into its constituent elements, segments, sub-assemblies, and other groups. We concern with a Fuzzy Disassembly Line Balancing Problem (FDLBP) with multiple objectives in this article that it needs to allocation of disassembly tasks to the ordered group of disassembly Work Stations. Tasks-processing times are fuzzy numbers with triangular membership functions. Four objectives are acquired that include: (1) Minimization of number of disassembly work stations; (2) Minimization of sum of idle time periods from all work stations by ensuring from similar idle time at any work-station; (3) Maximization of preference in removal the hazardous parts at the shortest possible time; and (4) Maximization of preference in removal the high-demand parts before low-demand parts. This suggested model was initially solved by GAMS software and then using Genetic Algorithm (GA) in MATLAB software. This model has been utilized to balance automotive engine disassembly line in fuzzy environment. The fuzzy results derived from two software programs have been compared by ranking technique using mean and fuzzy dispersion with each other. The result of this comparison shows that genetic algorithm and solving it by MATLAB may be assumed as an efficient solution and effective algorithm to solve FDLBP in terms of quality of solution and determination of optimal sequence.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="759" primary_contact="true"><givenname locale="en">Masoud</givenname><familyname locale="en">Seidi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="760"><givenname locale="en">Saeed</givenname><familyname locale="en">Saghari</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.364"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>364-373</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.374</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="10" access_status="0" primary_contact_id="761">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.374</id>
+          <title locale="en">Optimizing Bi-Objective Multi-Echelon Multi-Product Supply Chain Network Design Using New Pareto-Based Approaches</title>
+          <abstract locale="en">&lt;p&gt;The efficiency of a supply chain can be extremely affected by its design which includes determining the flow pattern of material from suppliers to costumers, selecting the suppliers, and defining the opened facilities in network. In this paper, a multi-objective multi-echelon multi-product supply chain design model is proposed in which several suppliers, several manufacturers, several distribution centers as different stages of supply chain cooperate with each other to satisfy various costumers' demands. The multi-objectives of this model which considered simultaneously are 1-minimize the total cost of supply chain including production cost, transportation cost, shortage cost, and costs of opening a facility, 2-minimize the transportation time from suppliers to costumers, and 3-maximize the service level of the system by minimizing the maximum level of shortages. To configure this model a graph theoretic approach is used by considering channels among each two facilities as links and each facility as the nodes in this configuration. Based on complexity of the proposed model a multi-objective Pareto-based vibration damping optimization (VDO) algorithm is applied to solve the model and finally non-dominated sorting genetic algorithm (NSGA-II) is also applied to evaluate the performance of MOVDO. The results indicated the effectiveness of the proposed MOVDO to solve the model.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="761" primary_contact="true"><givenname locale="en">Hamid Reza</givenname><familyname locale="en">Jafari</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="762"><givenname locale="en">Mehdi</givenname><familyname locale="en">Seifbarghy</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.374"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>374-384</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="12" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.385</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="11" access_status="0" primary_contact_id="763">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.385</id>
+          <title locale="en">Modeling and Analyzing One Vendor-Multiple Retailers VMI SC Using Stackelberg Game Theory</title>
+          <abstract locale="en">&lt;p&gt;Game theory is a powerful tool for analyzing the Supply chain (SC) with different conflicting elements. Among them, the Stackelberg game is the one in which a player as leader has more power than the other ones as followers. Since in many SC systems one element has, in essence, more power than the others; the Stackelberg game has found many applications in SC studies. In this paper, we apply the Stackelberg game-theoretic approach and the corresponding equilibrium point to formulate and analyze a two echelon VMI SC. Comprehensive computational results on an experimental case are conducted to numerically analyze the performance of VMI system against three groups of critical parameters. Moreover, a critical comparison demonstrates the poorer performance of decentralized VMI system than centralized one. This naturally necessitates designing proper contracts between VMI partners in order to more effectively implement the realistic decentralized system.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="763" primary_contact="true"><givenname locale="en">Amir-Mohammad</givenname><familyname locale="en">Golmohammadi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="764"><givenname locale="en">Negar Jahanbakhsh</givenname><familyname locale="en">Javid</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="765"><givenname locale="en">Lily</givenname><familyname locale="en">Poursoltan</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="766"><givenname locale="en">Hamid</givenname><familyname locale="en">Esmaeeli</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.385"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>385-395</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="13" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.396</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="12" access_status="0" primary_contact_id="767">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.396</id>
+          <title locale="en">Hydraulic Analysis of Urban Water-Supply Networks in Marivan</title>
+          
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="767" primary_contact="true"><givenname locale="en">Mohammad Ghareb</givenname><familyname locale="en">Tavosi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="768"><givenname locale="en">Maaroof</givenname><familyname locale="en">Siosemarde</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.396"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>396-402</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="14" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.403</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="13" access_status="0" primary_contact_id="769">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.403</id>
+          <title locale="en">Integrated Simulation Modeling of Business, Maintenance and Production Systems for Concurrent Improvement of Lead Time, Cost and Production Rate</title>
+          <abstract locale="en">&lt;p&gt;The objective of this study is to integrate the business, maintenance and production processes of a manufacturing system by incorporating errors. First, the required functions are estimated according to the historical data. The system activities are simulated by Visual SLAM software and the required outputs are obtained. Several outputs including lead times in different dimensions, total cost and production rates are computed through simulation. Finally, data envelopment analysis (DEA) is utilized in order to select the best option between the defined scenarios due to the multi-criteria feature of the problem. This is the first study in which the lead times, cost and production rates are simultaneously considered in the integrated system imposed of business, maintenance and production processes by incorporating errors. In the current study, the major bottlenecks of the system being studied are identified and suggested different strategies to improve the system and make the best decision.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="769" primary_contact="true"><givenname locale="en">Bahman</givenname><familyname locale="en">Paknafs</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="770"><givenname locale="en">Ali</givenname><familyname locale="en">Azadeh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.403"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>403-431</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2016-12-30" status="3" submission_progress="" current_publication_id="15" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2016.15.4.432</id>
+        <publication version="1" status="3" date_published="2016-12-30" section_ref="ART" seq="14" access_status="0" primary_contact_id="771">
+          <id type="doi" advice="update">10.7232/iems.2016.15.4.432</id>
+          <title locale="en">Designing Statistical Test for Mean of Random Profiles</title>
+          
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="771" primary_contact="true"><givenname locale="en">Mehrab</givenname><familyname locale="en">Bahri</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="772"><givenname locale="en">Abdollah</givenname><familyname locale="en">Hadi-Vencheh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2016.15.4.432"/>
+          </article_galley>
+          <issue_identification><volume>15</volume><number>4</number><year>2016</year></issue_identification>
+          <pages>432-445</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+</issues>

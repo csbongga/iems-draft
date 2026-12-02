@@ -1,0 +1,999 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+    <date_published>2017-03-30</date_published>
+    <last_modified>2017-03-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.001</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="773">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.001</id>
+          <title locale="en">Optimal Operation for Reverse Supply Chain Incorporating Inspection Policy into Remanufacturing of Used Products</title>
+          <abstract locale="en">&lt;p&gt;This paper discusses a reverse supply chain (RSC) which consists of the process flows from procurement of used products collected from a market, through remanufacturing products from the used products, to sales of the products in a market. In general, it is conceivable for the RSC to face the uncertainty in quality of used products collected from a market. Inspection is one of efficient methods to deal with the problem regarding quality of used products. However, there is a trade-off between inspection cost and inspection accuracy. This paper focuses on the following five types of inspection: (1) 100% inspection, (2) sampling inspection, (3) sampling inspection with screening of rejected lots, (4) sampling inspection with screening of acceptable lots, and (5) no inspection, and determines the optimal operation consisting of the optimal number of procured used products and the optimal inspection policy. Numerical analysis clarifies not only how changes of conditions of the RSC affect the manufacturer's optimal operation but also features of each inspection type. In addition, from the results of numerical analysis, this paper shows the usability to add the proposed inspection in this paper, the sampling inspection with screening of acceptable lots, to choices of inspection type.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="773" primary_contact="true"><givenname locale="en">Shin</givenname><familyname locale="en">Yamaguchi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="774"><givenname locale="en">Etsuko</givenname><familyname locale="en">Kusukawa</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.001"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>1-21</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.022</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="775">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.022</id>
+          <title locale="en">Mean-Variance Analysis for Optimal Operation and Supply Chain Coordination in a Green Supply Chain</title>
+          <abstract locale="en">&lt;p&gt;It is urgently-needed to construct a green supply chain (GSC) from collection of used products through recycling of them to sales of products using the recycled parts. Besides, it is necessary to consider the uncertainty in product demand as a risk in a GSC. This study proposes the optimal operations for a GSC with a retailer and a manufacturer. A retailer pays an incentive for collection of used products from customers and sells a single type of products in a market. A manufacturer produces the products ordered by the retailer, using recyclable parts with acceptable quality and compensates the collection cost of used products as to the recycled parts. This paper discusses the following risk attitudes: risk-neutral attitude, risk-averse attitude, and risk-prone attitude. Using mean-variance analysis, the optimal decisions for product order quantity, collection incentive, and lower limit of quality level, in the decentralized GSC (DGSC) and the integrated GSC (IGSC) are made. DGSC optimizes the utility function of each member. IGSC does that of the whole system. The analysis numerically investigates how (i) risk attitude and (ii) quality of recyclable parts affect the optimal operations. Supply chain coordination between GSC members to shift IGSC from DGSC is discussed.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="775" primary_contact="true"><givenname locale="en">Shin</givenname><familyname locale="en">Yamaguchi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="776"><givenname locale="en">Hirofumi</givenname><familyname locale="en">Goto</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="777"><givenname locale="en">Etsuko</givenname><familyname locale="en">Kusukawa</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.022"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>22-43</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.044</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="778">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.044</id>
+          <title locale="en">Stochastic Programming for the Optimization of Transportation-Inventory Strategy</title>
+          <abstract locale="en">&lt;p&gt;In today's competitive environment, supply chain management is a major concern for a company. Two of the key issues in supply chain management are transportation and inventory management. To achieve significant savings, companies should integrate these two issues instead of treating them separately. In this paper we develop a framework for modeling stochastic programming in a supply chain that is subject to demand uncertainty. With reasonable assumptions, two stochastic programming models are presented, respectively, including a single-period and a multi-period situations. Our assumptions allow us to capture the stochastic nature of the problem and translate it into a deterministic model. And then, based on the genetic algorithm and stochastic simulation, a solution method is developed to solve the model. Finally, the computational results are provided to demonstrate the effectiveness of our model and algorithm.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="778" primary_contact="true"><givenname locale="en">Mou</givenname><familyname locale="en">Deyi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="779"><givenname locale="en">Zhang</givenname><familyname locale="en">Xiaoqian</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.044"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>44-51</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.052</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="780">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.052</id>
+          <title locale="en">Optimizing Concurrent Spare Parts Inventory Levels for Warships Under Dynamic Conditions</title>
+          <abstract locale="en">&lt;p&gt;The inventory level of concurrent spare parts (CSP) has a significant impact on the availability of a weapon system. A failure rate function might be of particular importance in deciding the CSP inventory level. We developed a CSP optimization model which provides a compromise between purchase costs and shortage costs on the basis of the Weibull and the exponential failure rate functions, assuming that a failure occurs according to the (non-) homogeneous Poisson process. Computational experiments using the data obtained from the Korean Navy identified that, throughout the initial provisioning period, the optimization model using the exponential failure rate tended to overestimate the optimal CSP level, leading to higher purchase costs than the one using the Weibull failure rate. A Pareto optimality was conducted to find an optimal combination of these two failure rate functions as input parameters to the model, and this provides a practical solution for logistics managers.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="780" primary_contact="true"><givenname locale="en">Seongmin</givenname><familyname locale="en">Moon</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="781"><givenname locale="en">Jinho</givenname><familyname locale="en">Lee</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.052"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>52-63</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.064</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="782">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.064</id>
+          <title locale="en">Biological Feature Selection and Disease Gene Identification using New Stepwise Random Forests</title>
+          <abstract locale="en">&lt;p&gt;Identifying disease genes from human genome is a critical task in biomedical research. Important biological features to distinguish the disease genes from the non-disease genes have been mainly selected based on traditional feature selection approaches. However, the traditional feature selection approaches unnecessarily consider many unimportant biological features. As a result, although some of the existing classification techniques have been applied to disease gene identification, the prediction performance was not satisfactory. A small set of the most important biological features can enhance the accuracy of disease gene identification, as well as provide potentially useful knowledge for biologists or clinicians, who can further investigate the selected biological features as well as the potential disease genes. In this paper, we propose a new stepwise random forests (SRF) approach for biological feature selection and disease gene identification. The SRF approach consists of two stages. In the first stage, only important biological features are iteratively selected in a forward selection manner based on one-dimensional random forest regression, where the updated residual vector is considered as the current response vector. We can then determine a small set of important biological features. In the second stage, random forests classification with regard to the selected biological features is applied to identify disease genes. Our extensive experiments show that the proposed SRF approach outperforms the existing feature selection and classification techniques in terms of biological feature selection and disease gene identification.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="782" primary_contact="true"><givenname locale="en">Wook-Yeon</givenname><familyname locale="en">Hwang</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.064"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>64-79</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.080</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="783">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.080</id>
+          <title locale="en">Study on Standstill Conditions in Kaizen Activity: Through Case Studies of Two Companies in their Long-Term Efforts</title>
+          <abstract locale="en">&lt;p&gt;Multiple prior studies stress that continued Kaizen activity is conducive to building and maintaining competitive advantages of manufacturing companies. Meanwhile, it remains unclear as to what kind of management factors may exert impact on sustainment of Kaizen activity. This paper discusses a study conducted on the cases of two manufacturing lines, where such activity has been continued for more than ten years. At first, it was discovered that study period was divided into different periods. It was also found out that 'standstill conditions' which prevent smooth progress of activity exist in many periods, and that such conditions are hard to avoid. The study went on to categorize progress of activity in each period into different patterns, including at which points standstill conditions occurred, thereby, circumstances of standstill conditions were made clear. This paper verified a detailed process of Kaizen activity development in each period and the relationship between that detailed process and points of occurrence of standstill conditions. Thought was also given to factors and actions for smooth development, and effects brought about by overcoming such challenges. Lastly, consideration was given to the future perspectives of the study for elucidating how better Kaizen activity may be managed for continuation.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="783" primary_contact="true"><givenname locale="en">Jun</givenname><familyname locale="en">Yamaguchi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="784"><givenname locale="en">Hirokazu</givenname><familyname locale="en">Kono</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.080"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>80-91</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.092</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="785">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.092</id>
+          <title locale="en">A Study on Particle Filter based on KLD-Resampling for Wireless Patient Tracking</title>
+          <abstract locale="en">&lt;p&gt;In this paper, we consider a typical health care system via the help of Wireless Sensor Network (WSN) for wireless patient tracking. The wireless patient tracking module of this system performs localization out of samples of Received Signal Strength (RSS) variations and tracking through a Particle Filter (PF) for WSN assisted by multiple transmit-power information. We propose a modified PF, Kullback-Leibler Distance (KLD)-resampling PF, to ameliorate the effect of RSS variations by generating a sample set near the high-likelihood region for improving the wireless patient tracking. The key idea of this method is to approximate a discrete distribution with an upper bound error on the KLD for reducing both location error and the number of particles used. To determine this bound error, an optimal algorithm is proposed based on the maximum gap error between the proposal and Sampling Important Resampling (SIR) algorithms. By setting up these values, a number of simulations using the health care system's data sets which contains the real RSSI measurements to evaluate the location error in term of various power levels and density nodes for all methods. Finally, we point out the effect of different power levels vs. different density nodes for the wireless patient tracking.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="785" primary_contact="true"><givenname locale="en">Nga</givenname><familyname locale="en">Ly-Tu</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="786"><givenname locale="en">Thuong</givenname><familyname locale="en">Le-Tien</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="787"><givenname locale="en">Linh</givenname><familyname locale="en">Mai</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.092"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>92-102</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.103</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="7" access_status="0" primary_contact_id="788">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.103</id>
+          <title locale="en">Consumer Analysis for Increasing Occupancy Rates of Tourism Hotel</title>
+          <abstract locale="en">&lt;p&gt;Tourism is a sector that plays an important role in the economic growth of Indonesia. Bandung as the capital of West Java province is known as the city with diverse tourism potential, both in the attractiveness of the city and surrounding natural beauty. DHR is a three stars resort hotel in the city with a strategic location. As a three stars resort hotel, DHR has been experiencing occupancy rate problems, consequently, it cannot often reach the set targets, both during high season and low season. The purpose of this study is to identify the factors of hotel performance that influences consumer staying back decision in the future. Questionnaires have been distributed to hotel guests to gather information regarding their interest and the performance assessment of the hotel services and facilities, and staying back decision in the future. Discriminant Analysis and Hypothesis Testing are used to determine which hotel performance variables will directly affect consumer staying back decision. The result of this study provide marketing strategy that should be implemented by the hotel management in order to increase its occupancy rate.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="788" primary_contact="true"><givenname locale="en">Jimmy</givenname><familyname locale="en">Gozaly</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.103"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>103-108</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.109</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="8" access_status="0" primary_contact_id="789">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.109</id>
+          <title locale="en">A Control Chart for Gamma Distribution using Multiple Dependent State Sampling</title>
+          <abstract locale="en">&lt;p&gt;In this article, a control chart based on multiple dependent (or deferred) state sampling for the gamma distributed quality characteristic is proposed using the gamma to normal transformation. The proposed control chart has two pairs of control limits, which can be determined by considering the in-control average run length (ARL). The shift in the scale parameter of a gamma distribution is considered and the out-of-control ARL is evaluated. The performance of the proposed chart has been shown for different levels of the parameters of the proposed control chart. It is also shown that the proposed chart is better than the Shewhart chart in terms of ARLs. A case study with a real data has been included for the practical usage of the proposed scheme.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="789" primary_contact="true"><givenname locale="en">Muhammad</givenname><familyname locale="en">Aslam</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="790"><givenname locale="en">Osama-H.</givenname><familyname locale="en">Arif</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="791"><givenname locale="en">Chi-Hyuck</givenname><familyname locale="en">Jun</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.109"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>109-117</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.118</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="9" access_status="0" primary_contact_id="792">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.118</id>
+          <title locale="en">The Admissible Multiperiod Mean Variance Portfolio Selection Problem with Cardinality Constraints</title>
+          <abstract locale="en">&lt;p&gt;Uncertain factors in finical markets make the prediction of future returns and risk of asset much difficult. In this paper, a model,assuming the admissible errors on expected returns and risks of assets, assisted in the multiperiod mean variance portfolio selection problem is built. The model considers transaction costs, upper bound on borrowing risk-free asset constraints, cardinality constraints and threshold constraints. Cardinality constraints limit the number of assets to be held in an efficient portfolio. At the same time, threshold constraints limit the amount of capital to be invested in each stock and prevent very small investments in any stock. Because of these limitations, the proposed model is a mix integer dynamic optimization problem with path dependence. The forward dynamic programming method is designed to obtain the optimal portfolio strategy. Finally, to evaluate the model, our result of a meaning example is compared to the terminal wealth under different constraints.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="792" primary_contact="true"><givenname locale="en">Peng</givenname><familyname locale="en">Zhang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="793"><givenname locale="en">Bing</givenname><familyname locale="en">Li</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.118"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>118-128</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.129</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="10" access_status="0" primary_contact_id="794">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.129</id>
+          <title locale="en">Designing a Fuzzy Expert System with a Hybrid Approach to Select Operational Strategies in Project-Based Organizations with a Selected Competitive Priority</title>
+          
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="794" primary_contact="true"><givenname locale="en">Ehsan</givenname><familyname locale="en">Javanrad</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="795"><givenname locale="en">Alireza</givenname><familyname locale="en">Pooya</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="796"><givenname locale="en">Mohsen</givenname><familyname locale="en">Kahani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="797"><givenname locale="en">Nasser Motahari</givenname><familyname locale="en">Farimani</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.129"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>129-140</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-03-30" status="3" submission_progress="" current_publication_id="12" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.1.141</id>
+        <publication version="1" status="3" date_published="2017-03-30" section_ref="ART" seq="11" access_status="0" primary_contact_id="798">
+          <id type="doi" advice="update">10.7232/iems.2017.16.1.141</id>
+          <title locale="en">An Integer Programming Model for a Complex University Timetabling Problem: A Case Study</title>
+          <abstract locale="en">&lt;p&gt;A binary integer programming model is proposed for a complex timetabling problem in a university faculty which conducts various degree programs. The decision variables are defined with fewer dimensions to economize the model size of large scale problems and to improve modeling efficiency. Binary matrices are used to incorporate the relationships between the courses and students, and the courses and teachers. The model includes generally applicable constraints such as completeness, uniqueness, and consecutiveness; and case specific constraints. The model was coded and solved using Open Solver which is an open-source optimizer available as an Excel add-in. The results indicate that complicated timetabling problems with large numbers of courses and student groups can be formulated more efficiently with fewer numbers of variables and constraints using the proposed modeling framework. The model could effectively generate timetables with a significantly lower number of work hours per week compared to currently used timetables. The model results indicate that the particular timetabling problem is bounded by the student overlaps, and both human and physical resource constraints are insignificant.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="798" primary_contact="true"><givenname locale="en">R.A. Ranga</givenname><familyname locale="en">Prabodanie</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.1.141"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>1</number><year>2017</year></issue_identification>
+          <pages>141-153</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+    <date_published>2017-06-30</date_published>
+    <last_modified>2017-06-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.155</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="799">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.155</id>
+          <title locale="en">Multi-Valued Classification of Text Data Based on an ECOC Approach Using a Ternary Orthogonal Table</title>
+          <abstract locale="en">&lt;p&gt;Because of the advancements in information technology, a large number of document data has been accumulated on various databases and automatic multi-valued classification becomes highly relevant. This paper focuses on a multivalued classification technique that is based on Error-Correcting Output Codes (ECOC) and which combines several binary classifiers. When predicting the category of a new document data, the outputs of the binary classifiers are combined to produce a predicted value. It is a known problem that if two category sets have an imbalanced amount of training data, the prediction accuracy of a binary classifier is low. To solve this problem, a previous study proposed to employ the Reed-Muller (RM) codes in the context an ECOC approach for resolving the imbalance in the cardinality of the training data sets. However, RM codes can equalize the amount of between training data of two category sets only for a specific number of categories. We want to provide a method that can be employed for a multi-valued classification with an arbitrary number of categories. In this paper, we propose a new configuration method combining binary classifiers with categories, which are not used for classification. This method allows us to reduce the amount of training data for each binary classifier while improving the balance of the training data between two category sets for each binary classifier. As a result, the computational complexity can be decreased. We verify the effectiveness of our proposed method by conducting a document classification experiment.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="799" primary_contact="true"><givenname locale="en">Leona</givenname><familyname locale="en">Suzuki</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="800"><givenname locale="en">Kenta</givenname><familyname locale="en">Mikawa</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="801"><givenname locale="en">Masayuki</givenname><familyname locale="en">Goto</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.155"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>155-164</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.165</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="802">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.165</id>
+          <title locale="en">A Proposal for Classification of Document Data with Unobserved Categories Considering Latent Topics</title>
+          <abstract locale="en">&lt;p&gt;With rapid development on information society, automatic document classification by machine learning has become even more important. In document classification, it is assumed that a new input data can be classified into any of the categories observed in the training data. Therefore, if a new input data belongs to an unobserved category which does not exist in the training data, then such data cannot be classified exactly. To solve the above problem, Arakawa et al. proposed the method which models the generative probabilities of documents with a mixture of Polya distributions and estimates the optimum category within all observed and unobserved categories where it is assumed that documents in each category are generated from each single Polya distribution. However, the statistical characteristics of document categories are generally more complicated and there are various underlying latent topics in a category. Because a single Polya distribution models each category in the conventional approach, this method cannot represent the variation of word frequency depending on plural unobserved latent topics. This paper proposes a new model which assumes a mixture of Polya distributions for the generative probabilities of documents in a category to represent plural latent topics. To verify the effectiveness of the proposed method, we conduct the simulation experiments of document classification by using a set of English newspaper articles.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="802" primary_contact="true"><givenname locale="en">Yusei</givenname><familyname locale="en">Yamamoto</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="803"><givenname locale="en">Kenta</givenname><familyname locale="en">Mikawa</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="804"><givenname locale="en">Masayuki</givenname><familyname locale="en">Goto</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.165"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>165-174</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.175</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="805">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.175</id>
+          <title locale="en">A Study on Particle Filter based on KLD-Resampling for Wireless Patient Tracking</title>
+          <abstract locale="en">&lt;p&gt;In this paper, we consider a typical health care system via the help of Wireless Sensor Network (WSN) for wireless patient tracking. The wireless patient tracking module of this system performs localization out of samples of Received Signal Strength (RSS) variations and tracking through a Particle Filter (PF) for WSN assisted by multiple transmit-power information. We propose a modified PF, Kullback-Leibler Distance (KLD)-resampling PF, to ameliorate the effect of RSS variations by generating a sample set near the high-likelihood region for improving the wireless patient tracking. The key idea of this method is to approximate a discrete distribution with an upper bound error on the KLD for reducing both location error and the number of particles used. To determine this bound error, an optimal algorithm is proposed based on the maximum gap error between the proposal and Sampling Important Resampling (SIR) algorithms. By setting up these values, a number of simulations using the health care system’s data sets which contains the real RSSI measurements to evaluate the location error in term of various power levels and density nodes for all methods. Finally, we point out the effect of different power levels vs. different density nodes for the wireless patient tracking.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="805" primary_contact="true"><givenname locale="en">Nga</givenname><familyname locale="en">Ly-Tu</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="806"><givenname locale="en">Thuong</givenname><familyname locale="en">Le-Tien</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="807"><givenname locale="en">Linh</givenname><familyname locale="en">Mai</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.175"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>175-185</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.186</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="808">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.186</id>
+          <title locale="en">A EWMA Control Chart based on Repetitive Sampling to Monitor Process Mean with Geometric Poisson Characteristics</title>
+          <abstract locale="en">&lt;p&gt;In this article, we proposed a control chart based on the exponentially weighted moving average (EWMA) statistic for monitoring count data following a Geometric-Poisson (GP) distribution by adopting a repetitive sampling scheme. The performance of the proposed control chart is assessed in terms of the average run length (ARL) and the standard deviation of run length (SDRL) at various process shifts and various specified parameter values. It has been analyzed that the proposed control chart is more efficient than an existing EWMA chart based on single sampling in terms of ARLs.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="808" primary_contact="true"><givenname locale="en">Asma</givenname><familyname locale="en">Arshad</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="809"><givenname locale="en">Muhammad</givenname><familyname locale="en">Azam</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="810"><givenname locale="en">Muhammad</givenname><familyname locale="en">Aslam</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="811"><givenname locale="en">Chi-Hyuck</givenname><familyname locale="en">Jun</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.186"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>186-194</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.195</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="812">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.195</id>
+          <title locale="en">A Sampling Plan for the Selection of Supplier using Process Yield Index based on Linear Profiles</title>
+          <abstract locale="en">&lt;p&gt;In this article, a multiple dependent state repetitive (MDSR) sampling plan is developed to choose a more capable process by comparing two suppliers’ processes. The proposed MDSR plan is based on the ratio of two process yield indices based on the estimated linear profiles. The linear profile for both processes is estimated by a regression model with a single explanatory variable having the specified number of levels. The operating characteristic function of the proposed plan will be derived. The plan parameters related to the decision rule as well as the sample size are determined by minimizing the average sample number while satisfying the producer’s and the consumer’s risks.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="812" primary_contact="true"><givenname locale="en">Kalsoom</givenname><familyname locale="en">Afzal</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="813"><givenname locale="en">Muhammad</givenname><familyname locale="en">Aslam</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="814"><givenname locale="en">Chi-Hyuck</givenname><familyname locale="en">Jun</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="815"><givenname locale="en">Liaquat</givenname><familyname locale="en">Ahmad</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.195"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>195-204</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.205</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="816">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.205</id>
+          <title locale="en">Is Your Check-Out Counter’s Profile Display Impulsive Enough for Your Impulsive Goods?</title>
+          <abstract locale="en">&lt;p&gt;Difficulties of developing strategy for improving impulsive buying (IB), major purchase transaction in supermarkets, had been general case. There is research gap on examining and assessing efficiency of decision variables from supermarkets’ point of view, since most IB studies were still focusing on perception and psychological variables of customer’s point of view. This article is focusing on fundamental exploration of display, one of supermarket’s decision variables, and on development of assessment model to improve IB transaction. IB improvement will enhance supermarket’s competitive advantage.BR Mathematical model is delivered by logistic regression, which then becomes an assessment model. The model was developed by interviewing 110 respondents and observing 55 product group displays in Check-Out Counter (COC) of five supermarkets in Indonesia. The model developed indicates that IB occurred because of the proper arrangement of display profile: space width (SW), product mix complexity inside a group product (COM), and height of level from eye level (LVL). IB responses for the same display profile maybe vary depends on the consumer’s queuing time (TM). As managerial implication, this research is suggesting to provide product mix which will expand its space width, to display product closer to eye level, and to maintain proper length of queuing.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="816" primary_contact="true"><givenname locale="en">Paulina K</givenname><familyname locale="en">Ariningsih</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="817"><givenname locale="en">Subagyo</givenname><familyname locale="en">Subagyo</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.205"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>205-214</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.215</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="818">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.215</id>
+          <title locale="en">Optimized Layout of a Medium-Type Model for Korean Soft Keyboards in Smart Phones</title>
+          <abstract locale="en">&lt;p&gt;Medium-type Korean soft keyboards for smart phones are required currently and are considered an optimized keyboard type that combines a QWERTY-type keyboard, which suffers from small key size, and a 12-key keypad, which require a troublesome input method. In this paper, we will look at the design of medium-type Korean keyboards consisting of 3 rows. The models are classified as having one of the following layouts: (A) a lattice layout with a backspace, (B) a lattice layout with a backspace and a shift (auxiliary) key, and (C) a tilt layout. The models can also be classified as 6-column, 7-column, and 8-column models. The lattice layout of the 7-column model is developed representatively (as a prototype), in which 14 keys for 14 consonants and 6 keys for 10 vowels are arranged. An experiment is performed to obtain the difference in typing times between a QWERTY-type soft keyboard and the proposed model; the p-value of the results is 0.00114. Therefore, the developed model is significantly more effective than the QWERTY-type model. Digits and symbol characters are allocated to the shoulder positions and are accessed using the long-pressing input method.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="818" primary_contact="true"><givenname locale="en">Kuk</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.215"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>215-223</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.224</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="7" access_status="0" primary_contact_id="819">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.224</id>
+          <title locale="en">An Efficient Hybrid Penalty Method for Pricing American Options</title>
+          <abstract locale="en">&lt;p&gt;We propose a hybrid numerical method for computing the prices of American options. In order to solve efficiently and accurately the linear complementarity problem arising in the valuation of American options, the proposed method initially applies the penalty method to annihilate the nonlinear error from the free boundary, then performs the θ-method with projection to solve the rest of the problem quickly. Numerical computations show that the proposed hybrid method is more efficient than other existing methods for a given level of accuracy.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="819" primary_contact="true"><givenname locale="en">Hongjoong</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="820"><givenname locale="en">Taeyoung</givenname><familyname locale="en">Oh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="821"><givenname locale="en">Kyoung-Sook</givenname><familyname locale="en">Moon</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.224"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>224-233</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.234</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="8" access_status="0" primary_contact_id="822">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.234</id>
+          <title locale="en">Optimal Pricing Strategies and Equilibrium Behaviors in the Discrete-Time Geo/Geo/1 Queueing System</title>
+          <abstract locale="en">&lt;p&gt;This study investigates the optimal pricing strategies of the server and the equilibrium behaviors of customer in the discrete-time Geo/Geo/1 queueing system. In this work, we consider two pricing models. The first one is called the ex-ante payment (EAP) scheme where the server charges a flat price for all services. The second one is called the expost payment (EPP) scheme where the server charges a price that is proportional to the time that a customer spends in the system. Based on the reward-cost structure, the server should make the optimal pricing decisions in order to maximize its expected profit per unit time in each payment scheme. This study also investigates customer’s equilibrium joining or balking behaviors under server’s optimal pricing strategies under the corresponding pricing models. Numerical experiments are conducted to help the server best select one between two pricing models. The work results could provide the managers with reference information on the pricing problem in the queueing system.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="822" primary_contact="true"><givenname locale="en">Doo Ho</givenname><familyname locale="en">Lee</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.234"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>234-239</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.240</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="9" access_status="0" primary_contact_id="823">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.240</id>
+          <title locale="en">Lane Selection Behavior Modeling in an Agent-Based Traffic Simulation</title>
+          <abstract locale="en">&lt;p&gt;A dynamic-cognitive lane selection model is proposed under an agent-based traffic simulation. For the realistic lane selection modeling, this study employs two algorithms: (1) the extended decision field theory (EDFT), a psychological decision-making algorithm to represent complex real-time deliberation of drivers, and (2) the Bayesian network (BN) to mimic limited perception capabilities of drivers on dynamic road conditions. To calibrate the proposed lane selection model, a single next-generation simulation (NGSIM) traffic dataset on Peachtree Street in Atlanta, Georgia has been used. During the calibration process, its modeling accuracy is compared with the NGSIM discretionary lane changing model via a cross-validation approach. The calibrated lane selection model is then implemented into the AnyLogic® agent-based simulation platform in conjunction with a NGSIM car-following model in order to evaluate the performance of the proposed lane selection model in regard to the physical movements of vehicles on the roadway. Computational execution time and the lane changing behavior of drivers are investigated in the proposed lane selection model and compared with conventional lane selection models. The results have demonstrated the modeling flexibility and accuracy of the proposed lane selection model.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="823" primary_contact="true"><givenname locale="en">Sojung</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="824"><givenname locale="en">Young-Jun</givenname><familyname locale="en">Son</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.240"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>240-252</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.253</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="10" access_status="0" primary_contact_id="825">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.253</id>
+          <title locale="en">A Multi-Objective Evolutionary Algorithm for Scheduling Flexible Manufacturing Systems</title>
+          <abstract locale="en">&lt;p&gt;In recent decades, flexible manufacturing systems have emerged as a response to market demands of high product diversity. Scheduling is one important phase in production planning in all manufacturing systems. Although scheduling in classical manufacturing systems, such as flow and job shops, are well studied. Rarely, any paper studies scheduling of the more recent flexible manufacturing system. Since the problem class is NP-hard, different scheduling algorithms such as genetic algorithm (GA), simulated annealing (SA) algorithm, memetic algorithm (MA) and particle swarm algorithm (PSA) can be designed to solve this problem. This paper investigates a multi-objective evolutionary algorithm for scheduling flexible manufacturing systems to minimizing makespan, earliness and tardiness and startup costs. The distinctive feature of the proposed multi-objective evolutionary algorithm is its ability to search the solution space by an intelligent method, which is unlike other meta-heuristic algorithms avoid the coincidental method. Also, answer with the best quality and highest dispersion to obtain the dominant answer is used. Finally, we carry out computational experiments to demonstrate the effectiveness of our algorithm. The results show that the proposed algorithm has the ability to achieve the good solutions in reasonable computational time.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="825" primary_contact="true"><givenname locale="en">Mehrdad Nouri</givenname><familyname locale="en">Koupaei</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="826"><givenname locale="en">Mohammad</givenname><familyname locale="en">Mohammadi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="827"><givenname locale="en">Bahman</givenname><familyname locale="en">Naderi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.253"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>253-264</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-06-30" status="3" submission_progress="" current_publication_id="12" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.2.265</id>
+        <publication version="1" status="3" date_published="2017-06-30" section_ref="ART" seq="11" access_status="0" primary_contact_id="828">
+          <id type="doi" advice="update">10.7232/iems.2017.16.2.265</id>
+          <title locale="en">A Heuristic Method for Solving Bi-Objective Two-Stage Hybrid Flow Shop Scheduling Problem</title>
+          <abstract locale="en">&lt;p&gt;Hybrid flow shop problems are the most widely used in scheduling problems. A two-stage hybrid flow shop can be considered as part of a larger problem we have studied the scheduling of a two-stage hybrid flow shop problem which contains one machine at the first stage and two machines at the second stage with two objectives, the average flow time ( F ) and the average tardiness ( T ). In this paper a heuristic method has been introduced and it has been compared to a multi-objective decision making (lexicography) using simulated annealing (SA) Algorithm on both objective. Eventually, obtained solutions have been solved by simple additive weighting (SAW) method. The weight of criteria have been obtained based on the Shannon Entropy. The result indicated that the proposed heuristic method solution in 90.4% problems has led to better than solutions based on SA Algorithm. The solutions obtained out of 500 problems in heuristic method is 15.04% better than the solutions obtained according to SA Algorithm. And also in heuristic method, the obtained solutions were 58 times faster than SA Algorithm method.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="828" primary_contact="true"><givenname locale="en">Kamran</givenname><familyname locale="en">Mehrdoust Shahrestani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="829"><givenname locale="en">Parviz</givenname><familyname locale="en">Fattahi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="830"><givenname locale="en">Maryam</givenname><familyname locale="en">Hamedi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.2.265"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>2</number><year>2017</year></issue_identification>
+          <pages>265-270</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+    <date_published>2017-09-30</date_published>
+    <last_modified>2017-09-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.271</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="831">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.271</id>
+          <title locale="en">A New Stochastic Time-Cost-Quality Trade-Off Project Scheduling Problem Considering Multiple-Execution Modes, Preemption, and Generalized Precedence Relations</title>
+          <abstract locale="en">&lt;p&gt;Project managers always try to make the best decisions in order to complete their projects in the shortest period of time, with the least amount of costs, and with the highest degree of quality. Therefore, the process of decision-making is conducted in a triangle of time, costs, and quality. This triangle is a crucial part of management process throughout the execution of the project. However, in all problems, some unpredictable situations may be faced. In such situations, some or all parameters of the problem are expressed by uncertain variables. In this paper, a stochastic time-costquality trade off project scheduling problem (STCQTP) considering multiple-execution modes, preemption, and generalized precedence relations is developed. In order to solve the STCQTP, a hybrid solution approach based on Stochastic Chance Constraint Programming (SCCP) and Goal Programming (GP) is proposed. SCCP and GP are used to handle the uncertain nature and multiple-objectives of STCQTP, respectively. Numerical example is solved in order to illustrate the applicability of proposed model and solution approach.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="831" primary_contact="true"><givenname locale="en">Farahnaz</givenname><familyname locale="en">Reza-Pour</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="832"><givenname locale="en">Kaveh</givenname><familyname locale="en">Khalili-Damghani</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.271"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>271-287</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.288</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="833">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.288</id>
+          <title locale="en">Solving a Multi-Objective Mathematical Model for a Multi-Skilled Project Scheduling Problem by Particle Swarm Optimization and Differential Evolution Algorithms</title>
+          <abstract locale="en">&lt;p&gt;A Multi-Skilled Project Scheduling Problem (MSPSP) that is an extension of a Multi-Mode Resource-Constrained Project Scheduling Problem (MM-RCPSP) has been generally addressed to schedule a project with staff members as resources. In MSPSP, each activity requires different specialties and each staff member has a known skill level in performing an activity. This causes to encounter a huge number of modes while performing activities of a project. This research focuses on a special type of MSPSP known as Multi-Objective Multi-Skilled Project Scheduling Problem (MOMSPSP) which incorporates some new objectives in the MSPSP and develops a multi-objective mixed-integer nonlinear programming (MINLP) model. The model is exactly solved for small-sized instances using CPLEX solver. To solve such a NP-hard problem for medium and large-sized instances, two efficient meta-heuristic algorithms based on Differential Evolution (DE) and Particle Swarm Optimization (PSO) are proposed. To evaluate the efficiency of the proposed algorithms, the results are compared with each other as well as to the optimal ones obtained by the CPLEX solver for small instances. Finally, the designed DE algorithm is identified as the superior proposed algorithm for solving the propounded MOMSPSP in terms of some performance metrics.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="833" primary_contact="true"><givenname locale="en">Parisa</givenname><familyname locale="en">Shahnazari-Shahrezaei</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="834"><givenname locale="en">Sina</givenname><familyname locale="en">Zabihi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="835"><givenname locale="en">Reza</givenname><familyname locale="en">Kia</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.288"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>288-306</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.307</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="836">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.307</id>
+          <title locale="en">A Fuzzy Ant Colony Approach to Fully Fuzzy Resource Constrained Project Scheduling Problem</title>
+          <abstract locale="en">&lt;p&gt;In this paper a fully fuzzy resource constrained project scheduling model is presented in which activities durations and resource consumptions of activities are estimated by fuzzy numbers. To increase compatibility between presented model and real world situations, availability of resources are predicted using fuzzy numbers. Taking into account the concept of “fuzzy decision making in fuzzy environment” and regarding the fact that all parameters of the presented model are uncertain, fuzzy scheduling is considered for this problem in which activities start and finish times are calculated in form of triangular fuzzy numbers. Also, due to this fact that resource constrained project scheduling problems (RCPSPs) belong to the class of the NP-hard problems, a solution approach is developed using Ant Colony Optimization (ACO) algorithm. Regarding fuzzy nature of decision variables, some modifications are made to ACO to make it compatible with the presented fuzzy RCPS model. To illustrate flexibility of the developed model and efficiency of the presented solution approach, some numerical examples are provided.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="836" primary_contact="true"><givenname locale="en">Amir</givenname><familyname locale="en">Yousefli</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.307"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>307-315</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.316</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="837">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.316</id>
+          <title locale="en">Four-Echelon Integrated Supply Chain Model with Stochastic Constraints Under Shortage Condition</title>
+          <abstract locale="en">&lt;p&gt;The present paper focuses on modeling and optimizing a four-echelon integrated supply chain, which consists of a supplier, a producer, a wholesaler and multiple retailers. These echelons interact and agree with each other on having the same period length and stockpiles for each product to make an integrated formation for minimizing the total cost of chain. Resources follow normal distributions with known means and variances. In this regard, stochastic constraints on costs of procurement or production, space and order quantity are considered, and in this, there are several singlestage products considered in shortage condition. The objectives set in this piece are to find both the number of agreed optimum stockpile and agreed optimum period length with the purpose of minimizing the total inventory cost of the chain while the stochastic constraints are met. The model used to clarify the problem is nonlinear and large, and so, the sequential quadratic programming (SQP) developed as more effective algorithm with less iteration adopted for solving the recent convex nonlinear model. A numerical example is also solved to demonstrate the application of this model and to evaluate optimum performance of the newly developed SQP algorithm. The results of the sensitivity analysis illustrate that the intended SQP algorithm has excellent performance in terms of optimality for solving research nonlinear model.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="837" primary_contact="true"><givenname locale="en">Abolfazl</givenname><familyname locale="en">Gharaei</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="838"><givenname locale="en">Seyed Hamid Reza</givenname><familyname locale="en">Pasandideh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.316"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>316-329</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.330</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="839">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.330</id>
+          <title locale="en">Hybrid Simulation Model for the Upstream Rubber Supply Chain</title>
+          <abstract locale="en">&lt;p&gt;Thailand has been one of the largest natural rubber (NR) exporters in the world since 1991. However, the upstream rubber supply chain suffers from problems such as oversupply and decreasing price. This work proposed a decisionsupport model that combines System Dynamics and Agent-Based Modeling simulation while taking into account the relationship between NR price and planting rate per year, as well as between NR price and crude oil price. The input data between 2002 and 2015 included area sizes, tapping yield, planting rates, growth rates, and time to start or end tapping. The upstream rubber supply chain models were simulated from 2002 to 2021. The hybrid models in this study were validated by comparing between the simulated NR volume and actual values. The average Mean Absolute Percentage Error was 8.6%. The results of this work may be used by stakeholders in NR supply chains, such as in government agencies, to support their policy making.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="839" primary_contact="true"><givenname locale="en">Chawalit</givenname><familyname locale="en">Manisri</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="840"><givenname locale="en">Juta</givenname><familyname locale="en">Pichitlamken</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.330"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>330-341</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.342</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="841">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.342</id>
+          <title locale="en">A Bi-Objective Stochastic Closed-loop Supply Chain Network Design Problem Considering Downside Risk</title>
+          <abstract locale="en">&lt;p&gt;This paper deals with a closed-loop supply chain network and proposes new approaches in metaheuristics and exact methods as solution methods. Moreover, the downside risk is incorporated into the objective functions as a risk measure. Hence, the developed two-stage stochastic model aims to minimize the expected total cost and the downside risk, simultaneously. Besides, this study presents the closed-loop network which considers the forward and reverse networks in an integrated manner. In the forward network, this case just considers the forward network, while, the reverse logistic fully focused on the backward network by considering recovering centers (i.e. from recovering centers to remanufacture, recycling and disposal centers). In order to address the problem, ICA, PSO, GA, and also ɛ-constraint method, are utilized. In addition, the parameters of algorithms are tuned by Response Surface Method (RSM) with an MODM approach. To explain the efficiency and effectiveness of methods, four assessment metrics are introduced. At the end, the results show the capability of ICA through the most of the tests problem. According to the risk management, a real data set is used to do some sensitivity analyses on the proposed model.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="841" primary_contact="true"><givenname locale="en">Fathollahi Fard</givenname><familyname locale="en">Amir Mohammad</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="842"><givenname locale="en">Fatemeh</givenname><familyname locale="en">Gholian-Jouybari</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="843"><givenname locale="en">Mahdi Paydar</givenname><familyname locale="en">Mohammad</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="844"><givenname locale="en">Hajiaghaei-Keshteli</givenname><familyname locale="en">Mostafa</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.342"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>342-362</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.363</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="845">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.363</id>
+          <title locale="en">Iterative Approach to Calculating the Order Fill Rate Under Purchase Dependence</title>
+          <abstract locale="en">&lt;p&gt;For the business environment under purchase dependence that characterizes customer purchase patterns observed in such areas as marketing, manufacturing systems, and distribution systems, this paper proposes a new approximate approach to calculate the order fill rate, probability of filling an entire customer order immediately from the shelf. The new approximate approach divides customer orders into item orders and calculates fill rates of all order types to approximate the order fill rate. In order to avoid the curse of dimensionality and prevent the solution from diverging for the large instances, we develop the greed iterative search algorithm (GISA) based on the Gauss-Seidel method. Through the computational analysis that compares the GISA with the simulation, we demonstrate that the GISA is a dependable algorithm to derive the stationary joint distribution of on-hand inventories in the type-K pure system. In addition, we present some managerial insights.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="845" primary_contact="true"><givenname locale="en">Changkyu</givenname><familyname locale="en">Park</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.363"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>363-374</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.375</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="7" access_status="0" primary_contact_id="846">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.375</id>
+          <title locale="en">Weighted Erlang and Lomax Distributions</title>
+          <abstract locale="en">&lt;p&gt;Two new families of weighted Erlang and Lomax probability distributions are developed. Various properties including the moments and the bias in the estimated mean of a weighted distribution are derived. As applications of these distributions, time truncated acceptance sampling plans are designed to obtain the minimum sample size and the acceptance number for un-weighted and weighted distributions, where various pre-assigned producer’s and consumer’s risks, various ratios of true mean to the specified mean life, and various test termination time multipliers are considered. A real data set is analyzed to illustrate the proposed time-truncated sampling plan.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="846" primary_contact="true"><givenname locale="en">Talat</givenname><familyname locale="en">Yasmin</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="847"><givenname locale="en">Muhammad</givenname><familyname locale="en">Aslam</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="848"><givenname locale="en">Jaffer</givenname><familyname locale="en">Hussain</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="849"><givenname locale="en">Chi-Hyuck</givenname><familyname locale="en">Jun</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.375"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>375-383</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.384</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="8" access_status="0" primary_contact_id="850">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.384</id>
+          <title locale="en">Adaptive Prediction Method Based on Alternating Decision Forests with Considerations for Generalization Ability</title>
+          <abstract locale="en">&lt;p&gt;Many machine learning algorithms have been proposed and applied to a wide range of prediction problems in the field of industrial management. Lately, the amount of data is increasing and machine learning algorithms with low computational costs and efficient ensemble methods are needed. Alternating Decision Forest (ADF) is an efficient ensemble method known for its high performance and low computational costs. ADFs introduce weights representing the degree of prediction accuracy for each piece of training data and randomly select attribute variables for each node. This method can effectively construct an ensemble model that can predict training data accurately while allowing each decision tree to retain different features. However, outliers can cause overfitting, and since candidates of branch conditions vary for nodes in ADFs, there is a possibility that prediction accuracy will deteriorate because the fitness of training data is highly restrained. In order to improve prediction accuracy, we focus on the prediction results for new data. That is to say, we introduce bootstrap sampling so that the algorithm can generate out-of-bag (OOB) datasets for each tree in the training phase. Additionally, we construct an effective ensemble of decision trees to improve generalization ability by considering the prediction accuracy for OOB data. To verify the effectiveness of the proposed method, we conduct simulation experiments using the UCI machine learning repository. This method provides robust and accurate predictions for datasets with many attribute variables.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="850" primary_contact="true"><givenname locale="en">Shotaro</givenname><familyname locale="en">Misawa</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="851"><givenname locale="en">Kenta</givenname><familyname locale="en">Mikawa</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="852"><givenname locale="en">Masayuki</givenname><familyname locale="en">Goto</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.384"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>384-391</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.392</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="9" access_status="0" primary_contact_id="853">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.392</id>
+          <title locale="en">A Comparison of the Kelly Criterion and a Mean-Variance Model to Portfolio Selection with KOSPI 200</title>
+          <abstract locale="en">&lt;p&gt;The Markowitz’s mean-variance model has been extensively discussed and widely used to solve an investment portfolio optimization problem. Like the model, the Kelly criterion has been also used for the same purpose. But the latter has received much less attention than the former from the academic and financial world. Now, it is strongly believed that the Kelly criterion provides investors with an investment performance better than or equal to the Markowitz’s model. In this paper, we constructed the portfolio optimization models corresponding to each of two models and made a comparison of their results to investigate which model would lead investors to achieve a better investment performance. To this end, we carried out a case study with KOSPI 200. As one of the findings derived from of the case study, we found that the Kelly criterion model generated much higher return and risk, and a less diversified portfolio than the Markowitz’s model.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="853" primary_contact="true"><givenname locale="en">Gyutai</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="854"><givenname locale="en">Jong-Ho</givenname><familyname locale="en">Shin</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.392"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>392-399</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.400</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="10" access_status="0" primary_contact_id="855">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.400</id>
+          <title locale="en">A Monte-Carlo-based Latent Factor Modeling Approach with Time-Varying Volatility for Value-at-Risk Estimation</title>
+          <abstract locale="en">&lt;p&gt;The normal probability distribution assumption, to model price changes in Finance, belongs to the largest imperfections in the Value-at-Risk (VaR) estimation. In fact, the financial returns are rather distributed leptokurtic than normally and the empirical distributions are often skewed. In these cases, the normal distribution assumption results in over or underestimation of VaR especially when the quantiles are very high/low. Therefore, it is necessary to put emphasis on respecting the leptokurtic and skewed return distribution. In this paper, we propose a new approach for portfolio VaR estimation, which combines the standard latent factor model with the generalized quadratic autoregressive conditionally heteroskedastic model (GQARCH). This new “hybrid” specification provides an alternative, compact, model to handle co-movements, heteroskedasticity and intra-frame correlations in financial data. For maximum likelihood estimation we have used an iterative approach based on an extended version of the Kalman filter algorithm combined with the Expectation Maximization (EM) algorithm. Using a set of historical data, from the Tunisian foreign exchange market, the model parameters are estimated. Then, the fitted model combined with a modified Monte-Carlo simulation algorithm was used to predict the VaR of the Tunisian public debt portfolio. Through a Backtesting analysis, we found that this new specification produces far more accurate forecasts for the VaR compared to the mixture of factor analyzers and other competing approaches.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="855" primary_contact="true"><givenname locale="en">Mohamed</givenname><familyname locale="en">Saidane</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.400"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>400-414</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="12" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.415</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="11" access_status="0" primary_contact_id="856">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.415</id>
+          <title locale="en">Economic Operation of a Data Backup Scheme for Computer Systems under Disastrous Information Threats</title>
+          <abstract locale="en">&lt;p&gt;In this paper, we deal with the economic operation of a data backup scheme for various computer systems under disastrous information threats. To this end, we introduce a queueing model that combines disasters and two-stage queues. Making use of the matrix-geometric approach, we obtain its steady-state probabilities. From these results, we compute the average total cost with a recovery cost and a backup cost taken into account. With sample numerical results, we investigate the optimal backup operation that minimizes the average total cost.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="856" primary_contact="true"><givenname locale="en">Won Seok</givenname><familyname locale="en">Yang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="857"><givenname locale="en">Nam K.</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.415"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>415-419</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="13" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.420</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="12" access_status="0" primary_contact_id="858">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.420</id>
+          <title locale="en">Semiconductor Wafer Defect Classification Using Support Vector Machine with Weighted Dynamic Time Warping Kernel Function</title>
+          <abstract locale="en">&lt;p&gt;Semiconductor wafer maps provide vital information and clues to monitor and better understand the quality issues in the underlying manufacturing process. In post-fabrication, each chip undergoes a series of quality checks to determine whether the chip is in functional or defective state. Since each defect pattern is unique, automatically characterizing the various defect patterns in wafer map can provide significant insights to process engineers towards mitigating manufacturing defects and improve the effective yield rate. In this paper, we present a novel data mining and optimization-based supervised learning algorithm, called support vector machines with weighted dynamic time warping kernel (SVM-WDTWK), to classify defect patterns on semiconductor wafers. SVM-WDTWK provides a flexible and robust matching algorithm for time series classification, leading to an accurate match between non-aligned time series data. We present a numerical comparison to show that the proposed SVM-WDTWK algorithm is superior to several existing techniques on defect pattern classification on semiconductor wafer maps.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="858" primary_contact="true"><givenname locale="en">Young-Seon</givenname><familyname locale="en">Jeong</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.420"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>420-426</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-09-30" status="3" submission_progress="" current_publication_id="14" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.3.427</id>
+        <publication version="1" status="3" date_published="2017-09-30" section_ref="ART" seq="13" access_status="0" primary_contact_id="859">
+          <id type="doi" advice="update">10.7232/iems.2017.16.3.427</id>
+          <title locale="en">Optimal Sizing and Sitting of Smart Microgrid Units under Pool Electricity Market</title>
+          <abstract locale="en">&lt;p&gt;This paper presents an approach for optimal sizing and sitting of distribution generation units in smart microgrid under pool electricity market to reduce total cost and power loss of whole smart microgrid. The costs comprise capital cost, replacement cost, operation and maintenance cost, fuel cost, reliability cost, power loss cost and selling and buying electricity cost. The new idea of this paper is the investigation of pool electricity market aspects in optimization of smart microgrid. On the other hand, cost minimization of smart microgrid is related to their bidding strategies. Therefore two different optimization tools are considered. First, a game-theoretical (GT) model has been used for bidding strategy of smart microgrid as a price-maker, in a long-term electricity market. Secondly, a particle swarm optimization (PSO) algorithm is employed to obtain the best cost value of smart microgrids construction. This study was performed for the Ekbatan residential complex in Tehran, Iran. It has three smart microgrids consist of renewable energy resources. They participate in a long-term electricity market as a price maker. The results show that the proposed method is more effective and has lower cost in finding optimum size and location of distribution generation in smart microgrids.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="859" primary_contact="true"><givenname locale="en">Seyed Mehdi</givenname><familyname locale="en">Hakimi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="860"><givenname locale="en">Amin</givenname><familyname locale="en">Hajizadeh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.3.427"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>3</number><year>2017</year></issue_identification>
+          <pages>427-436</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+    <date_published>2017-12-31</date_published>
+    <last_modified>2017-12-31</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.437</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="0" access_status="0" primary_contact_id="861">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.437</id>
+          <title locale="en">The Impact of Brand Extension on Brand Image</title>
+          <abstract locale="en">&lt;p&gt;The purpose of this research is to analyze the relationship between variables affecting on the development of the brand and the effects of this development on brand image, explaining how impact of the variables related to the brand image and evaluation of the effect of each of these variables that eventually leads to final brand image. This research is based on a descriptive-survey research which among 200 customers of WiMAX Irancell Company that has been implemented. In order to provide the effective components, the researcher-made questionnaire tool and in order to determine the reliability of questionnaire, the expert system tool and in order to determine the validity of questionnaire, Cronbach’s alpha was used. By applying the factorial analysis, 5 factors were identified as the main factors affecting on the brand image. The obtained results of the research hypothesis test indicated the confirmation of seven first hypothesis and rejection of eighth hypothesis.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="861" primary_contact="true"><givenname locale="en">Maryam</givenname><familyname locale="en">Qom</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="862"><givenname locale="en">Nasser</givenname><familyname locale="en">Azad</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.437"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>437-441</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.442</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="1" access_status="0" primary_contact_id="863">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.442</id>
+          <title locale="en">Comprehensive Model of Sustainable Production Development through a Transition from Industrial Production Towards Ecological Production</title>
+          <abstract locale="en">&lt;p&gt;In recent decades, there has been substantial environmental pressure on manufacturing companies for predict the economic benefits of their processes and products and assessing the environmental and social effects of their performance. As a result, promotion of production processes and products by preserving the social, economic, and environmental benefits has become one of the objectives of most companies. This demand has also directly pursued by customers who wish their products to be built in a sustainable manner. Therefore, this has caused manufacturing companies around the world face a new challenge of maintaining their competitive position in the market by developing and implementing sustainable production practices and tools and pursue sustainable development aiming at social, economic, and environmental issues in the process of development. The concept of sustainable production, closely associated with sustainable development, was firstly proposed in the United Nations Conference on Environment and Development in 1992. In this conference, it was concluded that the main cause of environmental destruction is the unsustainable pattern of production and consumption, especially in industrial countries. Whereas sustainable consumption is targeted at consumers, sustainable production deals with companies and organizations producing goods or providing services. Focusing on business sustainability, the present paper aimed to identify dimensions of sustainable production with an ecological approach from the perspective of managers of successful industrial companies in Semnan Province, Iran and then propose a model of sustainable production. To this end, 33 successful managers in this province with at least 5 years of continuous activity were interviewed using the repertory grid technique and 33 personal repertory grids were developed. In addition, a total of 175 initial personal constructs of sustainable production were identified. Finally, through the analysis of these constructs, the collective grid of sustainable production consisting of 87 secondary constructs in 11 sections was plotted. These constructs were analyzed and classified using cluster analysis in SPSS and finally a model of sustainable production with 11 pillars and 87 constructs in 4 sections was developed.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="863" primary_contact="true"><givenname locale="en">Mohammad ali</givenname><familyname locale="en">Shariat</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="864"><givenname locale="en">Soleyman</givenname><familyname locale="en">Iranzadeh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="865"><givenname locale="en">Alireza Bafandeh</givenname><familyname locale="en">Zendeh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.442"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>442-454</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.455</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="2" access_status="0" primary_contact_id="866">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.455</id>
+          <title locale="en">Fuzzy Risk Analysis Using Fuzzy Sampling Method : Case Study of Design a Reconfigurable Multi-Agent Supply Chain Network under Risk</title>
+          <abstract locale="en">&lt;p&gt;First step of reconfigurable supply chain network developing is understanding of risk affects. Categorizing of risk module and results of risk events considered with gathering and analyzing of data from network design parameters. These obtained data have probability distribution that shows uncertainty in parameters. In the literatures supply chain risk categorized based on occurrences rate or frequency and period or duration time and also place of occurrence. Deal with uncertainty and complexity of risk, our proposed fuzzy method can solve these problems in two aspects. Also described a fuzzy based sampling method (FLHS) that developed and used in this paper can improve our results even more than previous works. This paper suggests a novel modelling and simulation method of fuzzy sampling and fuzzy analysis system to address the dynamic risks effects in the especially the consideration of uncertainty risk event system behavior in different operational conditions.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="866" primary_contact="true"><givenname locale="en">Saman</givenname><familyname locale="en">Siadati</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="867"><givenname locale="en">Mohammad Jafar</givenname><familyname locale="en">Tarokh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="868"><givenname locale="en">Rassoul</givenname><familyname locale="en">Noorossana</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.455"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>455-464</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.465</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="3" access_status="0" primary_contact_id="869">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.465</id>
+          <title locale="en">Designing Reliability Improvement Model Using Design Structure Matrix</title>
+          <abstract locale="en">&lt;p&gt;As an inherent characteristic of any product or system, reliability is one of the parameters of design, construction and operation to be considered and controlled as an important criterion during relevant processes. The need to ensure the continuous and proper functioning of a product has led designers to pay special attention to increasing reliability. Therefore by coordinating all design experts and support groups throughout the implementation of product life cycle, the product development life cycle period can be reduced and value-creation of products increased. As a result, the existence of a comprehensive model is of vital importance. In this study, all industrial engineering techniques effective in improving reliability are first identified and then prioritized in all phases of the product life cycle using multicriteria decision making method. Finally, using design structure matrix, priority and posteriority of all techniques is determined in each phase and a systematic model is provided to improve equipment reliability.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="869" primary_contact="true"><givenname locale="en">Mehdi</givenname><familyname locale="en">Karbasian</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="870"><givenname locale="en">Sayed Mohammad</givenname><familyname locale="en">Kazemi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="871"><givenname locale="en">Bijan</givenname><familyname locale="en">Khayambashi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="872"><givenname locale="en">Sayed Akbar</givenname><familyname locale="en">Nilipour</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.465"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>465-478</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.479</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="4" access_status="0" primary_contact_id="873">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.479</id>
+          <title locale="en">Prioritizing the Components Affecting Patient`s Satisfaction with Healthcare Services using Multiple Attribute Decision Making Technique</title>
+          <abstract locale="en">&lt;p&gt;Given the increasing importance of patient’s satisfaction with healthcare services in the management planning and decision making, the aim of this study is to identify and prioritize the components affecting patients’ satisfaction with healthcare public hospitals using SERVQUAL developed model and Multiple Attribute Decision Making (MADM). This is an applied study in terms of goal and the method and the nature of the study is descriptive survey. Statistical population consisted of all the patients who were admitted in one of the clinics of public hospitals in Tehran and data were collected using SERVQUAL model questionnaire. After the reliability and validity test, SAW and TOPSIS and ELECTRE techniques were used in order to prioritize the components affecting patient’s satisfaction and finally, the results of different techniques were combined together using Copeland Method and a ranking of the components was obtained. The results show that the most important components affecting patient’s satisfaction with the healthcare services from consumers’ perspective including “employing employees with sufficient knowledge and skills,” “new facilities of clinic,” and “assurance” are of the highest importance and the cost is almost the least importance.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="873" primary_contact="true"><givenname locale="en">Seyed Ali Ziaee</givenname><familyname locale="en">Azimi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="874"><givenname locale="en">Ahmad</givenname><familyname locale="en">Makui</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.479"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>479-485</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.486</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="5" access_status="0" primary_contact_id="875">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.486</id>
+          <title locale="en">A Fuzzy Approach for Measuring Project Performance Based on Relative Preference Relation</title>
+          <abstract locale="en">&lt;p&gt;Earned Duration Management (EDM) is the most recent methodology for project management that unlike former techniques, measures project performance using time-based data, In contrast to former techniques. This difference generates more realistic consequences in performance estimation and measurement. The novel approach which has been proposed in this paper aims to measure project performance by applying EDM techniques under uncertain conditions based on fuzzy theory. In this regard, we applied linguistic terms to express activities’ progress and developed EDM metrics to fuzzy performance and estimation indices which are capable of measuring performance under uncertain condition. In order to rank fuzzy numbers, a new method based on relative preference relation has been used, which has been clarified by a real sample case in road construction projects.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="875" primary_contact="true"><givenname locale="en">Alireza</givenname><familyname locale="en">Ghanbari</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="876"><givenname locale="en">Houshang</givenname><familyname locale="en">Taghizadeh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="877"><givenname locale="en">Soleyman</givenname><familyname locale="en">Iranzadeh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.486"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>486-494</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.495</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="6" access_status="0" primary_contact_id="878">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.495</id>
+          <title locale="en">The Impact of Knowledge-Oriented Leadership on Innovative Performance through Considering the Mediating Role of Knowledge Management Practices</title>
+          <abstract locale="en">&lt;p&gt;Strategists consider knowledge as a basic asset source through passing from source-oriented to knowledge-oriented approach in organizations, and the value of knowledge is evaluated based on how that knowledge is used in organization process, in order to produce goods and services. The purpose of this the study is to evaluate the impacts of aspects of knowledge-oriented leadership on innovative performance through considering mediating role of knowledge management practices in head quarter’s domain of energy consultant engineering of Khorasan. The methodology of this research is descriptive study. Also, the purpose of the study is an applied research. The study population consisted of all employees in head quarter’s domain of energy consultant engineering of Khorasan that includes 200 people. According to Morgan table, the sample size is 130 people that the questioners were randomly distributed among them. The questioner was used for data collection, and LISREL software was used for data analysis. The results of the study proved the impacts of aspects of knowledge-oriented leadership on innovative performance through considering mediating role of knowledge management practices in headquarters’ domain of energy consultant. In this context, the present study hypothesis was confirmed.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="878" primary_contact="true"><givenname locale="en">Yousef</givenname><familyname locale="en">Ramezani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="879"><givenname locale="en">Zehed</givenname><familyname locale="en">Safari</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="880"><givenname locale="en">Arezoosadat</givenname><familyname locale="en">Hashemiamin</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="881"><givenname locale="en">Zahra</givenname><familyname locale="en">Karimi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.495"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>495-506</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.507</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="7" access_status="0" primary_contact_id="882">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.507</id>
+          <title locale="en">Corporate Governance and Financial Fraud</title>
+          <abstract locale="en">&lt;p&gt;The aim of this inquiry is to investigate the effect of corporate governance on fraud contingency in the cognitive valuation theory that has evaluated fraud contingency in 158 companies of Tehran stock exchange from 2011 to 2015. Logistic regression test has been used to verify the hypotheses. Results of the inquiry have shown that there isn’t any meaningful relationship between external corporate governance (institutional ownership) and the likelihood of fraud. Institutional ownership cannot affect the likelihood of fraud through more inspections on managers in order to control opportunistic demeanor and decreasing agency. One reason for above conclusion is cognitive evaluation theory because cognitive evaluation theory claims that, external pressure and control may excite the internal motives caused by managers independence and leads them to committee fraud in financial statements, in this way, pressure and control eliminate fraud contingency even it can have inverse effect. The other results of this inquiry are lack of relationship between domestic corporate governance (size of the headboard, percentage of non-obligated managers and the role of headboard dichotomy) and fraud contingency. But there is relationship between headboard’s reward and fraud contingency, based on the cognitive evaluation theory external rewards may increase fraud contingency in companies.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="882" primary_contact="true"><givenname locale="en">Masoud</givenname><familyname locale="en">Taherinia</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="883"><givenname locale="en">Najmeh</givenname><familyname locale="en">Tavakoli</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="884"><givenname locale="en">Fatemeh</givenname><familyname locale="en">Tavakoli</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.507"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>507-516</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.517</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="8" access_status="0" primary_contact_id="885">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.517</id>
+          <title locale="en">Using Multi Criteria Decision Making for Selection the Telecom Operators'Strategy for OTT Services : A Case Study of Mobile Communications Company of Iran</title>
+          <abstract locale="en">&lt;p&gt;While mobile operators are competing closely, new players of OTT (Over-The-Top) services such as Skype, WhatsApp, Instagram providing communication and media services in the context of mobile communications have created a new space in the ecosystem of mobile services. These companies make use of the internet capacity of mobile operators instead of creating a dedicated network. However, on the one hand, mobile operators are in need of huge investment in order to take advantage of extensive telecommunication networks, and their income, on the other hand, has been significantly reduced. Therefore the success of mobile operators need to adopt a right strategy against OTT services. In this paper, strategies using Strengths, Weaknesses, Opportunities and Threats (SWOT) analysis were developed by evaluating the external and internal environment factors of Mobile Telecommunication Company of Iran(MCI) as well as using library and field studies into company experts. Then, the strategies were prioritized using Analytical Network Process (ANP) as an efficient techniques of Multi Criteria Decision Making (MCDM) which deals with dependencies between criteria. MCI should be focus on the strategy of “cooperation and partnership with OTT companies” and then toward the strategy of “creation of innovative service and penetration into new markets.”&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="885" primary_contact="true"><givenname locale="en">Omid</givenname><familyname locale="en">Valipour</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="886"><givenname locale="en">Mohammad Reza</givenname><familyname locale="en">Hosseini</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.517"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>517-523</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.524</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="9" access_status="0" primary_contact_id="887">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.524</id>
+          <title locale="en">Evaluation of Financial Flow Strategies in the Projects Supply Chain by Fuzzy VIKOR Method Case Study : Oil and Gas Projects in Hormozgan Province</title>
+          <abstract locale="en">&lt;p&gt;One of the main challenges of the private sector of the oil industry in recent years is the cash flow problems of strategic management; problems due to lack of use of professionals in group’s major projects and not allocating Sources of funds of the bank and the National Development Fund, each year has heavier burden for the group. Financial flow management including Optimizing the flow of goods and information, financial management, supply chain finance Which should provide opportunities to improve supply chain management tools to be checked. meanwhile, The Capital market by structural weaknesses that have failed due to the lack of primary markets couldn’t support the Private sector and the result of this is , the financial inability to compete with first class and foreign contractors to participate in larger projects. Given the importance of oil and gas industry as well as the importance of the strategic management of financial flows of projects in this industry, in this study, the strategies for the management of financial flows in the supply chain projects by Fuzzy VIKOR in oil projects in Hormozgan province are discussed. So the first step is to identify and evaluate Indicators and effective factors In financial flow management of projects and the in the next steps by gathering experts by using exploratory factor analysis and confirmatory indicators that was confirmed with the help of Fuzzy VIKOR strategies Evaluation, studies are studied as alternatives.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="887" primary_contact="true"><givenname locale="en">Mehrdad</givenname><familyname locale="en">Bahremand</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="888"><givenname locale="en">Rasoul</givenname><familyname locale="en">Karimi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.524"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>524-533</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.534</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="10" access_status="0" primary_contact_id="889">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.534</id>
+          <title locale="en">Portfolio Selection with Fuzzy Synthetic Evaluation and Genetic Algorithm based on Performance Perspectives</title>
+          <abstract locale="en">&lt;p&gt;The purpose of this paper is to present a new technique to the portfolio selection using genetic algorithm and fuzzy synthetic evaluation. Portfolio selection is a multi-objective/criteria decision-making problem in financial management. The proposed approach solves the problem in two stages. In the first stage, by using genetic algorithm and fuzzy synthetic evaluation, weight of criteria will be calculated. Euclidean distance between the computed overall performance evaluation and the surveyed overall performance evaluation is used in order to determining weight of criteria. In second stage, by using genetic algorithm and fuzzy synthetic evaluation, Portfolios will be prioritized. A multi objective genetic algorithm is used to determine return and risk in the efficient frontier. A decision-making approach is based fuzzy synthetic evaluation to select the best portfolio from among the solutions obtained by multi objective genetic algorithm. The main advantage of proposed approach is help to investors to find a portfolio which have Best performance, portfolio selection doesn’t rely to expert knowledge. The value of the paper is due to it use new approach in order to determine weight of criteria and portfolio selection. It surveys firms’ performance in stock market and based on, weight of criteria will be determined and portfolio will be prioritized.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="889" primary_contact="true"><givenname locale="en">Mohsen Nazem</givenname><familyname locale="en">Bokaei</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="890"><givenname locale="en">Hamid</givenname><familyname locale="en">Nayebpoor</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.534"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>534-541</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="12" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.542</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="11" access_status="0" primary_contact_id="891">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.542</id>
+          <title locale="en">Situational Impacts on Attitudes &amp;amp; Behavior of Customers at Kish Island Trading Centers</title>
+          <abstract locale="en">&lt;p&gt;The attitude of a person expresses the way of thinking, emotions and reactions in response to the surrounding environment. Accordingly, each person plays an influential role on his/her behavior. Thus, to succeed and create more value for customers to reach competitive advantage, focusing on demands, needs and factors affecting their behavior with respect to the complicated &amp;amp; fast changes in the science &amp;amp; technology area along with its impact on the selecting values &amp;amp; standards seems important. Therefore, all business centers should also make an effort to get to know their customers’ needs. Therefore, they should also make an effort to increase their knowledge about their customers’ needs, factors that affect their choices &amp;amp; that to coordinate their goals &amp;amp; method based on their customers’ needs. Hence, this article aims at studying the situational effects on customers’ attitudes &amp;amp; behavior. Kish Island’s business centers are considered as the research statistical society. With respect to the unlimited number of customers, a number of 384 customers were considered as the statistical sample for this research that out of which the data were collected thru questionnaire. Results show that the stimulant has a direct impact on attitude, joy &amp;amp; motivation as it has on acceptance &amp;amp; avoidance.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="891" primary_contact="true"><givenname locale="en">Abdullah</givenname><familyname locale="en">Naami</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="892"><givenname locale="en">Ehsan</givenname><familyname locale="en">Salimpoor</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.542"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>542-548</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="13" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.549</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="12" access_status="0" primary_contact_id="893">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.549</id>
+          <title locale="en">Identification and Ranking of Factors Influencing International Market Segmentations for Direct Exports Study Case : Iran Nuts and Dried Fruits Industry</title>
+          <abstract locale="en">&lt;p&gt;The purpose of the present research was to identify and rank those factors which influence international markets segmentation in Iranian nuts and dried fruits industry. The present applied research was carried out in descriptive survey design, given the data collection methodology. The population consisted of members of Iranian Nuts and Dried Fruits Exporters Union (120 individuals representing 120 member companies). The sample size equaled the population through a head counting sampling procedure. To carry out this research, first 64 factors influencing international market segmentation were identified by systematic literature review and a questionnaire was prepared based on the research background to measure the factors influencing international market segmentation. The items of the questionnaire were rated using a 5-point Likert scale. Out of the 120 distributed questionnaires, 103 questionnaires were achieved and used in data analysis. The data were analyzed using descriptive statistics and decision tree in SPSS software program. The results revealed that among the 6 dimensions under study, market potential, legal environment, and infrastructure ranked first to third respectively while cultural outlook had the smallest effect on international market segmentation. Out of the 18 components considered, market cycle, customers’ demand, and specific competitors were of highest significance and stability and instability were found to be the least important. At the end, suggestions were made for exporters and future studies.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="893" primary_contact="true"><givenname locale="en">Mohammad Reza Karimi</givenname><familyname locale="en">Alavijeh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="894"><givenname locale="en">Farzaneh</givenname><familyname locale="en">Naseri</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.549"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>549-561</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="14" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.562</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="13" access_status="0" primary_contact_id="895">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.562</id>
+          <title locale="en">A Case Study of Green Supplier Selection Method Using an Integrated ISM-Fuzzy MICMAC Analysis and Multi-Criteria Decision Making</title>
+          <abstract locale="en">&lt;p&gt;Due to an increased today’s consciousness of environmental challenges, having green suppliers has become an essential concern for organizations about their supply chains. These considerations can help them to achieve their environmental goals and a competitive position in the industry. Thus, a robust framework to select the suppliers with environmental features and concerns is needed for today’s organizations. This study presents an integrated approach included interpretive structural modeling, Fuzzy MICMAC analysis, Fuzzy AHP and Vikor method. Initially, related factors to the green supplier selection are identified and the using the ISM and MICMAC analysis to determine the interaction of the categories and their subfactors driving and dependence power. The results depict that subfactors of “company resources and administrative capacity” category are the most important and fundamental affecting supplier selection problem. AHP is used to determine each weight of criteria and then using Vikor method and devotions analysis to select the most appropriate supplier. To evaluate the proposed framework a case example of brake pad factory is selected. Results is shown that supplier “C” got the highest rank in overall dimensions of study but in the second rank regard to the environmental dimensions.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="895" primary_contact="true"><givenname locale="en">Mohammad Hossein Karimi</givenname><familyname locale="en">Gavare</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="896"><givenname locale="en">Seyed Javad</givenname><familyname locale="en">Hosseini</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="897"><givenname locale="en">Mohammad</givenname><familyname locale="en">Khajezadeh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.562"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>562-573</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="15" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.574</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="14" access_status="0" primary_contact_id="898">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.574</id>
+          <title locale="en">Incorporating Vehicle Routing, Location and Supplier Selection Problems for Reducing Pollutants Emission</title>
+          <abstract locale="en">&lt;p&gt;Vehicle routing, location and supplier selection problems are the most practical and challenging problems of the supply chain management. The particular attention to these problems is due to their high practicality in real world and the difficulty of solving. Therefore, the present paper attempts to offer a combined model of vehicle routing, location and supplier selection problems with more compatibility with the real-world problems. Moreover, the proposed model will attempt to reduce the fuel consumption rate (FCR) of vehicles and pollutant emissions simultaneously. Because the problem is NP-hard, meta-heuristic algorithms including simulated annealing (SA), Tabu search algorithm (TS), bat algorithm (BA) and variable neighborhood search algorithm based on simulated annealing (VNS-SA) are used for solving the large dimensions of the problem. For smaller dimensions of the problem, several numerical examples are generated and solved by GAMS Software and meta-heuristic algorithms of SA, TS, BA, and VNS-SA. Then, the results are compared for verification of the solution methods’ efficiency. In the rest of the paper, a real example is offered as an example of real-world problems and solved by metaheuristic algorithms. More clearly, the core problem consists of assigning producers to distribution centers, vehicle routing and service of distribution centers to clients in a supply chain of natural honey.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="898" primary_contact="true"><givenname locale="en">Ebrahim</givenname><familyname locale="en">Teimoury</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="899"><givenname locale="en">Seyed Omid Hashemi</givenname><familyname locale="en">Amiri</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="900"><givenname locale="en">Farbod</givenname><familyname locale="en">Ketabchi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.574"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>574-589</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="16" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.590</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="15" access_status="0" primary_contact_id="901">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.590</id>
+          <title locale="en">Optimal Maintenance Model Based on Maintenance-Free Operating Period for Multi-Component Weapon Systems</title>
+          <abstract locale="en">&lt;p&gt;Breakdown outages and maintenance interval are critical factors in determining lifetime operating costs for a weapon system. The maintenance-free operating period (MFOP) traces the reliability of a weapon system throughout the life of the system. MFOP might be appropriate to a weapon system such as a missile launcher if the requirement of a high level of reliability for the system is considered. This paper proposes a two-step maintenance planning model based on MFOP in estimating the cost of breakdown outages. The first step is optimising lifetime operating costs, including breakdown and preventive maintenance costs. The second step is grouping the maintenance activities in order to save set-up costs. A numerical experiment for a missile launcher using data obtained from the South Korean navy identified that the optimal intervals from MFOP tended to be shorter than those from traditional system reliability; the grouping policy minimizes the lifetime operating costs.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="901" primary_contact="true"><givenname locale="en">Seongmin</givenname><familyname locale="en">Moon</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="902"><givenname locale="en">Jinho</givenname><familyname locale="en">Lee</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.590"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>590-597</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="17" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.598</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="16" access_status="0" primary_contact_id="903">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.598</id>
+          <title locale="en">A Possibility Approach to Solve Fuzzy Fixed Charge Transportation Problem</title>
+          <abstract locale="en">&lt;p&gt;This paper studies the fixed charge transportation problem under uncertain environment, in which the capacities of sources, the direct costs, the fixed charges and the demands of destinations are not known with a precise manner. As a result, the transportation problem takes the form of fuzzy mixed-integer programming problem. In this paper, we propose a solution method based on the possibility approach. With this approach, the obtained transportation problem takes the form of a crisp mixed-integer linear programming problem and provides crisp values to different variables at different possibility levels. A numerical example with trapezoidal fuzzy parameters is given to demonstrate the effectiveness of the proposed method.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="903" primary_contact="true"><givenname locale="en">Houssine</givenname><familyname locale="en">Tlig</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="904"><givenname locale="en">Adel</givenname><familyname locale="en">Benhamed</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="905"><givenname locale="en">Abdelwaheb</givenname><familyname locale="en">Rebai</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.598"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>598-603</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="18" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.604</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="17" access_status="0" primary_contact_id="906">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.604</id>
+          <title locale="en">A Comparative Study on the Detectability between Haptic and Auditory Signals under Driving and Non-driving Task Conditions</title>
+          <abstract locale="en">&lt;p&gt;Objective: The objective of this study is to compare the driver’s response rate and time between auditory and haptic signals under different task conditions. It is for checking whether haptic signals can be used as a primary and independent channel of the multimodal in-vehicle warning system. Background: As recent automobiles are evolving into intelligent information systems the amount of information that drivers need to process increase correspondingly. Too much information presented simultaneously on visual displays may distract drivers’ attention and it may cause serious traffic accidents. It is hypothesized that multimodal in-vehicle information systems can be a possible solution for reducing the driver’s cognitive overload. Method: Experiments were conducted to gather response rate and time for given warning signals delivered in auditory and haptic modalities, using a computerized interactive driving simulator. The subjects were tested under two different task conditions: driving and non-driving. Response rate and time for the haptic signals were compared with those for the auditory signals. Conclusion: The study shows that there is no significant difference in response rate between the two modalities. For response time, auditory signals draw faster responses compared to the haptic signals in 70 msec on average. Application: The result from this study supports that haptic signals can be used as substitute warnings under the condition that other channels are busy and signals can be initiated a bit earlier than the auditory signals.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="906" primary_contact="true"><givenname locale="en">Sang Ho</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="907"><givenname locale="en">Jong Gyu</givenname><familyname locale="en">Shin</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="908"><givenname locale="en">Jose Fernando</givenname><familyname locale="en">Sabando</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.604"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>604-618</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="19" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.619</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="18" access_status="0" primary_contact_id="909">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.619</id>
+          <title locale="en">Design for Viability of Complex Engineered Systems under Uncertainty</title>
+          <abstract locale="en">&lt;p&gt;Complex Engineered Systems generally operate in uncertain environments. Uncertainty can affect the system value delivery through different ways. Viability is the Modern non-functional properties represented as a response to decreasing the impact of dynamic complexities on systems value delivery, therefore system designers used viability principles as an option for executing a design decision or feature in order to respond to variations in the operational context. As there may be numerous system architectures based on different adaptable options, assessing the viability of these architectures under uncertainty as for the basis of compression and selecting the optimized one is an important problem now a day. In this paper for surmounting above problem, a 9 step model is proposed which calculate the viability of assumed architecture under uncertainty by representing the regions in the system that is mostly impacted by the operational uncertainties. To represent the applicability of proposed model a simplified example of Synthetic Aperture Radar satellite observed, the viability of assumed system has been calculated and then some viable options imposed to the system architecture. The recalculated viability value of the assumed system and monitoring of all process steps by experts have shown the applicability and logicality of the model.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="909" primary_contact="true"><givenname locale="en">Malek</givenname><familyname locale="en">Tahoori</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="910"><givenname locale="en">Jafar</givenname><familyname locale="en">Gheidar-Kheljani</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="911"><givenname locale="en">Mohammad Hossein Karimi</givenname><familyname locale="en">Gavara</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.619"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>619-631</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="20" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.632</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="19" access_status="0" primary_contact_id="912">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.632</id>
+          <title locale="en">A Hierarchical Model of Service Quality in Higher Education Institutions</title>
+          <abstract locale="en">&lt;p&gt;A need to develop a multi-perspective assessment tool that will measure the institutional quality of service of public HEIs in the Philippines has been realized. Thus this study aims to propose a hierarchical conceptual model of service quality in public HEIs. Moreover, this study offers an industry-specific model of service quality, which can provide a foundation for further research regarding perceived service quality and a practical assessment tool for assessing quality in HEIs. The model underwent three phases of development. Analysis of data from 872 respondents from three state universities indicates that the proposed model passed the tests for sample adequacy, reliability, and discriminant /convergent validity. Moreover, model showed strong absolute and incremental fit indices. The model is composed of three levels with 71 variables representing 6 quality dimensions (Teaching Achievement, Research Capability, Delivery, Student Competence, Continuous Improvement, and Content) and 19 sub-dimensions.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="912" primary_contact="true"><givenname locale="en">Marc Immanuel G.</givenname><familyname locale="en">Isip</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="913"><givenname locale="en">Richard C.</givenname><familyname locale="en">Li</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.632"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>632-646</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2017-12-31" status="3" submission_progress="" current_publication_id="21" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2017.16.4.647</id>
+        <publication version="1" status="3" date_published="2017-12-31" section_ref="ART" seq="20" access_status="0" primary_contact_id="914">
+          <id type="doi" advice="update">10.7232/iems.2017.16.4.647</id>
+          <title locale="en">Profitability and Risk Analysis for Investment Alternatives on C-R Domain</title>
+          <abstract locale="en">&lt;p&gt;This paper investigates a method for evaluating profitability and risk for multiple investment alternatives, for both cases of consistent return over a planned period and fluctuating return year by year. The paper first examines a method for evaluating a single alternative from the viewpoint of profitability and safety. Then it proceeds to the evaluation of multiple mutually exclusive alternatives, out of which the best one is selected. The paper proposes C-R domain, which comprises initial investment and annual return on each of horizontal and vertical axes. On this domain, expected values of net present profit and annual mean profit are represented. Then the procedure for analyzing and evaluating profitability and risk is discussed, and the validity of the proposed method is examined by using numerical examples.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="914" primary_contact="true"><givenname locale="en">Hirokazu</givenname><familyname locale="en">Kono</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="915"><givenname locale="en">Osamu</givenname><familyname locale="en">Ichikizaki</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2017.16.4.647"/>
+          </article_galley>
+          <issue_identification><volume>16</volume><number>4</number><year>2017</year></issue_identification>
+          <pages>647-655</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+</issues>

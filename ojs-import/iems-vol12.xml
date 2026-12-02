@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+    <date_published>2013-03-31</date_published>
+    <last_modified>2013-03-31</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.001</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="0" access_status="0" primary_contact_id="333">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.001</id>
+          <title locale="en">Foreword-Special Issue on Uncertain Theory and Application: Recent Development</title>
+          <abstract locale="en">&lt;p&gt;Department of Risk Management and Insurance, Nankai University, Tianjin 30071, China * Corresponding Author, E-mail: lixiang@bjtu.edu.cn Real-world decision-making systems often exist numerous inherent and cognitive uncertainties. To handle these un-certainties, an efficient tool can be referred to as the probability theory if the size of sample data is sufficiently large. However, in reality, it is often difficult for a decision-maker to collect enough samples for the probability methodologies (even no-sample data). To efficiently handle this condition, Prof. Baoding Liu founded the uncertainty theory in 2007, in which uncertain variables and uncertain measure are defined as theoretical tools to describe and deal with uncertainties. As an important mathematical branch, up to now, uncertainty theory has been further developed by lots of researchers and successfully employed in a variety of real-world applications. In order to show the current state of uncertainty theory, this special issue intends to provide a platform to display the new developed researches in uncertainty theory and applications, such as management problems, economics, transportation problems, and so on. Due to great interests to this special issue from a lot of researchers, a total of 20 papers have been received after we announced the Call-for-Paper in August, 2012. All these papers focus on investigating the theory and applications in the framework of uncertainty theory. After a rigorous review process, 8 papers are finally accepted to be published in this special issue. The paper by Xiaowei Chen and Jinwu Gao investigated some mathematical properties of uncertain differ-ential equations. With the stability concepts, some sufficient and necessary conditions with respect to stability are proved for linear uncertain differential equations. The paper by Xiang Zhang&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="333" primary_contact="true"><givenname locale="en">Xiang</givenname><familyname locale="en">Li</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="334"><givenname locale="en">Lixing</givenname><familyname locale="en">Yang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="335"><givenname locale="en">Xiaowei</givenname><familyname locale="en">Chen</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.001"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>1-1</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.002</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="1" access_status="0" primary_contact_id="336">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.002</id>
+          <title locale="en">Stability Analysis of Linear Uncertain Differential Equations</title>
+          <abstract locale="en">&lt;p&gt;Uncertainty theory is a branch of mathematics based on normolity, duality, subadditivity and product axioms. Uncertain process is a sequence of uncertain variables indexed by time. Canonical Liu process is an uncertain process with stationary and independent increments. And the increments follow normal uncertainty distributions. Uncertain differential equation is a type of differential equation driven by the canonical Liu process. Stability analysis on uncertain differential equation is to investigate the qualitative properties, which is significant both in theory and application for uncertain differential equations. This paper aims to study stability properties of linear uncertain differential equations. First, the stability concepts are introduced. And then, several sufficient and necessary conditions of stability for linear uncertain differential equations are proposed. Besides, some examples are discussed.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="336" primary_contact="true"><givenname locale="en">Xiaowei</givenname><familyname locale="en">Chen</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="337"><givenname locale="en">Jinwu</givenname><familyname locale="en">Gao</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.002"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>2-8</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.009</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="2" access_status="0" primary_contact_id="338">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.009</id>
+          <title locale="en">Two Uncertain Programming Models for Inverse Minimum Spanning Tree Problem</title>
+          <abstract locale="en">&lt;p&gt;An inverse minimum spanning tree problem makes the least modification on the edge weights such that a predetermined spanning tree is a minimum spanning tree with respect to the new edge weights. In this paper, the concept of uncertain ${\alpha}$-minimum spanning tree is initiated for minimum spanning tree problem with uncertain edge weights. Using different decision criteria, two uncertain programming models are presented to formulate a specific inverse minimum spanning tree problem with uncertain edge weights involving a sum-type model and a minimax-type model. By means of the operational law of independent uncertain variables, the two uncertain programming models are transformed to their equivalent deterministic models which can be solved by classic optimization methods. Finally, some numerical examples on a traffic network reconstruction problem are put forward to illustrate the effectiveness of the proposed models.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="338" primary_contact="true"><givenname locale="en">Xiang</givenname><familyname locale="en">Zhang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="339"><givenname locale="en">Qina</givenname><familyname locale="en">Wang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="340"><givenname locale="en">Jian</givenname><familyname locale="en">Zhou</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.009"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>9-15</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.016</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="3" access_status="0" primary_contact_id="341">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.016</id>
+          <title locale="en">Comonotonic Uncertain Vector and Its Properties</title>
+          <abstract locale="en">&lt;p&gt;This paper proposes a new concept of comonotonicity of uncertain vector based on the uncertainty theory. In order to understand the comonotonicity of uncertain vector, some equivalent definitions are presented. Following the proposed concept, some basic properties of comonotonic uncertain vector are investigated. In addition, the operational law is given for calculating the uncertainty distributions of monotone functions of comonotonic uncertain variables. With the help of operational law, the comonotonic uncertain vector is applied to the premium pricing problems. At last, some numerical examples are given to illustrate the application.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="341" primary_contact="true"><givenname locale="en">Shengguo</givenname><familyname locale="en">Li</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="342"><givenname locale="en">Bo</givenname><familyname locale="en">Zhang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="343"><givenname locale="en">Jin</givenname><familyname locale="en">Peng</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.016"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>16-22</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.023</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="4" access_status="0" primary_contact_id="344">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.023</id>
+          <title locale="en">Inventory Models for Fresh Agriculture Products with Time-Varying Deterioration Rate</title>
+          <abstract locale="en">&lt;p&gt;This paper presents inventory models for fresh agriculture products with time-varying deterioration rate. Due to the particularity of fresh agriculture products, the demand rate is a function that depends on sale price and freshness. The deterioration rate increases with time and is assumed to be a time-varying function. In the models, the inventory cycle may be constant or variable. The optimal solutions of models are discussed for different freshness and the deterioration rate. The results of experiments show that the profit depends on the freshness and deterioration rate of products. With the increasing inventory cycle, the sale price and profit increase at first and then start decreasing. Furthermore, when the inventory cycle is variable, the total profit is a binary function of the sale price and inventory cycle. There exist unique sale price and inventory cycle such that the profit is optimal. The results also show that the optimal sale price and inventory cycle depend on the freshness and the deterioration rate of fresh agriculture products.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="344" primary_contact="true"><givenname locale="en">Yufu</givenname><familyname locale="en">Ning</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="345"><givenname locale="en">Lixia</givenname><familyname locale="en">Rong</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="346"><givenname locale="en">Jianjun</givenname><familyname locale="en">Liu</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.023"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>23-29</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.030</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="5" access_status="0" primary_contact_id="347">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.030</id>
+          <title locale="en">A Transportation Problem with Uncertain Truck Times and Unit Costs</title>
+          <abstract locale="en">&lt;p&gt;Motivated by the emergency scheduling in a transportation network, this paper considers a transportation problem, in which, the truck times and transportation costs are assumed as uncertain variables. To meet the demand in the practical applications, two optimization objectives are considered, one is the total costs and another is the completion times. And then, a multi-objective optimization model is developed according to the situation in applications. Because there are commensurability and conflicting between the two objectives commonly, a solution does not necessarily exist that is best with respective to the two objectives. Therefore, the problem is reduced to a single objective model, which is an uncertain programming with a chance-constrain. After some analysis, its equivalent deterministic form is obtained, which is a nonlinear programming. Based on a stepwise optimization strategy, a solution method is developed to solve the problem. Finally, the computational results are provided to demonstrate the effectiveness of our model and algorithm.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="347" primary_contact="true"><givenname locale="en">Deyi</givenname><familyname locale="en">Mou</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="348"><givenname locale="en">Wanlin</givenname><familyname locale="en">Zhao</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="349"><givenname locale="en">Xiaoding</givenname><familyname locale="en">Chang</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.030"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>30-35</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.036</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="6" access_status="0" primary_contact_id="350">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.036</id>
+          <title locale="en">Maximal United Utility Degree Model for Fund Distributing in Higher School</title>
+          <abstract locale="en">&lt;p&gt;The paper discusses the problem of how to allocate the fund to a large number of individuals in a higher school so as to bring a higher utility return based on the theory of uncertain set. Suppose that experts can assign each invested indi-vidual a corresponding nondecreasing membership function on a close interval I according to its actual level and de-velopmental foreground. The membership degree at the fund x I ∈ is called utility degree from fund x, and product (minimum) of utility degrees of distributed funds for all invested individuals is called united utility degree from the fund. Based on the above concepts, we present an uncertain optimization model, called Maximal United Utility De-gree (or Maximal Membership Degree) model for fund distribution. Furthermore, we use nondecreasing polygonal functions defined on close intervals to structure a mathematical maximal united utility degree model. Finally, we de-sign a genetic algorithm to solve these models.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="350" primary_contact="true"><givenname locale="en">Xingfang</givenname><familyname locale="en">Zhang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="351"><givenname locale="en">Guangwu</givenname><familyname locale="en">Meng</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.036"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>36-40</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.041</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="7" access_status="0" primary_contact_id="352">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.041</id>
+          <title locale="en">Some New Results on Uncertain Age Replacement Policy</title>
+          <abstract locale="en">&lt;p&gt;Age replacement policy is a commonly policy in maintenance management of spare part. It means that a spare part is always replaced at failure or fixed time after its installation, whichever occurs first. An optimal age replacement policy of spare parts concerns with finding the optimal replacement time determined by minimizing the expected cost per unit time. The age of the part was generally assumed to be a random variable in the past literatures, but in many situations, there are few or even no observed data to estimate the probability distribution of part's lifetime. In order to solve this phenomenon, a new uncertain age replacement policy has been proposed recently, in which the age of the part was assumed to be an uncertain variable. This paper discusses the optimal age replacement policies by dealing with the parts' lifetimes as different distributed uncertain variables. Several results on the optimal age replacement time are provided when the lifetimes are described by the uncertain linear, zigzag and lognormal distributions.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="352" primary_contact="true"><givenname locale="en">Chunxiao</givenname><familyname locale="en">Zhang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="353"><givenname locale="en">Congrong</givenname><familyname locale="en">Guo</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.041"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>41-45</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.046</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="8" access_status="0" primary_contact_id="354">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.046</id>
+          <title locale="en">An Individual Risk Model and Its Uncertainty Distribution</title>
+          <abstract locale="en">&lt;p&gt;In insurance statistics, the sum of homogeneous insurance is often needed. The sum is called individual risk model which is a fundamental model in risk analysis for insurance. This paper first presents an individual risk model based on the uncertainty theory. Then its uncertainty distribution is provided. Finally, its arithmetic is shown by a numerical example.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="354" primary_contact="true"><givenname locale="en">Ren</givenname><familyname locale="en">Li</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.046"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>46-50</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.051</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="9" access_status="0" primary_contact_id="355">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.051</id>
+          <title locale="en">No Tardiness Rescheduling with Order Disruptions</title>
+          <abstract locale="en">&lt;p&gt;This paper considers a single machine rescheduling problem whose original (efficiency related) objective is minimizing makespan. We assume that disruptions such as order cancelations and newly arrived orders occur after the initial scheduling, and we reschedule this disrupted schedule with the objective of minimizing a disruption related objective while preserving the original objective. The disruption related objective measures the impact of the disruptions as difference of completion times in the remaining (uncanceled) jobs before and after the disruptions. The artificial due dates for the remaining jobs are set to completion times in the original schedule while newly arrived jobs do not have due dates. Then, the objective of the rescheduling is minimizing the maximum earliness without tardiness. In order to preserve the optimality of the original objective, we assume that no-idle time and no tardiness are allowed while rescheduling. We first define this new problem and prove that the general version of the problem is unary NP-complete. Then, we develop three simple but intuitive heuristics. For each of the three heuristics, we find a tight bound on the measure called modified z-approximation ratio. The best theoretical bound is found to be 0.5 - ${\varepsilon}$ for some ${\varepsilon}$ &amp;gt; 0, and it implies that the solution value of the best heuristic is at most around a half of the worst possible solution value. Finally, we empirically evaluate the heuristics and demonstrate that the two best heuristics perform much better than the other one.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="355" primary_contact="true"><givenname locale="en">Jaehwan</givenname><familyname locale="en">Yang</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.051"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>51-62</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-03-31" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.1.063</id>
+        <publication version="1" status="3" date_published="2013-03-31" section_ref="ART" seq="10" access_status="0" primary_contact_id="356">
+          <id type="doi" advice="update">10.7232/iems.2013.12.1.063</id>
+          <title locale="en">Strategic Cooperation and Failure in Innovation Processes: Empirical Evidence from the Korean Manufacturing Industry</title>
+          <abstract locale="en">&lt;p&gt;The aim of this paper is to analyse the impacts of R&amp;amp;D cooperation and obstacles to technological innovation on the innovation failure of the Korean manufacturing firms. Two hierarchical regression models including interaction variables are employed for the analysis. Some interesting findings are: first, almost all the obstacles have positive and significant effects on the failure. Second, R&amp;amp;D cooperation positively or negatively moderates the impact of obstacles to technological innovation on the innovation failure, although R&amp;amp;D cooperation itself is not directly related to the failure. Third, the interaction effects between the cooperation and the obstacles influence the failure in various manners. This study is expected to help manufacturing firms which are under unfavourable environments to formulate their cooperation strategies successfully based on what they learn from the failure.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="356" primary_contact="true"><givenname locale="en">Ji-Hyun</givenname><familyname locale="en">Park</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="357"><givenname locale="en">Seong-Hoon</givenname><familyname locale="en">Gwon</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="358"><givenname locale="en">Soon-Ki</givenname><familyname locale="en">Hong</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.1.063"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>1</number><year>2013</year></issue_identification>
+          <pages>63-72</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+    <date_published>2013-06-30</date_published>
+    <last_modified>2013-06-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.073</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="359">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.073</id>
+          <title locale="en">Foreword-Special Issue on Advances in Logistics and Supply Chain Management</title>
+          <abstract locale="en">&lt;p&gt;The Asia Pacific Industrial Engineering and Management Systems (APIEMS) Conferences are annual conferences organized by the Asia Pacific Industrial Engineering and Management Society. The core value of APIEMS is associating and exchanging the better industrial engineering education, researches, and exchange information from different countries. Since the first APIEMS conference organized in 1998 in Beijing, China, APIEMS has rapidly emerged as an important forum for exchange of ideas and information about latest developments in the field of industrial engineering and management system among professionals from Asia-Pacific countries. The 13th Asia Pacific Industrial Engineering and Management Systems Conference (APIEMS2012) was held on December 02-05, 2012 in Phuket City, the capital of the biggest island located in the Andaman Sea of southern Thailand which is also a very famous touristical city. The conference, which covers a wide range of topics in response to the conference theme of "Achieving Sustainability through Effective Resource Management", successfully provided a forum for researchers, university lecturers and engineers to communicate on their latest achievements in the field of industrial engineering and management systems and to seek for future collaboration. In this special issue of the Industrial Engineering and Management Systems Journal (IEMS), five papers were selected among more than 250 submitted papers to the conference after a usual reviewing process in accordance with the rigorous standards of the journal. The first paper by Rusman and Shimizu investigates the effect of continuity rate under disruption risk on the performance of multistate logistic network. Mixed-integer programming technique is employed to help design the resilient multistate logistic network in this paper. The second paper by Saithong and Luong studies a supply chain contract with put and call options between a distributor and a supplier taking into consideration the effect of nonlinear option premium price on the ability of the contract to help coordinate the supply chain. The third paper by Koide and Sandoh mathematically analyses the effect of consumer's reference price on multi-period inventory clearance pricing policy to help determine the optimal sales price so as to maximize the expected profit. In the fourth paper, Ohmori and Yoshimoto propose a framework to help manage supply chain disruption risks by utilizing network reliability theory. Three risk mitigation approaches are also proposed the help mitigate the risks from natural disasters or other high impact risk drivers. Last but not least, Takemoto et al. examines the use of Akaike information criterion in control chart to help detect the parameters which are responsible for out-of-control condition of manufacturing processes. As guest editor for this special issue, I would like to thank the authors for their contributions and the reviewers for their time that helped improve the quality of this issue.I would like to specially thank the editor-in-chief of IEMS, Prof. Mitsuo Gen, for giving me the opportunity to publish selected papers as a special&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="359" primary_contact="true"><givenname locale="en">Huynh Trung</givenname><familyname locale="en">Luong</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.073"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>73-73</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.074</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="360">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.074</id>
+          <title locale="en">Effect of Continuity Rate on Multistage Logistic Network Optimization under Disruption Risk</title>
+          <abstract locale="en">&lt;p&gt;Modern companies have been facing devastating impacts from unexpected events such as demand uncertainties, natural disasters, and terrorist attacks due to the increasing global supply chain complexity. This paper proposes a multi stage logistic network model under disruption risk. To formulate the problem practically, we consider the effect of continuity rate, which is defined as a percentage of ability of the facility to provide backup allocation to customers in the abnormal situation and affect the investments and operational costs. Then we vary the fixed charge for opening facilities and the operational cost according to the continuity rate. The operational level of the company decreases below the normal condition when disruption occurs. The backup source after the disrup-tion is recovered not only as soon as possible, but also as much as possible. This is a concept of the business continuity plan to reduce the recovery time objective such a continuity rate will affect the investments and op-erational costs. Through numerical experiments, we have shown the proposed idea is capable of designing a resilient logistic network available for business continuity management/plan.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="360" primary_contact="true"><givenname locale="en">Muhammad</givenname><familyname locale="en">Rusman</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="361"><givenname locale="en">Yoshiaki</givenname><familyname locale="en">Shimizu</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.074"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>74-84</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.085</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="362">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.085</id>
+          <title locale="en">Supply Chain Contract with Put and Call Option: The Case of Non-Linear Option Premium Price</title>
+          <abstract locale="en">&lt;p&gt;This research investigates the supply chain contract between a distributor and a supplier in which the selling period is relatively short in comparison with long production lead time. At the first stage, supplier who is a Stackelberg leader offers the distributor a contract with a set of parameters, and subjected to those parameters, the distributor places the number of initial orders as well as options. In order to purchase the option, the distributor pays non-linear option premium price with respect to the number of purchased options. At the second stage, based on realized demand, the distributor has the right to exercise option as either put or call which is limited up to the number of purchased options. The wholesale price contract is used as a benchmarking contract. This research has confirmed that the supply chain contract with a non-linear option premium price can help to coordinate the supply chain.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="362" primary_contact="true"><givenname locale="en">Chirakiat</givenname><familyname locale="en">Saithong</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="363"><givenname locale="en">Huynh Trung</givenname><familyname locale="en">Luong</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.085"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>85-94</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.095</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="364">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.095</id>
+          <title locale="en">A Study on Multi-Period Inventory Clearance Pricing in Consideration of Consumer's Reference Price Effect</title>
+          <abstract locale="en">&lt;p&gt;It is difficult to determine an appropriate discount price for daily perishable products to increase profit from a long-term standpoint. Even if the discount pricing is efficient to increase profit of the day, consumers memorize the sales price and they might hesitate to purchase the product at a regular price the following day. The authors discussed the inventory clearance pricing for a single period in our previous study by constructing a mathematical model to derive an optimal sales price to maximize the expected profit by considering the reference price effect of demand. This paper extends the discussion to handle the discount pricing for multiple periods. A mathematical analysis is first conducted to reveal the properties on an objective function, which is the present value of total expected profits for multiple periods. An algorithm is then proposed to derive an optimal price for asymmetric consumers. Numerical experiments investigate the characteristics of the objective function and optimal pricings.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="364" primary_contact="true"><givenname locale="en">Takeshi</givenname><familyname locale="en">Koide</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="365"><givenname locale="en">Hiroaki</givenname><familyname locale="en">Sandoh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.095"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>95-102</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.103</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="366">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.103</id>
+          <title locale="en">A Framework of Managing Supply Chain Disruption Risks Using Network Reliability</title>
+          <abstract locale="en">&lt;p&gt;This paper discusses how to manage supply chain disruption risks from natural disasters or other low-likelihood-high-impact risk drivers. After the catastrophic earthquake in Eastern Japan and the severe flood in Thailand, most companies have been attempting to re-establish the business continuity plan to prevent their supply chain from disruption. However, the challenges for managers and individual risks are often interrelated, and thus, actions that mitigate one risk can end up being no contribution as a whole. In this paper, we describe a framework for assessing how much impact individual mitigation strategies have on the entire supply chain protection against disruption, using network reliability. We propose three categories of risk-mitigation approaches: Stabilization, Absorption, and Duplication. We analyze the situation under which each of these strategies is the best suitable. With a clear understanding of relations between these mitigation strategies and the entire supply chain risks, managers can select effective risk-reduction approaches to their supply chain.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="366" primary_contact="true"><givenname locale="en">Shunichi</givenname><familyname locale="en">Ohmori</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="367"><givenname locale="en">Kazuho</givenname><familyname locale="en">Yoshimoto</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.103"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>103-111</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.112</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="368">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.112</id>
+          <title locale="en">Discrimination of Out-of-Control Condition Using AIC in (x, s) Control Chart</title>
+          <abstract locale="en">&lt;p&gt;The $\overline{x}$ control chart for the process mean and either the R or s control chart for the process dispersion have been used together to monitor the manufacturing processes. However, it has been pointed out that this procedure is flawed by a fault that makes it difficult to capture the behavior of process condition visually by considering the relationship between the shift in the process mean and the change in the process dispersion because the respective characteristics are monitored by an individual control chart in parallel. Then, the ($\overline{x}$, s) control chart has been proposed to enable the process managers to monitor the changes in the process mean, process dispersion, or both. On the one hand, identifying which process parameters are responsible for out-of-control condition of process is one of the important issues in the process management. It is especially important in the ($\overline{x}$, s) control chart where some parameters are monitored at a single plane. The previous literature has proposed the multiple decision method based on the statistical hypothesis tests to identify the parameters responsible for out-of-control condition. In this paper, we propose how to identify parameters responsible for out-of-control condition using the information criterion. Then, the effectiveness of proposed method is shown through some numerical experiments.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="368" primary_contact="true"><givenname locale="en">Yasuhiko</givenname><familyname locale="en">Takemoto</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="369"><givenname locale="en">Ikuo</givenname><familyname locale="en">Arizono</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="370"><givenname locale="en">Takanori</givenname><familyname locale="en">Satoh</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.112"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>112-117</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.118</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="371">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.118</id>
+          <title locale="en">Profiling Green IT Leaders Quantitatively and Qualitatively</title>
+          <abstract locale="en">&lt;p&gt;In this study, we intend to identify key financial variables that can accurately classify Green IT leaders against Green IT followers. In particular, we build and compare single and meta-classifiers to identify the relationship between environmental performance and financial performance, while focusing on selecting and interpreting a final prediction model with a smaller set of financial performance indicators. Our experimental results demonstrate that several key variables representing the size, financial resources, operational efficiency, and risk-taking tendency of an organization can successfully identify Green IT leaders with approximately 90% of accuracy. In addition, we find that Green IT leaders show a higher utilization rate of Web pages as a green marketing channel than Green IT followers while they share common layouts of Web publication to build green IT brands with some differences.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="371" primary_contact="true"><givenname locale="en">Yong Seog</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="372"><givenname locale="en">Seung Woog</givenname><familyname locale="en">Kwag</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.118"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>118-129</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.130</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="7" access_status="0" primary_contact_id="373">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.130</id>
+          <title locale="en">Analysis of Questionnaire Investigation on SNS Utilizing Bayesian Network</title>
+          <abstract locale="en">&lt;p&gt;Social Networking Service (SNS) is prevailing rapidly in Japan in recent years. The most popular ones are Facebook, mixi, and Twitter, which are utilized in various fields of life together with the convenient tool such as smart-phone. In this work, a questionnaire investigation is carried out in order to clarify the current usage condition, issues and desired functions. More than 1,000 samples are gathered. Bayesian network is utilized for this analysis. After conducting the sensitivity analysis, useful results are obtained. Differences in usage objectives and SNS sites are made clear by the attributes and preference of SNS users. They can be utilized effectively for marketing by clarifying the target customer through the sensitivity analysis.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="373" primary_contact="true"><givenname locale="en">Tsuyoshi</givenname><familyname locale="en">Aburai</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="374"><givenname locale="en">Yuki</givenname><familyname locale="en">Higuchi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="375"><givenname locale="en">Kazuhiro</givenname><familyname locale="en">Takeyasu</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.130"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>130-142</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.143</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="8" access_status="0" primary_contact_id="376">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.143</id>
+          <title locale="en">The Influence of Airline Brand on Purchase Intention of Air Tickets in China</title>
+          <abstract locale="en">&lt;p&gt;The number of airline passengers in China has rapidly increased, so understanding the relationship between brand equity of airlines in China and ticket purchase intention of Chinese passengers is important for airline business success in China. Using the structural equation modeling, this study explores the relationships among determinants of brand equity as well as the relationships between brand equity, transition cost, and purchase intention. The major findings are: brand equity of airlines directly influences purchase intention; transition cost directly influences brand equity; and transition cost indirectly influences purchase intention in China. In addition, the results show that marketing strategies using the airline brand can be more effective for certain customer groups, including high income customers, married customers, government servants, and businessmen.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="376" primary_contact="true"><givenname locale="en">Pilsung</givenname><familyname locale="en">Choe</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="377"><givenname locale="en">Yi</givenname><familyname locale="en">Zhao</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.143"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>143-150</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.151</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="9" access_status="0" primary_contact_id="378">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.151</id>
+          <title locale="en">An Efficient PSO Algorithm for Finding Pareto-Frontier in Multi-Objective Job Shop Scheduling Problems</title>
+          <abstract locale="en">&lt;p&gt;In the past decades, several algorithms based on evolutionary approaches have been proposed for solving job shop scheduling problems (JSP), which is well-known as one of the most difficult combinatorial optimization problems. Most of them have concentrated on finding optimal solutions of a single objective, i.e., makespan, or total weighted tardiness. However, real-world scheduling problems generally involve multiple objectives which must be considered simultaneously. This paper proposes an efficient particle swarm optimization based approach to find a Pareto front for multi-objective JSP. The objective is to simultaneously minimize makespan and total tardiness of jobs. The proposed algorithm employs an Elite group to store the updated non-dominated solutions found by the whole swarm and utilizes those solutions as the guidance for particle movement. A single swarm with a mixture of four groups of particles with different movement strategies is adopted to search for Pareto solutions. The performance of the proposed method is evaluated on a set of benchmark problems and compared with the results from the existing algorithms. The experimental results demonstrate that the proposed algorithm is capable of providing a set of diverse and high-quality non-dominated solutions.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="378" primary_contact="true"><givenname locale="en">Warisa</givenname><familyname locale="en">Wisittipanich</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="379"><givenname locale="en">Voratas</givenname><familyname locale="en">Kachitvichyanukul</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.151"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>151-160</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-06-30" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.2.161</id>
+        <publication version="1" status="3" date_published="2013-06-30" section_ref="ART" seq="10" access_status="0" primary_contact_id="380">
+          <id type="doi" advice="update">10.7232/iems.2013.12.2.161</id>
+          <title locale="en">Generalized Vehicle Routing Problem for Reverse Logistics Aiming at Low Carbon Transportation</title>
+          <abstract locale="en">&lt;p&gt;Deployment of green transportation in reverse logistics is a key issue for low carbon technologies. To cope with such logistic innovation, this paper proposes a hybrid approach to solve practical vehicle routing problem (VRP) of pickup type that is common when considering the reverse logistics. Noticing that transportation cost depends not only on distance traveled but also on weight loaded, we propose a hierarchical procedure that can design an economically efficient reverse logistics network even when the scale of the problem becomes very large. Since environmental concerns are of growing importance in the reverse logistics field, we need to reveal some prospects that can reduce $CO_2$ emissions from the economically optimized VRP in the same framework. In order to cope with manifold circumstances, the above idea has been deployed by extending the Weber model to the generalized Weber model and to the case with an intermediate destination. Numerical experiments are carried out to validate the effectiveness of the proposed approach and to explore the prospects for future green reverse logistics.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="380" primary_contact="true"><givenname locale="en">Yoshiaki</givenname><familyname locale="en">Shimizu</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="381"><givenname locale="en">Tatsuhiko</givenname><familyname locale="en">Sakaguchi</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.2.161"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>2</number><year>2013</year></issue_identification>
+          <pages>161-170</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+    <date_published>2013-09-30</date_published>
+    <last_modified>2013-09-30</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.171</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="0" access_status="0" primary_contact_id="382">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.171</id>
+          <title locale="en">Foreword-Special Issue on Metaheuristic Application and Operations Management</title>
+          <abstract locale="en">&lt;p&gt;The Asia Pacific Industrial Engineering and Management Systems (APIEMS) Conferences are annual conferences organized by the Asia Pacific Industrial Engineering and Management Society. The core value of APIEMS is associating and exchanging the better industrial engineering education, researches, and exchange information from different countries. Since the first APIEMS conference organized in 1998 in Beijing, China, APIEMS has rapidly emerged as an important forum for exchange of ideas and information about latest developments in the field of industrial engineering and management system among professionals from Asia-Pacific countries. The 13th Asia Pacific Industrial Engineering and Management Systems Conference (APIEMS2012) was held on December 2-5, 2012 in Phuket City, the capital of the biggest island located in the Andaman Sea of southern Thailand which is also a very famous touristical city. The conference, which covers a wide range of topics in response to the conference theme of "Achieving Sustainability through Effective Resource Management", successfully provided a forum for researchers, university lecturers and engineers to communicate on their latest achievements in the field of industrial engineering and management systems and to seek for future collaboration. In this special issue of the Industrial Engineering and Management Systems (IEMS), six papers were selected among more than 250 submitted papers to the conference after a usual reviewing process in accordance with the rigorous standards of the journal. The first paper by Nagasawa et al. considers a coordinated replenishment problem in multi-item inventory control system.A genetic algorithm is developed to help find the solution to the problem. The second paper by Parwananta et al.proposes a two-level genetic algorithm to help find an optimal configuration for a paired single row facility layout problem. The third paper by Song et al. addresses a location and allocation problem of the long term care facilities. An integer programming formulation for the problem is developed and numerical experiments are conducted to illustrate the applicability of the developed model. In the fourth paper, Ai et al. proposes a new solution methodology for the team orienteering problem by use of particle swarm optimization technique. The performance of the proposed algorithm is then tested with various benchmark problems. In the fifth paper, Masruroh and Mulyani develop a mathematical model for revenue management with overbooking and costly price adjustment in hotel industries. Lagrangian relaxation technique is then employed for solution purpose. Last but not least, Lumsakul and Luong study a composite revenue sharingquantity flexibility contract. The ability of the proposed composite contract to help coordinate the supply chain as well as to help allocate profit among supply chain members is illustrated through various numerical experiments. As guest editor for this special issue, I would like to thank the authors for their contributions and the reviewers for their time that helped improve the quality of this issue.I would like to specially thank the editor-in-chief of IEMS, Prof. Mitsuo Gen, for giving&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="382" primary_contact="true"><givenname locale="en">Huynh Trung</givenname><familyname locale="en">Luong</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.171"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>171-171</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.172</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="1" access_status="0" primary_contact_id="383">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.172</id>
+          <title locale="en">Genetic Algorithm-Based Coordinated Replenishment in Multi-Item Inventory Control</title>
+          <abstract locale="en">&lt;p&gt;We herein consider a stochastic multi-item inventory management problem in which a warehouse sells multiple items with stochastic demand and periodic replenishment from a supplier. Inventory management requires the timing and amounts of orders to be determined. For inventory replenishment, trucks of finite capacity are available. Most inventory management models consider either a single item or assume that multiple items are ordered independently, and whether there is sufficient space in trucks. The order cost is commonly calculated based on the number of carriers and the usage fees of carriers. In this situation, we can reduce future shipments by supplementing items to an order, even if the item is not scheduled to be ordered. On the other hand, we can reduce the average number of items in storage by reducing the order volume and at the risk of running out of stock. The primary variables of interest in the present research are the average number of items in storage, the stock-out volume, and the number of carriers used. We formulate this problem as a multi-objective optimization problem. In a numerical experiment based on actual shipment data, we consider the item shipping characteristics and simulate the warehouse replenishing items coordinately. The results of the simulation indicate that applying a conventional ordering policy individually will not provide effective inventory management.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="383" primary_contact="true"><givenname locale="en">Keisuke</givenname><familyname locale="en">Nagasawa</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="384"><givenname locale="en">Takashi</givenname><familyname locale="en">Irohara</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="385"><givenname locale="en">Yosuke</givenname><familyname locale="en">Matoba</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="386"><givenname locale="en">Shuling</givenname><familyname locale="en">Liu</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.172"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>172-180</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.181</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="2" access_status="0" primary_contact_id="387">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.181</id>
+          <title locale="en">Two-Phase Genetic Algorithm for Solving the Paired Single Row Facility Layout Problem</title>
+          <abstract locale="en">&lt;p&gt;This paper proposes a two-phase genetic algorithm (GA) to solve the problem of obtaining an optimum configuration of a paired single row assembly line. We pair two single-row assembly lines due to the shared usage of several workstations, thus obtaining an optimum configuration by considering the material flow of the two rows simultaneously. The problem deals with assigning workstations to a sequence and selecting the best arrangement by looking at the length and width for each workstation. This can be considered as an enhancement of the single row facility layout problem (SRFLP), or the so-called paired SRFLP (PSRFLP). The objective of this PSRFLP is to find an optimal configuration that seeks to minimize the distance traveled by the material handler and even the use of the material handler itself if this is possible. Real-world applications of such a problem can be found for apparel, shoe, and other manual assembly lines. This research produces the schematic representation solution using the heuristic approach. The crossover and mutation will be utilized using the schematic representation solution to obtain the neighborhood solutions. The first phase of the GA result is recorded to get the best pair. Based on these best matched pairs, the second-phase GA can commence.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="387" primary_contact="true"><givenname locale="en">Hutama</givenname><familyname locale="en">Parwananta</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="388"><givenname locale="en">Meilinda F.N.</givenname><familyname locale="en">Maghfiroh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="389"><givenname locale="en">Vincent F.</givenname><familyname locale="en">Yu</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.181"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>181-189</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.190</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="3" access_status="0" primary_contact_id="390">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.190</id>
+          <title locale="en">Capacitated Location and Allocation Models of Long-Term Care Facilities</title>
+          <abstract locale="en">&lt;p&gt;People are living longer than ever before. As a result, life expectancy is going up and the demand of long-term care facilities is increasing in most countries. The facilities provide rehabilitative, restorative, and skilled nursing care to patients or residents in need of assistance with activities of daily living. This study deals with the capacitated location and allocation problem of long-term care facilities in a city that consists of a finite number of regions. Assuming that in each region candidate locations for three types of facilities are already given, two integer programming models are developed under the closest assignment rule reflecting the demand characteristics of the facilities. Both the location and type of the facilities to be built become decision variables. To show the validity of the models, numerical problems are solved with commercial software, CPLEX. Also, sensitivity studies were conducted to identify relationships between the system parameters.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="390" primary_contact="true"><givenname locale="en">Byung Duk</givenname><familyname locale="en">Song</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="391"><givenname locale="en">Young Dae</givenname><familyname locale="en">Ko</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="392"><givenname locale="en">James R.</givenname><familyname locale="en">Morrison</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="393"><givenname locale="en">Hark</givenname><familyname locale="en">Hwang</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.190"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>190-197</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.198</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="4" access_status="0" primary_contact_id="394">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.198</id>
+          <title locale="en">Solving the Team Orienteering Problem with Particle Swarm Optimization</title>
+          <abstract locale="en">&lt;p&gt;The team orienteering problem (TOP) or the multiple tour maximum collection problem can be considered as a generic model that can be applied to a number of challenging applications in logistics, tourism, and other fields. This problem is generally defined as the problem of determining P paths, in which the traveling time of each path is limited by $T_{max}$ that maximizes the total collected score. In the TOP, a set of N vertices i is given, each with a score $S_i$. The starting point (vertex 1) and the end point (vertex N) of all paths are fixed. The time $t_{ij}$ needed to travel from vertex i to j is known for all vertices. Some exact and heuristics approaches had been proposed in the past for solving the TOP. This paper proposes a new solution methodology for solving the TOP using the particle swarm optimization, especially by proposing a solution representation and its decoding method. The performance of the proposed algorithm is then evaluated using several benchmark datasets for the TOP. The computational results show that the proposed algorithm using specific settings is capable of finding good solution for the corresponding TOP instance.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="394" primary_contact="true"><givenname locale="en">The Jin</givenname><familyname locale="en">Ai</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="395"><givenname locale="en">Jeffry Setyawan</givenname><familyname locale="en">Pribadi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="396"><givenname locale="en">Vincensius</givenname><familyname locale="en">Ariyono</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.198"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>198-206</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.207</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="5" access_status="0" primary_contact_id="397">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.207</id>
+          <title locale="en">Mathematical Model for Revenue Management with Overbooking and Costly Price Adjustment for Hotel Industries</title>
+          <abstract locale="en">&lt;p&gt;Revenue management (RM) has been widely used to model products characterized as perishable. Classical RM model assumed that price is the sole factor in the model. Thus price adjustment becomes a crucial and costly factor in business. In this paper, an optimal pricing model is developed based on minimization of soft customer cost, one kind of price adjustment cost and is solved by Lagrange multiplier method. It is formed by expected discounted revenue/bid price integrating quantity-based RM and pricing-based RM. Quantity-based RM consists of two capacity models, namely, booking limit and overbooking. Booking limit, built by assuming uncertain customer arrival, decides the optimal capacity allocation for two market segments. Overbooking determines the level of accepted order exceeding capacity to anticipate probability of cancellation. Furthermore, pricing-based RM models occupancy/demand rate influenced by internal and competitor price changes. In this paper, a mathematical model based on game theoretic approach is developed for two conditions of deterministic and stochastic demand. Based on the equilibrium point, the best strategy for both hotels can be determined.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="397" primary_contact="true"><givenname locale="en">Nur Aini</givenname><familyname locale="en">Masruroh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="398"><givenname locale="en">Yun Prihantina</givenname><familyname locale="en">Mulyani</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.207"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>207-223</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.224</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="6" access_status="0" primary_contact_id="399">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.224</id>
+          <title locale="en">Development of a Composite Revenue Sharing-Quantity Flexibility Contract</title>
+          <abstract locale="en">&lt;p&gt;In supply chain management, the supply contract can induce collaboration and coordination among the supply chain members in order to optimize supply chain performance. Numerous supply contracts have been examined; however, some difficulties related to the application of these contracts still occur. One of the solutions is to apply the composite supply contract which can assist in the supply chain coordination. This research examines the composite contract of the revenue sharing and quantity flexibility contracts in a two-stage supply chain, which comprises a retailer and a supplier. In this research, a mathematical model of the composite contract is developed; then, the applicability of the proposed composite contract is examined by investigating its capability in terms of supply chain coordination and profit allocation. In the numerical experiments, the composite revenue sharing-quantity flexibility contract showed that it is superior to both component contracts in terms of supply chain coordination and profit allocation among supply chain members.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="399" primary_contact="true"><givenname locale="en">Pasuree</givenname><familyname locale="en">Lumsakul</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="400"><givenname locale="en">Huynh Trung</givenname><familyname locale="en">Luong</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.224"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>224-233</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.234</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="7" access_status="0" primary_contact_id="401">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.234</id>
+          <title locale="en">Design of Personal Spiral Conjoint Analysis</title>
+          <abstract locale="en">&lt;p&gt;In order to point out the best utility of a product (or a service), marketers need to clearly understand and measure the preference of the consumers. Among numerous marketing analysis techniques, the conjoint analysis is one of the popular tools for market research. One of the issues with this tool is the lack of feedback for the respondents. This paper proposes personal stepwise conjoint analysis based on an interactive Web-questionnaire allowing respondents to receive a diagnosis of their evaluation and giving the possibility to reconsider their evaluation. To validate our proposal, experimentation with forty-two respondents is also demonstrated. Experimental results, potential modifications and improvements are detailed in this paper.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="401" primary_contact="true"><givenname locale="en">Dennis</givenname><familyname locale="en">Castel</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="402"><givenname locale="en">Ryosuke</givenname><familyname locale="en">Saga</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="403"><givenname locale="en">Hiroshi</givenname><familyname locale="en">Tsuji</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.234"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>234-243</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.244</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="8" access_status="0" primary_contact_id="404">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.244</id>
+          <title locale="en">A Hybrid Method to Improve Forecasting Accuracy Utilizing Genetic Algorithm: An Application to the Data of Processed Cooked Rice</title>
+          <abstract locale="en">&lt;p&gt;In industries, shipping is an important issue in improving the forecasting accuracy of sales. This paper introduces a hybrid method and plural methods are compared. Focusing the equation of exponential smoothing method (ESM) that is equivalent to (1, 1) order autoregressive-moving-average (ARMA) model equation, a new method of estimating the smoothing constant in ESM had been proposed previously by us which satisfies minimum variance of forecasting error. Generally, the smoothing constant is selected arbitrarily. However, this paper utilizes the above stated theoretical solution. Firstly, we make estimation of ARMA model parameter and then estimate the smoothing constant. Thus, theoretical solution is derived in a simple way and it may be utilized in various fields. Furthermore, combining the trend removing method with this method, we aim to improve forecasting accuracy. This method is executed in the following method. Trend removing by the combination of linear and 2nd order nonlinear function and 3rd order nonlinear function is executed to the original production data of two kinds of bread. Genetic algorithm is utilized to search the optimal weight for the weighting parameters of linear and nonlinear function. For comparison, the monthly trend is removed after that. Theoretical solution of smoothing constant of ESM is calculated for both of the monthly trend removing data and the non-monthly trend removing data. Then forecasting is executed on these data. The new method shows that it is useful for the time series that has various trend characteristics and has rather strong seasonal trend. The effectiveness of this method should be examined in various cases.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="404" primary_contact="true"><givenname locale="en">Hiromasa</givenname><familyname locale="en">Takeyasu</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="405"><givenname locale="en">Yuki</givenname><familyname locale="en">Higuchi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="406"><givenname locale="en">Kazuhiro</givenname><familyname locale="en">Takeyasu</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.244"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>244-253</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.254</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="9" access_status="0" primary_contact_id="407">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.254</id>
+          <title locale="en">A PROMETHEE Method Based Heuristic for Disassembly Line Balancing Problem</title>
+          <abstract locale="en">&lt;p&gt;Disassembly of discarded products takes place in the process of remanufacturing, recycling, and disposal. The disassembly lines have been taken as available choice for automated disassembly; therefore, it has become essential that it be designed and balanced to work efficiently. The multi-objective disassembly line balancing problem seeks to find a disassembly sequence which provides a feasible disassembly sequence, minimizes the number of workstations and idle time, and balances the line for the disassembly of post consumed product by considering the environment effects. This paper proposes a multi-criteria decision making technique based heuristic for assigning the disassembly tasks to the workstations. In the proposed heuristic, the PROMETHEE method is used for prioritizing the tasks to be assigned. The tasks are assigned to the disassembly workstations according to their priority rank and precedence relations. The proposed heuristic is illustrated with an example, and the results show that substantial improvement in the performance is achieved compared with other heuristics.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="407" primary_contact="true"><givenname locale="en">Shwetank</givenname><familyname locale="en">Avikal</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="408"><givenname locale="en">P.K.</givenname><familyname locale="en">Mishra</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="409"><givenname locale="en">Rajeev</givenname><familyname locale="en">Jain</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="410"><givenname locale="en">H.C.</givenname><familyname locale="en">Yadav</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.254"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>254-263</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.264</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="10" access_status="0" primary_contact_id="411">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.264</id>
+          <title locale="en">Asymmetric Information Supply Chain Models with Credit Option</title>
+          <abstract locale="en">&lt;p&gt;Credit option is a policy that has been studied by many researchers in the area of supply chain management. This policy has been applied in practice to improve the profits of supply chain members. Usually, a credit option policy is proposed by the seller, and often under a symmetric information environment where members have complete information on each others' operations. In this paper, we investigate two scenarios: firstly, the seller offers a credit option to the buyer, and secondly, the buyer attempts to stretch the length of the credit period offered by the seller. The proposed model in both scenarios will be investigated under an asymmetric information structure where some information are private and are only known to the individual who has knowledge of this information. The interactions between buyer and seller will be modeled by non-cooperative Stackelberg games where the buyer and seller take turn as leader and follower. Among some of the numerical results obtained, the seller and buyer's profits obtained from symmetric information games are larger than those obtained from an asymmetric information game in both scenarios. Furthermore, both buyer and seller's profit in the second scenario are better than in the first scenario.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="411" primary_contact="true"><givenname locale="en">Xu</givenname><familyname locale="en">Zhang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="412"><givenname locale="en">Panlop</givenname><familyname locale="en">Zeephongsekul</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.264"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>264-273</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="12" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.274</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="11" access_status="0" primary_contact_id="413">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.274</id>
+          <title locale="en">A Space Merging Approach to the Analysis of the Performance of Queueing Models with Finite Buffers and Priority Jumps</title>
+          <abstract locale="en">&lt;p&gt;This paper proposes a space merging approach to studying the queuing models with finite buffers and jump priorities. Upon the arrival of a call with low priority, one call of such kind is assumed to be transferred to the end of the queue of high priority calls. The transfer probabilities depend on the state of the queue of the heterogeneous calls. We developed the algorithms to calculate the quality of service metrics of such queuing models, and the results of the numerical experiments are shown.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="413" primary_contact="true"><givenname locale="en">Youngjin</givenname><familyname locale="en">Oh</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="414"><givenname locale="en">Chesoong</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="415"><givenname locale="en">Agassi</givenname><familyname locale="en">Melikov</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.274"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>274-280</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-09-30" status="3" submission_progress="" current_publication_id="13" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.3.281</id>
+        <publication version="1" status="3" date_published="2013-09-30" section_ref="ART" seq="12" access_status="0" primary_contact_id="416">
+          <id type="doi" advice="update">10.7232/iems.2013.12.3.281</id>
+          <title locale="en">A Roots Method in GI/PH/1 Queueing Model and Its Application</title>
+          <abstract locale="en">&lt;p&gt;In this paper, we introduce a roots method that uses the roots inside the unit circle of the associated characteristics equation to evaluate the steady-state system-length distribution at three epochs (pre-arrival, arbitrary, and post-departure) and sojourn-time distribution in GI/PH/1 queueing model. It is very important for an air base to inspect airplane oil because low-quality oil leads to drop or breakdown of an airplane. Since airplane oil inspection is composed of several inspection steps, it sometimes causes train congestion and delay of inventory replenishments. We analyzed interarrival time and inspection (service) time of oil supply from the actual data which is given from one of the ROKAF's (Republic of Korea Air Force) bases. We found that interarrival time of oil follows a normal distribution with a small deviation, and the service time follows phase-type distribution, which was first introduced by Neuts to deal with the shortfalls of exponential distributions. Finally, we applied the GI/PH/1 queueing model to the oil train congestion problem and analyzed the distributions of the number of customers (oil trains) in the queue and their mean sojourn-time using the roots method suggested by Chaudhry for the model GI/C-MSP/1.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="416" primary_contact="true"><givenname locale="en">Kyung Hwan</givenname><familyname locale="en">Choi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="417"><givenname locale="en">Bong Kyoo</givenname><familyname locale="en">Yoon</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.3.281"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>3</number><year>2013</year></issue_identification>
+          <pages>281-287</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1">
+    <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+    <date_published>2013-12-31</date_published>
+    <last_modified>2013-12-31</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="1" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en">ART</abbrev>
+        <title locale="en">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="1" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.289</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="0" access_status="0" primary_contact_id="418">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.289</id>
+          <title locale="en">A Review on Yard Management in Container Terminals</title>
+          <abstract locale="en">&lt;p&gt;With advancements of quay side equipments and technologies, the bottleneck of port operations has moved from quay side to yard side. The yard management of a port has significant influences on the competitiveness of a port in the global shipping network. The research area of yard management has attracted a lot of attentions from both the academia and the industrial practitioners. This paper gives a comprehensive review for the studies on the yard management in container terminals. From three aspects, i.e., yard cranes management, yard vehicles management, and yard spaces management, this paper reports the advances in these three areas. Some future directions on the yard management researches are also discussed. The purpose of this paper is to stimulate more practically relevant researches in this emerging area.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="418" primary_contact="true"><givenname locale="en">Lu</givenname><familyname locale="en">Zhen</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="419"><givenname locale="en">Xinjia</givenname><familyname locale="en">Jiang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="420"><givenname locale="en">Loo Hay</givenname><familyname locale="en">Lee</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="421"><givenname locale="en">Ek Peng</givenname><familyname locale="en">Chew</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.289"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>289-304</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="2" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.305</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="1" access_status="0" primary_contact_id="422">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.305</id>
+          <title locale="en">Foreword: Special Issue on Mathematical Modeling and Applications of Operations Research</title>
+          <abstract locale="en">&lt;p&gt;The Asia Pacific Industrial Engineering and Management Systems (APIEMS) Conferences are annual conferences organized by the Asia Pacific Industrial Engineering and Management Society. The core value of APIEMS is associating and exchanging the better industrial engineering education, researches, and exchange information from different countries. Since the first APIEMS conference organized in 1998 in Beijing, China, APIEMS has rapidly emerged as an important forum for exchange of ideas and information about latest developments in the field of industrial engineering and management system among professionals from Asia-Pacific countries. The 13th Asia Pacific Industrial Engineering and Management Systems Conference (APIEMS2012) was held on December 2-5, 2012 in Phuket City, the capital of the biggest island located in the Andaman Sea of southern Thailand which is also a very famous touristical city. The conference, which covers a wide range of topics in response to the conference theme of "Achieving Sustainability through Effective Resource Management", successfully provided a forum for researchers, university lecturers and engineers to communicate on their latest achievements in the field of industrial engineering and management systems and to seek for future collaboration. In this special issue of the Industrial Engineering and Management Systems Journal (IEMS), six papers were selected among more than 250 submitted papers to the conference after a usual reviewing process in accordance with the rigorous standards of the journal. The first paper by Chamnanlor et al. deals with the reentrant flow shop scheduling problem with time windows constraint for hard disk manufacturing.A hybrid genetic algorithm is developed for solution purpose. The second paper by Parwananta et al. proposes a mathematical model for determining optimal operation of a green supply chain in consideration of used products collection incentive and quality in reuse of used products. Decision-makings under decentralized supply chain and under centralized supply chain as well as the effect of quality distribution of the used products on the optimal decisions are analyzed. The third paper by Tae and Kim proposes a feeder reassign improvement algorithm for a multi-head surface mount device in electronic industry. Numerical experiments are then conducted to show the efficiency of the newly proposed algorithm. In the fourth paper, Das et al. proposes a mathematical modeling based approach for assessing disaster effects and selecting suitable mitigation alternatives after a disaster event.A numerical example is given to illustrate the applicability of the proposed model in disaster mitigation planning. In the fifth paper, Tanaka develop a multiobjective model to describe the tradeoffs involved when locating drop-off points for collecting used products and transporting them to designated locations. In this paper, three objectives are considered, namely, maximization of used products collected at drop-off points, minimization of the transportation cost of collected products, and minimization of fixed cost of locating drop-off points. Last but not least, Mai Ha et al. suggests a method for estimating the expected value and the standard deviation of the container handling cycle time of the advanced quay cranes that involve several handling components moving at the same time. The accuracy of the proposed estimation method is then evaluated through comparison with simulation results. As the guest editor for this special issue, I would like to thank the authors for their contributions and the reviewers for their time that helped improve the quality of this issue.I would like to specially thank the editor-in-chief of IEMS, Prof. Mitsuo Gen, for giving&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="422" primary_contact="true"><givenname locale="en">Huynh Trung</givenname><familyname locale="en">Luong</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.305"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>305-305</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="3" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.306</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="2" access_status="0" primary_contact_id="423">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.306</id>
+          <title locale="en">Hybrid Genetic Algorithms for Solving Reentrant Flow-Shop Scheduling with Time Windows</title>
+          <abstract locale="en">&lt;p&gt;The semiconductor industry has grown rapidly, and subsequently production planning problems have raised many important research issues. The reentrant flow-shop (RFS) scheduling problem with time windows constraint for harddisk devices (HDD) manufacturing is one such problem of the expanded semiconductor industry. The RFS scheduling problem with the objective of minimizing the makespan of jobs is considered. Meeting this objective is directly related to maximizing the system throughput which is the most important of HDD industry requirements. Moreover, most manufacturing systems have to handle the quality of semiconductor material. The time windows constraint in the manufacturing system must then be considered. In this paper, we propose a hybrid genetic algorithm (HGA) for improving chromosomes/offspring by checking and repairing time window constraint and improving offspring by left-shift routines as a local search algorithm to solve effectively the RFS scheduling problem with time windows constraint. Numerical experiments on several problems show that the proposed HGA approach has higher search capability to improve quality of solutions.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="423" primary_contact="true"><givenname locale="en">Chettha</givenname><familyname locale="en">Chamnanlor</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="424"><givenname locale="en">Kanchana</givenname><familyname locale="en">Sethanan</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="425"><givenname locale="en">Chen-Fu</givenname><familyname locale="en">Chien</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="426"><givenname locale="en">Mitsuo</givenname><familyname locale="en">Gen</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.306"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>306-316</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="4" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.317</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="3" access_status="0" primary_contact_id="427">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.317</id>
+          <title locale="en">Optimal Operation for Green Supply Chain in Consideration of Collection Incentive and Quality for Recycling of Used Products</title>
+          <abstract locale="en">&lt;p&gt;In recent years, for the purpose of solving the problem regarding environment protection and resource saving, certain measures and policies have been promoted to establish a green supply chains (GSC) with material flows from collection of used products to reuse of recycled parts in production of products. In this study, we propose an optimal operation of the GSC while considering the collection incentive of the used products and quality for recycling of used products. Two types of decision-making approaches are used for product quantity, collection incentive of used products and lower limit of quality level of reusable parts in the used products for recycling in the GSC. One is the decisionmaking under an independent policy in decentralized supply chains where a retailer and a manufacturer make decisions so as to maximize profits individually. The other is the decision-making under a cooperative policy in centralized supply chains where a retailer and a manufacturer make decisions cooperatively so as to maximize the whole system’s profit. Additionally, we also discuss supply chain coordination as a manufacturer-retailer partnership based on profit sharing. Furthermore, we show the effect of the quality of the reusable parts on the optimal decisions. The collection incentive of the used products was found to bring more profitability to the GSC activity.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="427" primary_contact="true"><givenname locale="en">Takeshi</givenname><familyname locale="en">Watanabe</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="428"><givenname locale="en">Etsuko</givenname><familyname locale="en">Kusuawa</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="429"><givenname locale="en">Ikuo</givenname><familyname locale="en">Arizono</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.317"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>317-329</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="5" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.330</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="4" access_status="0" primary_contact_id="430">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.330</id>
+          <title locale="en">Feeder Re-assign Problem in a Surface Mount Device with a Piano-Type Multi-Headed Gantry</title>
+          <abstract locale="en">&lt;p&gt;A surface mount device (SMD) assembles electronic components on printed circuit boards (PCB). Since a component assembly process is a bottleneck process in a PCB assembly line, making an efficient SMD plan is critical in increasing the PCB assembly line productivity. Feeder assignment is an important part of the SMD plan optimization. In this paper, we propose a feeder re-assign improvement algorithm for a specific type of SMD machine with a piano type multi-head gantry. Computational results on some real-world benchmark data sets show the effectiveness of our proposed algorithm.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="430" primary_contact="true"><givenname locale="en">Hyunchul</givenname><familyname locale="en">Tae</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="431"><givenname locale="en">Byung-In</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.330"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>330-335</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="6" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.336</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="5" access_status="0" primary_contact_id="432">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.336</id>
+          <title locale="en">Disaster Assessment and Mitigation Planning: A Humanitarian Logistics Based Approach</title>
+          <abstract locale="en">&lt;p&gt;This paper proposes a mathematical modeling-based approach for assessing disaster effects and selecting suitable mitigation alternatives to provide humanitarian relief (HR) supplies, shelter, rescue services, and long-term services after a disaster event. Mitigation steps, such as arrangement of shelter and providing HR items (food, water, medicine, etc.) are the immediate requirements after a disaster. Since governments and non-governmental organizations (NGOs) providing humanitarian aid need to know the requirements of relief supplies and resources for collecting relief supplies, organizing and initiating mitigation steps, a quick assessment of the requirements is the precondition for effective disaster management. Based on satellite images from weather forecasting channels, an area/dimension of the disaster-affected zones and the extent of the overall damage may often be obtained. The proposed approach then estimates the requirements for HR supplies, supporting resources, and rescue services using the census and other government data. It then determines reliable transportation routes, optimum collection and distribution centers, alternatives for resource support, rescue services, and long-term help needed for the disaster-affected zones. A numerical example illustrates the applicability of the model in disaster mitigation planning.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="432" primary_contact="true"><givenname locale="en">Kanchan</givenname><familyname locale="en">Das</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="433"><givenname locale="en">R.S.</givenname><familyname locale="en">Lashkari</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="434"><givenname locale="en">N.</givenname><familyname locale="en">Biswas</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.336"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>336-350</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="7" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.351</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="6" access_status="0" primary_contact_id="435">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.351</id>
+          <title locale="en">A Multiobjective Model for Locating Drop-off Boxes for Collecting Used Products</title>
+          <abstract locale="en">&lt;p&gt;This paper proposes a multiobjective model describing the trade-offs involved in selecting the locations of drop-off boxes for collecting used products and transporting these products to designated locations. We assume the following reverse flow of used products. Owners of used products (cellular phones, digital cameras, ink cartridges, etc.) take them to the nearest drop-off box when the distance is reasonably short. We also assume that owners living closer to drop-off boxes dispose of more used products than do owners living farther from drop-off boxes. Different types of used products are collected, with each type requiring its own drop-off box. A transportation destination for each product is specified. Three objectives are considered: maximizing the volume of used products collected at drop-off boxes; minimizing the cost of transporting collected products to designated locations; and minimizing the cost of allocating space for drop-off boxes. We formulate the above model as a multiobjective integer programming problem and generate the corresponding set of Pareto optimal solutions. We apply the model to an area using population data for Chofu City, Tokyo, Japan, and analyze the trade-offs between the objectives.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="435" primary_contact="true"><givenname locale="en">Ken-Ichi</givenname><familyname locale="en">Tanaka</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="436"><givenname locale="en">Hirokazu</givenname><familyname locale="en">Kobayashi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="437"><givenname locale="en">Kenji</givenname><familyname locale="en">Yura</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.351"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>351-358</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="8" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.359</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="7" access_status="0" primary_contact_id="438">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.359</id>
+          <title locale="en">Comparing Cycle Times of Advanced Quay Cranes in Container Terminals</title>
+          <abstract locale="en">&lt;p&gt;The amount of international trade is rapidly increasing as a result of globalization. It is well known that as the size of a vessel becomes larger, the transportation cost per container decreases. That is, the economy-of-scale holds even in maritime container transportation. As a result, the sizes of containerships have been steadily increased for reducing transportation costs. In addition, various handling technologies and handling equipment have been introduced to increase the throughput capacities of container terminals. Quay crane (QC) that carries out load/unload operations plays the most important role among various handling equipment in terminals. Two typical examples of advanced QC concepts proposed so far are double trolley QC and supertainer QC. This paper suggests a method of estimating the expected value and the standard deviation of the container handling cycle time of the advanced QCs that involve several handling components which move at the same time. Numerical results obtained by the proposed estimation procedure are compared with those obtained by simulation studies. In order to demonstrate the advantage of advanced QCs, we compared their expected cycle times with those of a conventional QC.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="438" primary_contact="true"><givenname locale="en">Mai-Ha</givenname><familyname locale="en">Phan-Thi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="439"><givenname locale="en">Kwangyeol</givenname><familyname locale="en">Ryu</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="440"><givenname locale="en">Kap Hwan</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.359"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>359-367</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="9" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.368</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="8" access_status="0" primary_contact_id="441">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.368</id>
+          <title locale="en">Devising a Training Method for Assembly Work by Employing Disassembly</title>
+          <abstract locale="en">&lt;p&gt;Efficiency in work training is a perennial issue due to high-diversity low-volume production, particularly for manufacturers producing office machines which are manually assembled by workers. To reduce the training cost, parts used in training are usually reused; a trainer disassembles a product assembled by a worker in training. This paper proposes a training method that employs disassembly usually performed by a trainer. This method assigns both assembly and disassembly to a worker in training, in contrast to the conventional method. The effectiveness of the proposed method is experimentally discussed in terms of learning assembly motions and work procedure at each learning stage, namely, "undergoing learning," "immediately after learning," and "seven days after learning." The effectiveness of the training method is confirmed. The method improves the stability of work procedure recollection immediately after training. Furthermore, at seven days after training, it improves retention of the assembly motions and work procedure, and also promotes and maintains memory related to product structure.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="441" primary_contact="true"><givenname locale="en">Osamu</givenname><familyname locale="en">Ichikizaki</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="442"><givenname locale="en">Ryou</givenname><familyname locale="en">Kubota</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="443"><givenname locale="en">Toshikazu</givenname><familyname locale="en">Komori</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="444"><givenname locale="en">Toshiyuki</givenname><familyname locale="en">Matsumoto</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="4" id="445"><givenname locale="en">Akihiro</givenname><familyname locale="en">Erikawa</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.368"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>368-379</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="10" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.380</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="9" access_status="0" primary_contact_id="446">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.380</id>
+          <title locale="en">An SPC-Based Forward-Backward Algorithm for Arrhythmic Beat Detection and Classification</title>
+          <abstract locale="en">&lt;p&gt;Large variation in electrocardiogram (ECG) waveforms continues to present challenges in defining R-wave locations in ECG signals. This research presents a procedure to extract the R-wave locations by forward-backward (FB) algorithm and classify the arrhythmic beat conditions by using RR intervals. The FB algorithm shows forward and backward searching rules from QRS onset and eliminates lower-amplitude signals near the baseline using a statistical process control concept. The proposed algorithm was trained the optimal parameters by using MIT-BIH arrhythmia database (MITDB), and it was verified by actual Holter ECG signals from a local hospital. The signals are classified into normal (N) and three arrhythmia beat types including premature ventricular contraction (PVC), ventricular flutter/fibrillation (VF), and second-degree heart block (BII) beat. This work produces 98.54% accuracy in the detection of R-wave location; 98.68% for N beats; 91.17% for PVC beats; and 87.2% for VF beats in the collected Holter ECG signals, and the results are better than what are reported in literature.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="446" primary_contact="true"><givenname locale="en">Bernard C.</givenname><familyname locale="en">Jiang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="447"><givenname locale="en">Wen-Hung</givenname><familyname locale="en">Yang</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="448"><givenname locale="en">Chi-Yu</givenname><familyname locale="en">Yang</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.380"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>380-388</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="11" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.389</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="10" access_status="0" primary_contact_id="449">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.389</id>
+          <title locale="en">An Integrated AHP-VIKOR Methodology for Facility Layout Design</title>
+          <abstract locale="en">&lt;p&gt;A facility layout design (FLD) problem can be generally introduced as assignment of facilities (departments) to a site such that a set of criteria are satisfied or some objectives are minimized (maximized). Hence, it can be considered as a multi-criteria problem due to the presence of qualitative criteria such as maintenance or flexibility and quantitative criteria such as the total cost of handling material. The VIKOR method was developed to solve multiple criteria decision making problems with conflicting and non-commensurable (different units) criteria, assuming that compromising is acceptable for conflict resolution, the decision maker wants a solution that is the closest to the ideal, and the alternatives are evaluated according to all established criteria. This paper proposes a hierarchical analytic hierarchy process (AHP) and VIKOR approach to solve the FLD problem. A computer-aided layout-planning tool is adopted to generate the facility layout problems, as well as their quantitative data. The qualitative performance measures are weighted by AHP. VIKOR is then used to solve the FLD problem. Finally, the proposed integrated procedure is applied to three real-time examples.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="449" primary_contact="true"><givenname locale="en">Hamidreza</givenname><familyname locale="en">Shokri</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="450"><givenname locale="en">Behzad</givenname><familyname locale="en">Ashjari</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="2" id="451"><givenname locale="en">Morteza</givenname><familyname locale="en">Saberi</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="3" id="452"><givenname locale="en">Jin Hee</givenname><familyname locale="en">Yoon</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.389"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>389-405</pages>
+        </publication>
+      </article>
+      <article stage="production" date_submitted="2013-12-31" status="3" submission_progress="" current_publication_id="12" locale="en">
+        <id type="doi" advice="update">10.7232/iems.2013.12.4.406</id>
+        <publication version="1" status="3" date_published="2013-12-31" section_ref="ART" seq="11" access_status="0" primary_contact_id="453">
+          <id type="doi" advice="update">10.7232/iems.2013.12.4.406</id>
+          <title locale="en">Stock Price Predictability of Financial Ratios and Macroeconomic Variables: A Regulatory Perspective</title>
+          <abstract locale="en">&lt;p&gt;The present study examines a set of financial ratios in predicting the up or down movements of stock prices in the context of a securities law, the Sarbanes-Oxley Act of 2002 (SOA), controlling for macroeconomic variables. Using the logistic regression with proxy betas to alleviate the incompatibility problem between the firm-specific financial ratios and macroeconomic indicators, we report evidence that financial ratios are meaningful predictors of stock price changes, which subdue the influence of macroeconomic indicators on stock returns, and more importantly that the SOA truly improves the stock price predictability of financial ratios for the markup sample. The empirical results further suggest that industry and time effects exist and that for the markdown sample the SOA actually deteriorates the predictive power of financial ratios.&lt;/p&gt;</abstract>
+          <authors><author include_in_browse="true" user_group_ref="Author" seq="0" id="453" primary_contact="true"><givenname locale="en">Seung Woog</givenname><familyname locale="en">Kwag</familyname><email>no-email@example.invalid</email></author><author include_in_browse="true" user_group_ref="Author" seq="1" id="454"><givenname locale="en">Yong Seog</givenname><familyname locale="en">Kim</familyname><email>no-email@example.invalid</email></author></authors>
+          <article_galley locale="en" approved="true">
+            <name locale="en">Full Text (DOI)</name>
+            <seq>0</seq>
+            <remote src="https://doi.org/10.7232/iems.2013.12.4.406"/>
+          </article_galley>
+          <issue_identification><volume>12</volume><number>4</number><year>2013</year></issue_identification>
+          <pages>406-415</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+</issues>
