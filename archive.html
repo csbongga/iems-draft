@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archive — IEMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">IEMS</span>
+      <span class="brand-text"><strong>Industrial Engineering &amp;<br>Management Systems</strong><span>An International Journal</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav">
+      <a href="about.html">About</a>
+      <a class="active" href="articles.html">Browse Articles</a>
+      <a href="for-authors.html">For Authors</a>
+      <a href="editorial-board.html">Editorial Board</a>
+      <a href="ethics.html">Ethics</a>
+      <a class="btn" href="for-authors.html#submission">Submit Manuscript</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> / <a href="articles.html">Browse Articles</a> / Archive</div>
+    <h1>Article Archive</h1>
+  </div>
+</section>
+
+<div class="search-bar">
+  <div class="wrap">
+    <form class="arc-filters" role="search" onsubmit="return false">
+      <input type="search" id="arc-q" placeholder="Search all articles by title, author, year or DOI" aria-label="Search all articles">
+      <select id="arc-issue" aria-label="Filter by issue">
+        <option value="">All issues</option>
+      </select>
+    </form>
+  </div>
+</div>
+
+<section class="block">
+  <div class="wrap">
+    <div class="issue-head">
+      <h2 class="kicker">All Articles</h2>
+      <span id="arc-count" style="color:var(--muted)"></span>
+    </div>
+    <ul class="article-list" id="arc-list"></ul>
+    <p class="no-results">No articles match your search.</p>
+    <p style="text-align:center;margin-top:28px"><button class="btn" id="arc-more" type="button">Show more articles</button></p>
+  </div>
+</section>
+
+<section class="block soft">
+  <div class="wrap">
+    <h2 class="kicker">Earlier Volumes (2002–2009)</h2>
+    <p>Volumes 1–8 were published before IEMS registered DOIs. They are available on the original journal system, together with the most-read article lists.</p>
+    <p>
+      <a class="btn" href="http://www.iemsjl.org/journal/list.php">Browse Volumes 1–8</a>
+      &nbsp;
+      <a href="http://www.iemsjl.org/journal/mostread.php">Most Read Articles</a> &nbsp;·&nbsp;
+      <a href="http://www.iemsjl.org/journal/mostread_5years.php">Most Read in the Recent 5 Years</a>
+    </p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap top">
+    <div>
+      <h4>Industrial Engineering &amp; Management Systems</h4>
+      <p>An International Journal of APIEMS<br>(Asia Pacific Industrial Engineering &amp; Management Society)</p>
+      <p>Editorial Office<br>Email: <a href="mailto:natthapong.n@ubru.ac.th">natthapong.n@ubru.ac.th</a></p>
+    </div>
+    <div>
+      <h4>About</h4>
+      <ul>
+        <li><a href="about.html">Journal Information</a></li>
+        <li><a href="about.html#aims">Aims &amp; Scope</a></li>
+        <li><a href="editorial-board.html">Editorial Board</a></li>
+        <li><a href="about.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>For Authors</h4>
+      <ul>
+        <li><a href="for-authors.html">Instructions for Authors</a></li>
+        <li><a href="for-authors.html#checklist">Submission Checklist</a></li>
+        <li><a href="ethics.html">Ethical Guidelines</a></li>
+        <li><a href="ethics.html#crossmark">Crossmark Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Articles</h4>
+      <ul>
+        <li><a href="articles.html">Current Issue</a></li>
+        <li><a href="archive.html">Archive</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="bar">
+    <div class="wrap">
+      <span class="publisher">APIEMS</span>
+      <span>ISSN 1598-7248 &nbsp;|&nbsp; eISSN 2234-6473</span>
+      <span>© Industrial Engineering &amp; Management Systems (IEMS). All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="data/archive.js"></script>
+<script src="assets/archive-page.js"></script>
+</body>
+</html>

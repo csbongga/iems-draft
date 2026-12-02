@@ -117,6 +117,7 @@ section.block.soft { background: var(--bg-soft); }
 .tag { display: inline-block; font-size: .75rem; font-weight: 600; color: var(--teal); border: 1px solid var(--teal); padding: 1px 8px; border-radius: 2px; margin-right: 8px; letter-spacing: .3px; text-transform: uppercase; }
 .issue-head { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
 .no-results { color: var(--muted); padding: 20px 0; display: none; }
+.arc-filters select { font: inherit; padding: 11px 12px; border: 1px solid #9aa4b4; border-radius: 2px; background: #fff; color: var(--ink); max-width: 100%; }
 
 /* ---------- Content pages ---------- */
 .layout { display: grid; grid-template-columns: 240px 1fr; gap: 48px; padding: 48px 24px 64px; }
